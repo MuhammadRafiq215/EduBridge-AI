@@ -17,7 +17,7 @@ No API key, hosted model, internet request or external inference service is requ
 
 ## Current starter dataset
 
-- 220 curated knowledge cards (dataset v3.0.1).
+- 220 curated knowledge cards (dataset v3.1.0).
 - 679 labelled example phrases used to fit the intent classifier.
 - 14 learning categories: study planning, active learning, exam revision, concept learning, computer science, career exploration, mathematics, physics, chemistry, biology, data science, research skills, English language and digital literacy.
 - Original explanations covering core concepts, study methods, source evaluation, responsible AI use and portfolio planning.
