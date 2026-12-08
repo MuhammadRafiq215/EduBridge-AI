@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "dataset_name": "EduBridge Offline Learning Library",
-  "dataset_version": "2.3.0",
-  "description": "Expanded original, curated learning library with 28 additional cross-subject lessons covering mathematics, physics, chemistry, biology, computer science, data science, research skills, English and digital literacy. Retrieval includes word and character n-grams for spelling tolerance. General explanations remain distinct from verified exam specifications.",
+  "dataset_version": "2.4.0",
+  "description": "Expanded reviewed original educational reference, version 2.4.0, with 175+ concise lessons and representative intent phrases across 14 learning categories. Includes secondary-school foundations, introductory university concepts, practical computing/data skills, research literacy, English and study strategies. Not a complete curriculum or substitute for exact official qualification specifications.",
   "training_examples": [
     [
       "Help me make a realistic study timetable",
@@ -1603,6 +1603,774 @@
     [
       "Teach me compare algorithm efficiency and big o notation",
       "computer_science"
+    ],
+    [
+      "What are domain and range of a function",
+      "mathematics"
+    ],
+    [
+      "Explain function notation",
+      "mathematics"
+    ],
+    [
+      "Explain understand function notation, domain and range",
+      "mathematics"
+    ],
+    [
+      "Help me understand understand function notation, domain and range",
+      "mathematics"
+    ],
+    [
+      "How do sine cosine and tangent work",
+      "mathematics"
+    ],
+    [
+      "What is SOH CAH TOA",
+      "mathematics"
+    ],
+    [
+      "Explain use sine, cosine and tangent in right triangles",
+      "mathematics"
+    ],
+    [
+      "Help me understand use sine, cosine and tangent in right triangles",
+      "mathematics"
+    ],
+    [
+      "What are the laws of logarithms",
+      "mathematics"
+    ],
+    [
+      "How do I simplify log expressions",
+      "mathematics"
+    ],
+    [
+      "Explain apply logarithm laws carefully",
+      "mathematics"
+    ],
+    [
+      "Help me understand apply logarithm laws carefully",
+      "mathematics"
+    ],
+    [
+      "What is the difference between arithmetic and geometric sequences",
+      "mathematics"
+    ],
+    [
+      "How do I find the nth term of a sequence",
+      "mathematics"
+    ],
+    [
+      "Explain distinguish arithmetic and geometric sequences",
+      "mathematics"
+    ],
+    [
+      "Help me understand distinguish arithmetic and geometric sequences",
+      "mathematics"
+    ],
+    [
+      "What are complex numbers",
+      "mathematics"
+    ],
+    [
+      "What does i mean in mathematics",
+      "mathematics"
+    ],
+    [
+      "Explain understand complex numbers and the imaginary unit",
+      "mathematics"
+    ],
+    [
+      "Help me understand understand complex numbers and the imaginary unit",
+      "mathematics"
+    ],
+    [
+      "How do I read motion graphs",
+      "physics"
+    ],
+    [
+      "What does the gradient of a velocity time graph mean",
+      "physics"
+    ],
+    [
+      "Explain interpret displacement-time and velocity-time graphs",
+      "physics"
+    ],
+    [
+      "Help me understand interpret displacement-time and velocity-time graphs",
+      "physics"
+    ],
+    [
+      "Explain Newtons laws",
+      "physics"
+    ],
+    [
+      "How do I use F equals ma",
+      "physics"
+    ],
+    [
+      "Explain apply newton's three laws of motion",
+      "physics"
+    ],
+    [
+      "Help me understand apply newton's three laws of motion",
+      "physics"
+    ],
+    [
+      "What is centripetal acceleration",
+      "physics"
+    ],
+    [
+      "Why does an object moving in a circle accelerate",
+      "physics"
+    ],
+    [
+      "Explain understand uniform circular motion",
+      "physics"
+    ],
+    [
+      "Help me understand understand uniform circular motion",
+      "physics"
+    ],
+    [
+      "What is specific heat capacity",
+      "physics"
+    ],
+    [
+      "How do I calculate energy transferred by heating",
+      "physics"
+    ],
+    [
+      "Explain calculate thermal energy changes",
+      "physics"
+    ],
+    [
+      "Help me understand calculate thermal energy changes",
+      "physics"
+    ],
+    [
+      "What are the electromagnetic waves in order",
+      "physics"
+    ],
+    [
+      "How do electromagnetic waves differ",
+      "physics"
+    ],
+    [
+      "Explain compare the electromagnetic spectrum",
+      "physics"
+    ],
+    [
+      "Help me understand compare the electromagnetic spectrum",
+      "physics"
+    ],
+    [
+      "How does acid base titration work",
+      "chemistry"
+    ],
+    [
+      "What is the purpose of an indicator in titration",
+      "chemistry"
+    ],
+    [
+      "Explain understand acid-base titration calculations",
+      "chemistry"
+    ],
+    [
+      "Help me understand understand acid-base titration calculations",
+      "chemistry"
+    ],
+    [
+      "How do I identify oxidation and reduction",
+      "chemistry"
+    ],
+    [
+      "What is a redox reaction",
+      "chemistry"
+    ],
+    [
+      "Explain identify oxidation and reduction",
+      "chemistry"
+    ],
+    [
+      "Help me understand identify oxidation and reduction",
+      "chemistry"
+    ],
+    [
+      "Explain Le Chateliers principle",
+      "chemistry"
+    ],
+    [
+      "How does pressure affect equilibrium",
+      "chemistry"
+    ],
+    [
+      "Explain predict changes to chemical equilibrium",
+      "chemistry"
+    ],
+    [
+      "Help me understand predict changes to chemical equilibrium",
+      "chemistry"
+    ],
+    [
+      "What are functional groups in organic chemistry",
+      "chemistry"
+    ],
+    [
+      "How do I identify alcohols and carboxylic acids",
+      "chemistry"
+    ],
+    [
+      "Explain recognise common organic functional groups",
+      "chemistry"
+    ],
+    [
+      "Help me understand recognise common organic functional groups",
+      "chemistry"
+    ],
+    [
+      "How does photosynthesis work",
+      "biology"
+    ],
+    [
+      "What factors affect the rate of photosynthesis",
+      "biology"
+    ],
+    [
+      "Explain explain photosynthesis and limiting factors",
+      "biology"
+    ],
+    [
+      "Help me understand explain photosynthesis and limiting factors",
+      "biology"
+    ],
+    [
+      "What is a food web",
+      "biology"
+    ],
+    [
+      "How does energy move through an ecosystem",
+      "biology"
+    ],
+    [
+      "Explain interpret food chains and food webs",
+      "biology"
+    ],
+    [
+      "Help me understand interpret food chains and food webs",
+      "biology"
+    ],
+    [
+      "What is homeostasis",
+      "biology"
+    ],
+    [
+      "Explain negative feedback in the human body",
+      "biology"
+    ],
+    [
+      "Explain understand homeostasis and negative feedback",
+      "biology"
+    ],
+    [
+      "Help me understand understand homeostasis and negative feedback",
+      "biology"
+    ],
+    [
+      "How does digestion work",
+      "biology"
+    ],
+    [
+      "What is the role of enzymes in digestion",
+      "biology"
+    ],
+    [
+      "Explain describe the human digestive system",
+      "biology"
+    ],
+    [
+      "Help me understand describe the human digestive system",
+      "biology"
+    ],
+    [
+      "How does the immune system defend the body",
+      "biology"
+    ],
+    [
+      "What are antibodies and antigens",
+      "biology"
+    ],
+    [
+      "Explain explain the body's basic immune response",
+      "biology"
+    ],
+    [
+      "Help me understand explain the body's basic immune response",
+      "biology"
+    ],
+    [
+      "What is the difference between bubble sort and merge sort",
+      "computer_science"
+    ],
+    [
+      "Explain sorting algorithms",
+      "computer_science"
+    ],
+    [
+      "Explain compare common sorting algorithms",
+      "computer_science"
+    ],
+    [
+      "Help me understand compare common sorting algorithms",
+      "computer_science"
+    ],
+    [
+      "How does binary search work",
+      "computer_science"
+    ],
+    [
+      "When can I use binary search",
+      "computer_science"
+    ],
+    [
+      "Explain compare linear search and binary search",
+      "computer_science"
+    ],
+    [
+      "Help me understand compare linear search and binary search",
+      "computer_science"
+    ],
+    [
+      "What is the difference between a stack and a queue",
+      "computer_science"
+    ],
+    [
+      "Explain common data structures",
+      "computer_science"
+    ],
+    [
+      "Explain choose between stacks, queues and linked lists",
+      "computer_science"
+    ],
+    [
+      "Help me understand choose between stacks, queues and linked lists",
+      "computer_science"
+    ],
+    [
+      "How do I use SQL joins",
+      "computer_science"
+    ],
+    [
+      "What is an inner join in SQL",
+      "computer_science"
+    ],
+    [
+      "Explain query relational data with sql select and join",
+      "computer_science"
+    ],
+    [
+      "Help me understand query relational data with sql select and join",
+      "computer_science"
+    ],
+    [
+      "What is a REST API",
+      "computer_science"
+    ],
+    [
+      "Explain GET POST PUT and DELETE",
+      "computer_science"
+    ],
+    [
+      "Explain understand http requests and rest apis",
+      "computer_science"
+    ],
+    [
+      "Help me understand understand http requests and rest apis",
+      "computer_science"
+    ],
+    [
+      "What is Git and GitHub",
+      "computer_science"
+    ],
+    [
+      "Explain commit branch and pull request",
+      "computer_science"
+    ],
+    [
+      "Explain use git for version control",
+      "computer_science"
+    ],
+    [
+      "Help me understand use git for version control",
+      "computer_science"
+    ],
+    [
+      "How do Python functions and return work",
+      "computer_science"
+    ],
+    [
+      "What is the difference between print and return",
+      "computer_science"
+    ],
+    [
+      "Explain write reusable python functions",
+      "computer_science"
+    ],
+    [
+      "Help me understand write reusable python functions",
+      "computer_science"
+    ],
+    [
+      "How do I handle errors in Python",
+      "computer_science"
+    ],
+    [
+      "Explain try except and with open",
+      "computer_science"
+    ],
+    [
+      "Explain handle python exceptions and files safely",
+      "computer_science"
+    ],
+    [
+      "Help me understand handle python exceptions and files safely",
+      "computer_science"
+    ],
+    [
+      "What is supervised versus unsupervised learning",
+      "data_science"
+    ],
+    [
+      "Explain classification and clustering",
+      "data_science"
+    ],
+    [
+      "Explain compare supervised and unsupervised machine learning",
+      "data_science"
+    ],
+    [
+      "Help me understand compare supervised and unsupervised machine learning",
+      "data_science"
+    ],
+    [
+      "What is overfitting in machine learning",
+      "data_science"
+    ],
+    [
+      "How can I reduce model overfitting",
+      "data_science"
+    ],
+    [
+      "Explain recognise overfitting and underfitting",
+      "data_science"
+    ],
+    [
+      "Help me understand recognise overfitting and underfitting",
+      "data_science"
+    ],
+    [
+      "What is k fold cross validation",
+      "data_science"
+    ],
+    [
+      "Why do data scientists use cross validation",
+      "data_science"
+    ],
+    [
+      "Explain use cross-validation to evaluate models",
+      "data_science"
+    ],
+    [
+      "Help me understand use cross-validation to evaluate models",
+      "data_science"
+    ],
+    [
+      "What is feature engineering",
+      "data_science"
+    ],
+    [
+      "How do I prepare features for a machine learning model",
+      "data_science"
+    ],
+    [
+      "Explain create useful machine-learning features",
+      "data_science"
+    ],
+    [
+      "Help me understand create useful machine-learning features",
+      "data_science"
+    ],
+    [
+      "What if my classification dataset is imbalanced",
+      "data_science"
+    ],
+    [
+      "Why is accuracy misleading for rare classes",
+      "data_science"
+    ],
+    [
+      "Explain evaluate models on imbalanced datasets",
+      "data_science"
+    ],
+    [
+      "Help me understand evaluate models on imbalanced datasets",
+      "data_science"
+    ],
+    [
+      "Which chart should I use for my data",
+      "data_science"
+    ],
+    [
+      "When should I use a bar chart or scatter plot",
+      "data_science"
+    ],
+    [
+      "Explain choose an appropriate chart for data",
+      "data_science"
+    ],
+    [
+      "Help me understand choose an appropriate chart for data",
+      "data_science"
+    ],
+    [
+      "What is a normal distribution",
+      "mathematics"
+    ],
+    [
+      "Explain binomial and normal distributions",
+      "mathematics"
+    ],
+    [
+      "Explain distinguish common probability distributions",
+      "mathematics"
+    ],
+    [
+      "Help me understand distinguish common probability distributions",
+      "mathematics"
+    ],
+    [
+      "How do I reference sources in academic writing",
+      "research_skills"
+    ],
+    [
+      "What is plagiarism and how do I avoid it",
+      "research_skills"
+    ],
+    [
+      "Explain use academic references and avoid plagiarism",
+      "research_skills"
+    ],
+    [
+      "Help me understand use academic references and avoid plagiarism",
+      "research_skills"
+    ],
+    [
+      "How do I write a literature review",
+      "research_skills"
+    ],
+    [
+      "What is a literature review in research",
+      "research_skills"
+    ],
+    [
+      "Explain plan a focused literature review",
+      "research_skills"
+    ],
+    [
+      "Help me understand plan a focused literature review",
+      "research_skills"
+    ],
+    [
+      "How can I tell if a claim is reliable",
+      "research_skills"
+    ],
+    [
+      "How do I evaluate evidence critically",
+      "research_skills"
+    ],
+    [
+      "Explain evaluate claims and evidence critically",
+      "research_skills"
+    ],
+    [
+      "Help me understand evaluate claims and evidence critically",
+      "research_skills"
+    ],
+    [
+      "How do I write a thesis statement",
+      "english_language"
+    ],
+    [
+      "How do I structure an argumentative essay",
+      "english_language"
+    ],
+    [
+      "Explain write a focused thesis and support an argument",
+      "english_language"
+    ],
+    [
+      "Help me understand write a focused thesis and support an argument",
+      "english_language"
+    ],
+    [
+      "When should I use a comma semicolon or colon",
+      "english_language"
+    ],
+    [
+      "Explain common punctuation rules",
+      "english_language"
+    ],
+    [
+      "Explain use commas, semicolons and colons clearly",
+      "english_language"
+    ],
+    [
+      "Help me understand use commas, semicolons and colons clearly",
+      "english_language"
+    ],
+    [
+      "What is the difference between paraphrasing and summarising",
+      "english_language"
+    ],
+    [
+      "How do I paraphrase without copying",
+      "english_language"
+    ],
+    [
+      "Explain paraphrase and summarise accurately",
+      "english_language"
+    ],
+    [
+      "Help me understand paraphrase and summarise accurately",
+      "english_language"
+    ],
+    [
+      "What is data minimisation",
+      "digital_literacy"
+    ],
+    [
+      "How can I protect my privacy online",
+      "digital_literacy"
+    ],
+    [
+      "Explain protect personal information online",
+      "digital_literacy"
+    ],
+    [
+      "Help me understand protect personal information online",
+      "digital_literacy"
+    ],
+    [
+      "How do I check if online information is true",
+      "digital_literacy"
+    ],
+    [
+      "How can I identify misinformation",
+      "digital_literacy"
+    ],
+    [
+      "Explain check online information and misinformation",
+      "digital_literacy"
+    ],
+    [
+      "Help me understand check online information and misinformation",
+      "digital_literacy"
+    ],
+    [
+      "How do I build a technology portfolio",
+      "career_exploration"
+    ],
+    [
+      "What makes a good data science project portfolio",
+      "career_exploration"
+    ],
+    [
+      "Explain build a portfolio that demonstrates practical skills",
+      "career_exploration"
+    ],
+    [
+      "Help me understand build a portfolio that demonstrates practical skills",
+      "career_exploration"
+    ],
+    [
+      "How do I plan a roadmap to learn artificial intelligence",
+      "career_exploration"
+    ],
+    [
+      "What should I learn before data science",
+      "career_exploration"
+    ],
+    [
+      "Explain create a realistic learning roadmap for a technical field",
+      "career_exploration"
+    ],
+    [
+      "Help me understand create a realistic learning roadmap for a technical field",
+      "career_exploration"
+    ],
+    [
+      "What is active recall and spaced repetition",
+      "active_learning"
+    ],
+    [
+      "How should I revise so I remember more",
+      "active_learning"
+    ],
+    [
+      "Explain combine active recall and spaced practice",
+      "active_learning"
+    ],
+    [
+      "Help me understand combine active recall and spaced practice",
+      "active_learning"
+    ],
+    [
+      "What is interleaved practice",
+      "active_learning"
+    ],
+    [
+      "Should I mix topics when studying",
+      "active_learning"
+    ],
+    [
+      "Explain use interleaving to practise related skills",
+      "active_learning"
+    ],
+    [
+      "Help me understand use interleaving to practise related skills",
+      "active_learning"
+    ],
+    [
+      "How can I know if I really understand a topic",
+      "active_learning"
+    ],
+    [
+      "What is metacognition in learning",
+      "active_learning"
+    ],
+    [
+      "Explain monitor understanding with metacognitive checks",
+      "active_learning"
+    ],
+    [
+      "Help me understand monitor understanding with metacognitive checks",
+      "active_learning"
+    ],
+    [
+      "What do command words mean in exam questions",
+      "exam_revision"
+    ],
+    [
+      "Explain compare evaluate describe and discuss",
+      "exam_revision"
+    ],
+    [
+      "Explain interpret common examination command words",
+      "exam_revision"
+    ],
+    [
+      "Help me understand interpret common examination command words",
+      "exam_revision"
     ]
   ],
   "knowledge_cards": [
@@ -4308,6 +5076,873 @@
         "scaling"
       ],
       "answer": "Algorithm analysis studies how resource use grows as input size n increases. Big O notation describes an upper-bound growth class, ignoring constant factors and lower-order terms. For example, a single pass through n items is O(n), while comparing every pair may be O(n²). Space complexity describes additional memory requirements. Big O is useful for comparing scaling, but actual performance also depends on constants, hardware, input structure and implementation."
+    },
+    {
+      "id": "functions-domain-range",
+      "title": "Understand function notation, domain and range",
+      "category": "mathematics",
+      "questions": [
+        "What are domain and range of a function",
+        "Explain function notation"
+      ],
+      "keywords": [
+        "function",
+        "domain",
+        "range",
+        "input",
+        "output"
+      ],
+      "answer": "A function assigns exactly one output to each permitted input. The domain is the set of allowed inputs, and the range is the set of outputs the function actually produces. In f(x), x is the input and f(x) is its output; f(3) means evaluate the rule at x = 3, not multiply f by 3. To find a domain, check restrictions such as division by zero or square roots of negative values in the real numbers. State any assumed number system."
+    },
+    {
+      "id": "trigonometry-right-triangles",
+      "title": "Use sine, cosine and tangent in right triangles",
+      "category": "mathematics",
+      "questions": [
+        "How do sine cosine and tangent work",
+        "What is SOH CAH TOA"
+      ],
+      "keywords": [
+        "trigonometry",
+        "sine",
+        "cosine",
+        "tangent",
+        "hypotenuse",
+        "opposite",
+        "adjacent"
+      ],
+      "answer": "For an acute angle θ in a right-angled triangle, sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, and tan θ = opposite/adjacent. The mnemonic SOH CAH TOA summarises these ratios. Identify the reference angle first, label the sides relative to it, and check that the calculator is in the required angle mode. These ratios connect an angle to side lengths; they are not interchangeable."
+    },
+    {
+      "id": "logarithms-laws",
+      "title": "Apply logarithm laws carefully",
+      "category": "mathematics",
+      "questions": [
+        "What are the laws of logarithms",
+        "How do I simplify log expressions"
+      ],
+      "keywords": [
+        "logarithm",
+        "log laws",
+        "indices",
+        "product rule",
+        "quotient rule",
+        "power rule"
+      ],
+      "answer": "A logarithm answers the question: to what power must a base be raised to produce a number? For positive a and x, log_a(x) is defined when a is positive and not 1. The main laws are log_a(xy) = log_a(x) + log_a(y), log_a(x/y) = log_a(x) − log_a(y), and log_a(x^k) = k log_a(x). The product and quotient laws require positive arguments. Do not split log_a(x+y) into separate logarithms; there is no such general rule."
+    },
+    {
+      "id": "sequences-arithmetic-geometric",
+      "title": "Distinguish arithmetic and geometric sequences",
+      "category": "mathematics",
+      "questions": [
+        "What is the difference between arithmetic and geometric sequences",
+        "How do I find the nth term of a sequence"
+      ],
+      "keywords": [
+        "sequence",
+        "arithmetic progression",
+        "geometric progression",
+        "common difference",
+        "common ratio",
+        "nth term"
+      ],
+      "answer": "An arithmetic sequence has a constant difference d between consecutive terms; its nth term is a_n = a_1 + (n−1)d. A geometric sequence has a constant multiplier r; its nth term is a_n = a_1 r^(n−1). Check the first few terms to decide whether differences or ratios are constant. A sequence rule describes terms in order, while a series is the sum of terms."
+    },
+    {
+      "id": "complex-numbers-intro",
+      "title": "Understand complex numbers and the imaginary unit",
+      "category": "mathematics",
+      "questions": [
+        "What are complex numbers",
+        "What does i mean in mathematics"
+      ],
+      "keywords": [
+        "complex number",
+        "imaginary unit",
+        "real part",
+        "imaginary part",
+        "i squared"
+      ],
+      "answer": "A complex number has the form a + bi, where a and b are real numbers and i is defined by i² = −1. The real part is a and the imaginary part is b. Powers of i repeat in a cycle: i, −1, −i, 1. When adding or subtracting complex numbers, combine real and imaginary parts separately. When multiplying, expand brackets and replace i² with −1."
+    },
+    {
+      "id": "kinematics-motion-graphs",
+      "title": "Interpret displacement-time and velocity-time graphs",
+      "category": "physics",
+      "questions": [
+        "How do I read motion graphs",
+        "What does the gradient of a velocity time graph mean"
+      ],
+      "keywords": [
+        "kinematics",
+        "displacement time graph",
+        "velocity time graph",
+        "gradient",
+        "area",
+        "acceleration"
+      ],
+      "answer": "On a displacement–time graph, gradient represents velocity. On a velocity–time graph, gradient represents acceleration and the signed area under the graph represents displacement. A horizontal line on a displacement–time graph means zero velocity; a horizontal line on a velocity–time graph means constant velocity. Always check axes and units, and distinguish distance from displacement."
+    },
+    {
+      "id": "newtons-laws",
+      "title": "Apply Newton's three laws of motion",
+      "category": "physics",
+      "questions": [
+        "Explain Newtons laws",
+        "How do I use F equals ma"
+      ],
+      "keywords": [
+        "Newton",
+        "force",
+        "inertia",
+        "acceleration",
+        "resultant force",
+        "F=ma"
+      ],
+      "answer": "Newton's first law says an object remains at rest or in uniform straight-line motion unless acted on by a resultant external force. The second law relates resultant force to rate of change of momentum; for constant mass, F = ma. The third law says interacting bodies exert equal and opposite forces on each other, acting on different bodies. Draw a free-body diagram and include only forces acting on the object being analysed."
+    },
+    {
+      "id": "circular-motion",
+      "title": "Understand uniform circular motion",
+      "category": "physics",
+      "questions": [
+        "What is centripetal acceleration",
+        "Why does an object moving in a circle accelerate"
+      ],
+      "keywords": [
+        "circular motion",
+        "centripetal",
+        "centripetal acceleration",
+        "angular speed",
+        "radius"
+      ],
+      "answer": "An object moving at constant speed in a circle is still accelerating because its velocity direction changes continuously. The acceleration is directed towards the centre and has magnitude a = v²/r, where v is speed and r is radius. The resultant force towards the centre is F = mv²/r. This inward resultant is not a new kind of force; it is provided by forces such as tension, friction or gravity."
+    },
+    {
+      "id": "thermal-energy-specific-heat",
+      "title": "Calculate thermal energy changes",
+      "category": "physics",
+      "questions": [
+        "What is specific heat capacity",
+        "How do I calculate energy transferred by heating"
+      ],
+      "keywords": [
+        "specific heat capacity",
+        "thermal energy",
+        "mass",
+        "temperature change",
+        "Q=mc delta T"
+      ],
+      "answer": "For a temperature change without a change of state, energy transferred is Q = mcΔT. Q is energy in joules, m is mass in kilograms, c is specific heat capacity in J kg⁻¹ K⁻¹, and ΔT is temperature change in kelvin or degrees Celsius. The numerical size of a temperature difference is the same in kelvin and Celsius. During a change of state, use latent heat instead: Q = mL."
+    },
+    {
+      "id": "electromagnetic-spectrum",
+      "title": "Compare the electromagnetic spectrum",
+      "category": "physics",
+      "questions": [
+        "What are the electromagnetic waves in order",
+        "How do electromagnetic waves differ"
+      ],
+      "keywords": [
+        "electromagnetic spectrum",
+        "radio",
+        "microwave",
+        "infrared",
+        "visible",
+        "ultraviolet",
+        "x-ray",
+        "gamma"
+      ],
+      "answer": "All electromagnetic waves are transverse waves that travel at the same speed in a vacuum. In order of increasing frequency, the spectrum is radio, microwave, infrared, visible, ultraviolet, X-ray and gamma. As frequency increases, wavelength decreases and photon energy increases. Different bands have different uses and potential hazards; exposure risk depends on frequency, intensity and duration. Avoid treating all electromagnetic radiation as equally penetrating or equally energetic."
+    },
+    {
+      "id": "acids-titration",
+      "title": "Understand acid-base titration calculations",
+      "category": "chemistry",
+      "questions": [
+        "How does acid base titration work",
+        "What is the purpose of an indicator in titration"
+      ],
+      "keywords": [
+        "titration",
+        "burette",
+        "pipette",
+        "indicator",
+        "endpoint",
+        "concentration"
+      ],
+      "answer": "A titration uses a solution of known concentration to determine an unknown concentration through a measured reaction volume. A pipette transfers a fixed volume of one solution, a burette delivers the other, and a suitable indicator helps identify the endpoint. The balanced equation gives the mole ratio. Calculate moles using n = cV with volume in dm³, then use the ratio to find the unknown. The endpoint is an experimental colour change and should be close to the equivalence point."
+    },
+    {
+      "id": "redox-oxidation-reduction",
+      "title": "Identify oxidation and reduction",
+      "category": "chemistry",
+      "questions": [
+        "How do I identify oxidation and reduction",
+        "What is a redox reaction"
+      ],
+      "keywords": [
+        "redox",
+        "oxidation",
+        "reduction",
+        "electron transfer",
+        "oxidation state"
+      ],
+      "answer": "Oxidation and reduction occur together in a redox reaction. In terms of electrons, oxidation is loss of electrons and reduction is gain of electrons. Oxidation can also be described as an increase in oxidation state; reduction is a decrease. An oxidising agent accepts electrons and is reduced, while a reducing agent donates electrons and is oxidised. Use oxidation-state changes to identify what happened to each species."
+    },
+    {
+      "id": "equilibrium-le-chatelier",
+      "title": "Predict changes to chemical equilibrium",
+      "category": "chemistry",
+      "questions": [
+        "Explain Le Chateliers principle",
+        "How does pressure affect equilibrium"
+      ],
+      "keywords": [
+        "equilibrium",
+        "Le Chatelier",
+        "concentration",
+        "pressure",
+        "temperature",
+        "catalyst"
+      ],
+      "answer": "At dynamic equilibrium in a closed system, forward and reverse reaction rates are equal and concentrations remain constant. Le Chatelier's principle predicts that a system responds to a change in conditions in a way that opposes that change. Increasing concentration favours the side that uses up the added species. Pressure changes matter for gaseous equilibria when the sides have different total gas moles. Temperature favours the endothermic direction when increased. A catalyst changes the rate of reaching equilibrium, not the equilibrium position."
+    },
+    {
+      "id": "organic-functional-groups",
+      "title": "Recognise common organic functional groups",
+      "category": "chemistry",
+      "questions": [
+        "What are functional groups in organic chemistry",
+        "How do I identify alcohols and carboxylic acids"
+      ],
+      "keywords": [
+        "organic chemistry",
+        "functional group",
+        "alkane",
+        "alkene",
+        "alcohol",
+        "carboxylic acid",
+        "ester"
+      ],
+      "answer": "A functional group is an atom or group of atoms that gives an organic compound characteristic reactions. Common examples include C=C in alkenes, –OH in alcohols, –COOH in carboxylic acids and –COO– in esters. Alkanes contain carbon–carbon single bonds and are generally less reactive than alkenes in addition reactions. Identify the functional group from the structural formula before predicting reactions, and check the exact conditions."
+    },
+    {
+      "id": "photosynthesis",
+      "title": "Explain photosynthesis and limiting factors",
+      "category": "biology",
+      "questions": [
+        "How does photosynthesis work",
+        "What factors affect the rate of photosynthesis"
+      ],
+      "keywords": [
+        "photosynthesis",
+        "chloroplast",
+        "chlorophyll",
+        "carbon dioxide",
+        "light intensity",
+        "limiting factor"
+      ],
+      "answer": "Photosynthesis transfers light energy into chemical energy stored in organic molecules. A simplified word equation is carbon dioxide + water → glucose + oxygen, with light energy and chlorophyll involved. The process occurs in chloroplasts in plants and algae. Light intensity, carbon dioxide concentration and temperature can limit the rate. Increasing one factor helps only until another factor becomes limiting. The equation is a summary; the actual process occurs through multiple linked reactions."
+    },
+    {
+      "id": "ecosystems-food-webs",
+      "title": "Interpret food chains and food webs",
+      "category": "biology",
+      "questions": [
+        "What is a food web",
+        "How does energy move through an ecosystem"
+      ],
+      "keywords": [
+        "ecosystem",
+        "food chain",
+        "food web",
+        "producer",
+        "consumer",
+        "decomposer",
+        "trophic level"
+      ],
+      "answer": "A food chain shows one pathway of feeding relationships, while a food web links many pathways in an ecosystem. Producers convert energy into chemical energy, consumers obtain energy by feeding, and decomposers break down organic material. Energy flows through trophic levels and much is transferred to the surroundings through respiration, movement and waste, so less energy is generally available at higher levels. Matter, unlike energy, is recycled through ecosystems."
+    },
+    {
+      "id": "homeostasis-feedback",
+      "title": "Understand homeostasis and negative feedback",
+      "category": "biology",
+      "questions": [
+        "What is homeostasis",
+        "Explain negative feedback in the human body"
+      ],
+      "keywords": [
+        "homeostasis",
+        "negative feedback",
+        "receptor",
+        "coordinator",
+        "effector",
+        "thermoregulation"
+      ],
+      "answer": "Homeostasis maintains a relatively stable internal environment despite external or internal changes. In negative feedback, a deviation from a normal range is detected by receptors; a coordination system processes the information; effectors act to oppose the deviation. For example, thermoregulation uses responses that help return body temperature towards its normal range. Negative feedback reduces the original change; it does not mean that every variable stays perfectly constant."
+    },
+    {
+      "id": "human-digestion",
+      "title": "Describe the human digestive system",
+      "category": "biology",
+      "questions": [
+        "How does digestion work",
+        "What is the role of enzymes in digestion"
+      ],
+      "keywords": [
+        "digestion",
+        "enzyme",
+        "amylase",
+        "protease",
+        "lipase",
+        "small intestine",
+        "absorption"
+      ],
+      "answer": "Digestion breaks large, insoluble food molecules into smaller molecules that can be absorbed. Mechanical digestion increases surface area, while enzymes catalyse chemical breakdown: amylases act on starch, proteases on proteins and lipases on lipids. Much absorption of digested nutrients occurs in the small intestine, whose villi provide a large surface area and a short diffusion distance. Enzymes have specific active sites and work best within suitable temperature and pH ranges."
+    },
+    {
+      "id": "immune-system-basics",
+      "title": "Explain the body's basic immune response",
+      "category": "biology",
+      "questions": [
+        "How does the immune system defend the body",
+        "What are antibodies and antigens"
+      ],
+      "keywords": [
+        "immune system",
+        "pathogen",
+        "antigen",
+        "antibody",
+        "white blood cell",
+        "vaccination"
+      ],
+      "answer": "The immune system helps protect the body from pathogens. Physical barriers such as skin provide first-line protection. White blood cells can engulf pathogens and produce antibodies that bind to specific antigens. Some immune cells form memory cells, allowing a faster response after later exposure to the same antigen. Vaccination safely presents an antigen or instructions for making it so the immune system can develop protection without relying on the person first experiencing the disease."
+    },
+    {
+      "id": "sorting-algorithms",
+      "title": "Compare common sorting algorithms",
+      "category": "computer_science",
+      "questions": [
+        "What is the difference between bubble sort and merge sort",
+        "Explain sorting algorithms"
+      ],
+      "keywords": [
+        "sorting",
+        "bubble sort",
+        "merge sort",
+        "insertion sort",
+        "time complexity",
+        "algorithm"
+      ],
+      "answer": "Sorting algorithms arrange data into an order. Bubble sort repeatedly compares adjacent items and swaps them when they are out of order; it is simple but usually O(n²). Merge sort divides data into smaller parts, sorts them and merges the results; its typical time complexity is O(n log n) with additional memory use. Choose an algorithm by considering input size, memory, stability requirements and implementation complexity."
+    },
+    {
+      "id": "search-algorithms",
+      "title": "Compare linear search and binary search",
+      "category": "computer_science",
+      "questions": [
+        "How does binary search work",
+        "When can I use binary search"
+      ],
+      "keywords": [
+        "linear search",
+        "binary search",
+        "sorted data",
+        "divide and conquer",
+        "complexity"
+      ],
+      "answer": "Linear search checks items one by one and works even when data is unsorted; its worst-case time is O(n). Binary search repeatedly halves the search interval and has O(log n) time, but it requires data to be sorted and random access to the middle element. At each step compare the target with the middle item and discard the half that cannot contain it. Check boundary conditions carefully when implementing it."
+    },
+    {
+      "id": "data-structures-stack-queue",
+      "title": "Choose between stacks, queues and linked lists",
+      "category": "computer_science",
+      "questions": [
+        "What is the difference between a stack and a queue",
+        "Explain common data structures"
+      ],
+      "keywords": [
+        "stack",
+        "queue",
+        "LIFO",
+        "FIFO",
+        "linked list",
+        "data structure"
+      ],
+      "answer": "A stack follows last-in, first-out (LIFO): the most recently added item is removed first. A queue follows first-in, first-out (FIFO): the earliest added item is removed first. A linked list stores elements in nodes connected by references, which can support flexible insertion and deletion but requires traversal to reach a position. Select a structure based on the operations the program needs and their time and memory costs."
+    },
+    {
+      "id": "sql-select-joins",
+      "title": "Query relational data with SQL SELECT and JOIN",
+      "category": "computer_science",
+      "questions": [
+        "How do I use SQL joins",
+        "What is an inner join in SQL"
+      ],
+      "keywords": [
+        "SQL",
+        "SELECT",
+        "WHERE",
+        "JOIN",
+        "INNER JOIN",
+        "LEFT JOIN",
+        "database query"
+      ],
+      "answer": "SQL SELECT retrieves data from tables. WHERE filters rows, ORDER BY sorts results and GROUP BY forms groups for aggregate calculations. An INNER JOIN returns rows with matching join keys in both tables; a LEFT JOIN keeps every row from the left table and includes matching right-side values when available. Join on the correct key and check whether duplicate matches can multiply rows. Use parameterised queries for user-supplied values rather than building SQL with string concatenation."
+    },
+    {
+      "id": "http-rest-api",
+      "title": "Understand HTTP requests and REST APIs",
+      "category": "computer_science",
+      "questions": [
+        "What is a REST API",
+        "Explain GET POST PUT and DELETE"
+      ],
+      "keywords": [
+        "HTTP",
+        "REST",
+        "API",
+        "GET",
+        "POST",
+        "PUT",
+        "DELETE",
+        "status code",
+        "JSON"
+      ],
+      "answer": "An API defines how software components communicate. A REST-style web API commonly exposes resources through HTTP methods: GET retrieves, POST often creates or triggers processing, PUT replaces or updates a resource, and DELETE requests removal. Responses include status codes and may contain JSON data. Treat status codes as signals, validate request and response data, use HTTPS, and protect credentials. Actual API behaviour depends on the documented contract."
+    },
+    {
+      "id": "git-version-control",
+      "title": "Use Git for version control",
+      "category": "computer_science",
+      "questions": [
+        "What is Git and GitHub",
+        "Explain commit branch and pull request"
+      ],
+      "keywords": [
+        "Git",
+        "GitHub",
+        "version control",
+        "commit",
+        "branch",
+        "merge",
+        "pull request"
+      ],
+      "answer": "Git records changes to files over time so developers can review, compare and restore versions. A commit is a saved snapshot with a message; a branch lets work proceed independently; merging integrates changes; a pull request proposes and reviews changes before they enter a shared branch. Keep commits focused, avoid committing secrets or generated files, and run tests before merging. Git is the version-control tool; GitHub is a hosting and collaboration platform."
+    },
+    {
+      "id": "python-functions-scope",
+      "title": "Write reusable Python functions",
+      "category": "computer_science",
+      "questions": [
+        "How do Python functions and return work",
+        "What is the difference between print and return"
+      ],
+      "keywords": [
+        "Python",
+        "function",
+        "parameter",
+        "argument",
+        "return",
+        "scope",
+        "docstring"
+      ],
+      "answer": "A Python function groups reusable instructions. Define it with def, accept inputs through parameters, and use return to send a result back to the caller. print displays text but does not return that text as the function result. Local variables normally belong to the function call. Use clear names, small responsibilities, helpful docstrings and tests for expected inputs and edge cases."
+    },
+    {
+      "id": "python-exceptions-files",
+      "title": "Handle Python exceptions and files safely",
+      "category": "computer_science",
+      "questions": [
+        "How do I handle errors in Python",
+        "Explain try except and with open"
+      ],
+      "keywords": [
+        "Python",
+        "exception",
+        "try",
+        "except",
+        "finally",
+        "with",
+        "file handling"
+      ],
+      "answer": "Exceptions signal that an operation could not complete normally. Use try for code that may fail and catch specific exceptions with except; avoid catching every exception without a reason. A finally block can run cleanup code. The with statement manages resources such as files and ensures they are closed when the block ends. Validate external input and provide useful error messages without exposing secrets or internal details."
+    },
+    {
+      "id": "supervised-unsupervised-learning",
+      "title": "Compare supervised and unsupervised machine learning",
+      "category": "data_science",
+      "questions": [
+        "What is supervised versus unsupervised learning",
+        "Explain classification and clustering"
+      ],
+      "keywords": [
+        "supervised learning",
+        "unsupervised learning",
+        "classification",
+        "regression",
+        "clustering",
+        "labels"
+      ],
+      "answer": "Supervised learning uses examples with target labels or values. Classification predicts categories, while regression predicts numerical values. Unsupervised learning looks for structure in data without a supplied target, such as grouping observations with clustering or representing data with dimensionality reduction. The right approach depends on the question and available labels. Evaluate results with methods appropriate to the task and avoid interpreting clusters as naturally true categories without validation."
+    },
+    {
+      "id": "overfitting-underfitting",
+      "title": "Recognise overfitting and underfitting",
+      "category": "data_science",
+      "questions": [
+        "What is overfitting in machine learning",
+        "How can I reduce model overfitting"
+      ],
+      "keywords": [
+        "overfitting",
+        "underfitting",
+        "generalisation",
+        "regularisation",
+        "validation",
+        "bias variance"
+      ],
+      "answer": "Overfitting occurs when a model fits training data too closely, including noise, and performs poorly on new data. Underfitting occurs when a model is too simple or poorly trained to capture useful patterns even in training data. Compare training and validation performance, use suitable regularisation, simplify overly complex models, gather representative data and tune with validation data. A final test set should remain untouched until model selection is complete."
+    },
+    {
+      "id": "cross-validation",
+      "title": "Use cross-validation to evaluate models",
+      "category": "data_science",
+      "questions": [
+        "What is k fold cross validation",
+        "Why do data scientists use cross validation"
+      ],
+      "keywords": [
+        "cross validation",
+        "k fold",
+        "stratified",
+        "model evaluation",
+        "validation"
+      ],
+      "answer": "In k-fold cross-validation, data is divided into k parts. The model is trained on k−1 folds and evaluated on the remaining fold; this repeats so each fold is used for validation. The scores are summarised to estimate how performance varies across splits. Use stratified folds for many classification tasks to preserve class proportions. Keep preprocessing inside a pipeline and use group-aware or time-aware splitting when observations are related or ordered."
+    },
+    {
+      "id": "feature-engineering",
+      "title": "Create useful machine-learning features",
+      "category": "data_science",
+      "questions": [
+        "What is feature engineering",
+        "How do I prepare features for a machine learning model"
+      ],
+      "keywords": [
+        "feature engineering",
+        "features",
+        "encoding",
+        "scaling",
+        "normalisation",
+        "categorical"
+      ],
+      "answer": "Feature engineering transforms raw variables into useful model inputs based on the problem and available information. Examples include extracting date parts, combining meaningful measurements or encoding categories. Fit scaling, imputation and encoding on training data only, then apply the fitted transformations to validation and test data. Avoid features that reveal the target or would not be available at prediction time. Document why each feature is meaningful and check for bias."
+    },
+    {
+      "id": "imbalanced-classification",
+      "title": "Evaluate models on imbalanced datasets",
+      "category": "data_science",
+      "questions": [
+        "What if my classification dataset is imbalanced",
+        "Why is accuracy misleading for rare classes"
+      ],
+      "keywords": [
+        "class imbalance",
+        "accuracy",
+        "precision",
+        "recall",
+        "F1",
+        "PR AUC",
+        "stratified"
+      ],
+      "answer": "When one class is much more common than another, a model can achieve high accuracy by mostly predicting the majority class while missing important minority cases. Inspect the confusion matrix and consider precision, recall, F1 and precision–recall curves alongside accuracy. Choose a metric based on the consequences of false positives and false negatives. Apply resampling only inside training folds and never before splitting in a way that leaks information."
+    },
+    {
+      "id": "data-visualisation-choice",
+      "title": "Choose an appropriate chart for data",
+      "category": "data_science",
+      "questions": [
+        "Which chart should I use for my data",
+        "When should I use a bar chart or scatter plot"
+      ],
+      "keywords": [
+        "data visualisation",
+        "bar chart",
+        "line chart",
+        "scatter plot",
+        "histogram",
+        "distribution"
+      ],
+      "answer": "Choose a chart that matches the question and data type. Bar charts compare categories; line charts show trends over an ordered axis such as time; scatter plots show relationships between two numerical variables; histograms show the distribution of one numerical variable. Label axes, units and categories, use honest scales, and avoid decorative effects that distort comparisons. A visible association does not establish causation."
+    },
+    {
+      "id": "probability-distributions",
+      "title": "Distinguish common probability distributions",
+      "category": "mathematics",
+      "questions": [
+        "What is a normal distribution",
+        "Explain binomial and normal distributions"
+      ],
+      "keywords": [
+        "probability distribution",
+        "normal distribution",
+        "binomial",
+        "mean",
+        "standard deviation",
+        "random variable"
+      ],
+      "answer": "A probability distribution describes possible values of a random variable and their probabilities. A binomial distribution models the number of successes in a fixed number of independent trials with the same success probability. A normal distribution is a continuous, symmetric, bell-shaped model described by its mean and standard deviation. Check assumptions before selecting a distribution; real data do not automatically follow a normal model."
+    },
+    {
+      "id": "academic-referencing",
+      "title": "Use academic references and avoid plagiarism",
+      "category": "research_skills",
+      "questions": [
+        "How do I reference sources in academic writing",
+        "What is plagiarism and how do I avoid it"
+      ],
+      "keywords": [
+        "referencing",
+        "citation",
+        "bibliography",
+        "plagiarism",
+        "paraphrase",
+        "academic integrity"
+      ],
+      "answer": "Academic referencing lets readers trace the evidence behind a claim. Record author or organisation, title, publication date and access details as required by the chosen style, and cite sources consistently. Paraphrasing means expressing an idea in your own structure and words while still acknowledging its source. Quotation marks are needed for exact wording. Do not invent references, cite sources you have not checked, or present another person's work as your own."
+    },
+    {
+      "id": "research-literature-review",
+      "title": "Plan a focused literature review",
+      "category": "research_skills",
+      "questions": [
+        "How do I write a literature review",
+        "What is a literature review in research"
+      ],
+      "keywords": [
+        "literature review",
+        "research question",
+        "synthesis",
+        "peer reviewed",
+        "search strategy"
+      ],
+      "answer": "A literature review maps and evaluates existing research relevant to a focused question. Define the scope, choose transparent search terms and databases, set inclusion criteria, and record why sources were selected. Organise findings by themes, methods or debates rather than summarising one paper at a time. Compare strengths, limitations and disagreements, identify gaps cautiously, and cite the original sources. A literature review is an evidence-based synthesis, not simply a list of abstracts."
+    },
+    {
+      "id": "critical-thinking-claims",
+      "title": "Evaluate claims and evidence critically",
+      "category": "research_skills",
+      "questions": [
+        "How can I tell if a claim is reliable",
+        "How do I evaluate evidence critically"
+      ],
+      "keywords": [
+        "critical thinking",
+        "claim",
+        "evidence",
+        "bias",
+        "source credibility",
+        "corroboration"
+      ],
+      "answer": "To evaluate a claim, identify exactly what is being asserted, what evidence supports it and whether the evidence is relevant. Check who produced the source, its expertise, methods, date, funding or conflicts, and whether independent sources corroborate it. Separate observation from interpretation and correlation from causation. Look for missing context, uncertainty and alternative explanations. Strong conclusions should be proportional to the quality and amount of evidence."
+    },
+    {
+      "id": "english-thesis-argument",
+      "title": "Write a focused thesis and support an argument",
+      "category": "english_language",
+      "questions": [
+        "How do I write a thesis statement",
+        "How do I structure an argumentative essay"
+      ],
+      "keywords": [
+        "thesis statement",
+        "argument",
+        "claim",
+        "evidence",
+        "counterargument",
+        "conclusion"
+      ],
+      "answer": "A thesis statement gives a focused answer to the essay question and signals the argument the writing will develop. Each body paragraph should make a relevant claim, support it with evidence and explain the connection to the thesis. Consider significant counterarguments fairly and respond with reasoning rather than dismissing them. The conclusion should synthesise the argument and answer the question without introducing major new evidence. Keep the structure aligned with the task and assessment criteria."
+    },
+    {
+      "id": "english-punctuation",
+      "title": "Use commas, semicolons and colons clearly",
+      "category": "english_language",
+      "questions": [
+        "When should I use a comma semicolon or colon",
+        "Explain common punctuation rules"
+      ],
+      "keywords": [
+        "punctuation",
+        "comma",
+        "semicolon",
+        "colon",
+        "independent clause",
+        "list"
+      ],
+      "answer": "A comma separates items, marks some introductory or parenthetical elements, and can join clauses only when used with an appropriate conjunction or structure. A semicolon can join closely related independent clauses or separate complex list items. A colon can introduce an explanation, example or list after a complete clause. Avoid comma splices, where two independent clauses are joined by a comma alone. Punctuation should make the sentence's structure and meaning clear."
+    },
+    {
+      "id": "english-paraphrasing-summary",
+      "title": "Paraphrase and summarise accurately",
+      "category": "english_language",
+      "questions": [
+        "What is the difference between paraphrasing and summarising",
+        "How do I paraphrase without copying"
+      ],
+      "keywords": [
+        "paraphrase",
+        "summary",
+        "main idea",
+        "academic writing",
+        "source attribution"
+      ],
+      "answer": "A paraphrase restates a specific passage in new wording and sentence structure while preserving its meaning and detail. A summary condenses the main ideas of a longer text. Both require understanding the source first, and both need attribution when the ideas are not your own. Changing a few words or rearranging phrases is not enough to make copied writing original. Compare your version with the source to check accuracy and avoid adding claims."
+    },
+    {
+      "id": "digital-privacy-data-minimisation",
+      "title": "Protect personal information online",
+      "category": "digital_literacy",
+      "questions": [
+        "What is data minimisation",
+        "How can I protect my privacy online"
+      ],
+      "keywords": [
+        "privacy",
+        "personal data",
+        "data minimisation",
+        "permissions",
+        "tracking",
+        "security"
+      ],
+      "answer": "Data minimisation means collecting and sharing only the personal information genuinely needed for a clear purpose. Before using an app or website, review what information it requests, why it needs it, who can access it and how long it may be kept. Use privacy settings, limit unnecessary permissions and avoid posting sensitive details publicly. A privacy notice should explain the service's practices, but users should still make careful choices about what they share."
+    },
+    {
+      "id": "media-literacy-misinformation",
+      "title": "Check online information and misinformation",
+      "category": "digital_literacy",
+      "questions": [
+        "How do I check if online information is true",
+        "How can I identify misinformation"
+      ],
+      "keywords": [
+        "media literacy",
+        "misinformation",
+        "fact check",
+        "source",
+        "reverse image",
+        "verification"
+      ],
+      "answer": "Pause before sharing surprising or emotional claims. Trace the claim to its original source, check the date and context, compare independent reputable sources, and look for evidence rather than relying on headlines or screenshots. Images and quotations can be reused out of context. Fact-checking sites can help, but inspect their cited evidence too. If a claim cannot be verified, describe it as unconfirmed rather than repeating it as fact."
+    },
+    {
+      "id": "career-portfolio-projects",
+      "title": "Build a portfolio that demonstrates practical skills",
+      "category": "career_exploration",
+      "questions": [
+        "How do I build a technology portfolio",
+        "What makes a good data science project portfolio"
+      ],
+      "keywords": [
+        "portfolio",
+        "project",
+        "GitHub",
+        "README",
+        "reproducibility",
+        "demonstration"
+      ],
+      "answer": "A strong technical portfolio shows how you think and what you can build. Choose a focused problem, explain the motivation, document the data source and permissions, describe methods and evaluation, and show limitations. Include readable code, a clear README, reproducible setup instructions and screenshots or a live demo when appropriate. Do not overstate results or publish private data, API keys or credentials. A few well-explained projects are more useful than many unfinished copies."
+    },
+    {
+      "id": "career-learning-roadmap",
+      "title": "Create a realistic learning roadmap for a technical field",
+      "category": "career_exploration",
+      "questions": [
+        "How do I plan a roadmap to learn artificial intelligence",
+        "What should I learn before data science"
+      ],
+      "keywords": [
+        "learning roadmap",
+        "programming",
+        "mathematics",
+        "statistics",
+        "projects",
+        "career"
+      ],
+      "answer": "A learning roadmap should connect foundations, practice and evidence of progress. For data and AI, a common sequence is programming fundamentals, mathematics and statistics, data handling, model concepts, evaluation, responsible use and progressively larger projects. Adjust the order to your current knowledge and goals, and practise each new idea rather than only watching lessons. Set small milestones and review the plan regularly. A roadmap is guidance, not a universal prerequisite list."
+    },
+    {
+      "id": "study-active-recall-spaced-practice",
+      "title": "Combine active recall and spaced practice",
+      "category": "active_learning",
+      "questions": [
+        "What is active recall and spaced repetition",
+        "How should I revise so I remember more"
+      ],
+      "keywords": [
+        "active recall",
+        "spaced practice",
+        "retrieval practice",
+        "revision",
+        "memory"
+      ],
+      "answer": "Active recall means trying to retrieve an idea from memory before checking notes. Spaced practice revisits material across multiple sessions rather than concentrating all revision in one sitting. Use short questions, flashcards, blank-page explanations and mixed practice, then check and correct errors. Increase the interval when recall is secure and shorten it when a topic remains difficult. These methods support learning, but the schedule should remain realistic and include rest."
+    },
+    {
+      "id": "study-interleaving",
+      "title": "Use interleaving to practise related skills",
+      "category": "active_learning",
+      "questions": [
+        "What is interleaved practice",
+        "Should I mix topics when studying"
+      ],
+      "keywords": [
+        "interleaving",
+        "mixed practice",
+        "blocked practice",
+        "transfer",
+        "revision"
+      ],
+      "answer": "Interleaving mixes related problem types or topics across a practice session instead of completing a long block of only one type. It can help learners notice which method fits a question and improve transfer, although it may feel harder than blocked practice. First learn the basic method, then mix similar question types and explain why each method applies. Avoid mixing so many unfamiliar topics that the learning goal becomes unclear."
+    },
+    {
+      "id": "study-metacognition",
+      "title": "Monitor understanding with metacognitive checks",
+      "category": "active_learning",
+      "questions": [
+        "How can I know if I really understand a topic",
+        "What is metacognition in learning"
+      ],
+      "keywords": [
+        "metacognition",
+        "self explanation",
+        "confidence",
+        "reflection",
+        "learning strategy"
+      ],
+      "answer": "Metacognition is thinking about and regulating your own learning. Before a task, identify what you know and choose a strategy; during it, check whether the strategy is working; afterwards, compare your result with the goal and decide what to change. Confidence alone is not proof of understanding. Try explaining an idea without notes, solving a new example and checking the reasoning. Record specific gaps rather than judging yourself globally."
+    },
+    {
+      "id": "exam-command-words",
+      "title": "Interpret common examination command words",
+      "category": "exam_revision",
+      "questions": [
+        "What do command words mean in exam questions",
+        "Explain compare evaluate describe and discuss"
+      ],
+      "keywords": [
+        "command words",
+        "describe",
+        "explain",
+        "compare",
+        "evaluate",
+        "analyse",
+        "examine"
+      ],
+      "answer": "Command words indicate the kind of response a question expects, but their exact meaning can vary by subject and awarding body. Describe usually asks for relevant features; explain asks for reasons or mechanisms; compare asks for similarities and differences; analyse asks you to examine relationships or evidence; evaluate asks for a reasoned judgement using criteria. Check the subject's official guidance and mark scheme where available rather than assuming every board uses identical definitions."
     }
   ]
 }
