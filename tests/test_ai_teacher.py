@@ -49,6 +49,12 @@ class AITeacherTests(unittest.TestCase):
         self.assertIn("If a learner asks for a hint", prompt)
         self.assertIn("worked solution", prompt)
 
+    def test_system_prompt_synthesises_multiple_retrieved_lessons_without_overclaiming(self):
+        prompt = build_system_prompt(None, "Lesson A: fractions\\nLesson B: ratios")
+        self.assertIn("compare and combine", prompt)
+        self.assertIn("not as a claim that the library covers the whole subject", prompt)
+        self.assertIn("answer from general knowledge only when", prompt)
+
     def test_system_prompt_has_subject_specific_quality_checks(self):
         prompt = build_system_prompt(None)
         for phrase in ("substitution", "sign convention", "mole ratios",
