@@ -40,8 +40,10 @@ The main Streamlit app is designed around the learner rather than development mi
 
 | Workspace | What a learner can do |
 |---|---|
-| Welcome | Explore the learning workspaces through a photo-led launchpad and direct actions |\n| Dashboard | Review your saved learning snapshot, subject confidence and next priorities |
-| Student Navigator | Ask questions against a bundled offline learning library, explore source-backed exam notes and choose a next study action |\n| My learning profile | Select an education level from middle school through BS, record subjects, choose a field and self-rate confidence |
+| Welcome | Explore the learning workspaces through a photo-led launchpad and direct actions |
+| Dashboard | Review your saved learning snapshot, subject confidence and next priorities |
+| Student Navigator | Ask questions against a bundled offline learning library, explore source-backed exam notes and choose a next study action |
+| My learning profile | Select an education level from middle school through BS, record subjects, choose a field and self-rate confidence |
 | Career pathways | Explore preparation areas, degree families and small project ideas across engineering, computing/AI, medicine/health, economics/business, sciences, social sciences and design |
 | Study planner | Turn self-reported priorities and available weekly time into a simple study allocation |
 | Research insights | Inspect public-dataset experiments and compare machine-learning model families |
