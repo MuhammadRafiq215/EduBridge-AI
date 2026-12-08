@@ -22,6 +22,14 @@ class AITeacherEvaluationDatasetTests(unittest.TestCase):
                 self.assertGreaterEqual(len(case["red_flags"]), 1)
                 self.assertTrue(case["reviewer_required"])
 
+    def test_ai_teacher_uses_one_shared_chat_input(self):
+        source = (Path(__file__).resolve().parents[1] / "src" / "ai_teacher_ui.py").read_text(encoding="utf-8")
+        self.assertEqual(
+            source.count('st.chat_input("Ask your AI Teacher anything about learning...'),
+            1,
+        )
+        self.assertNotIn("Search reviewed exam and qualification information...", source)
+
     def test_evaluation_covers_core_subjects_and_careers(self):
         subjects = {case["subject"] for case in self.dataset["cases"]}
         self.assertTrue({
