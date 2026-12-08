@@ -813,7 +813,7 @@ elif page == "Dashboard":
                     f'<div class="eb-onboard-card"><span class="eb-onboard-number">{number}</span><h3>{title}</h3><p>{description}</p></div>',
                     unsafe_allow_html=True,
                 )
-        st.markdown('<div class="eb-onboard-note"><strong>When you're ready for a personalised workspace</strong><p>Sign in, review the account requirements, then create a learning profile. Your profile is used for your own guidance; it is not used to rank you against other students.</p></div>', unsafe_allow_html=True)
+        st.markdown('<div class="eb-onboard-note"><strong>When you are ready for a personalised workspace</strong><p>Sign in, review the account requirements, then create a learning profile. Your profile is used for your own guidance; it is not used to rank you against other students.</p></div>', unsafe_allow_html=True)
         if st.button("Go to account & privacy", key="dash_guest_account", type="primary", use_container_width=True):
             st.session_state["navigate_to_workspace"] = "Account & privacy"
             st.rerun()
