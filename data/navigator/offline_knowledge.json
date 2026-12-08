@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "dataset_name": "EduBridge Offline Learning Library",
-  "dataset_version": "2.1.0",
-  "description": "Expanded original, curated learning library spanning study skills, mathematics, physics, chemistry, biology, computer science, data science, research, English, digital literacy and career exploration. General explanations are not a substitute for current official specifications or expert advice. Includes an explicit quadratic-functions lesson with graph interpretation, vertex, symmetry, roots, domain and range.",
+  "dataset_version": "2.2.0",
+  "description": "Expanded original, curated learning library with additional mathematics, physics, chemistry, biology, computer science, data science and English lessons. Retrieval includes character n-gram matching to better handle common student spelling mistakes. General explanations are distinct from verified exam specifications.",
   "training_examples": [
     [
       "Help me make a realistic study timetable",
@@ -1059,6 +1059,166 @@
     [
       "Can you explain concept mapping",
       "active_learning"
+    ],
+    [
+      "How do derivatives describe a gradient?",
+      "mathematics"
+    ],
+    [
+      "Explain differentiation with an example",
+      "mathematics"
+    ],
+    [
+      "What does integration measure?",
+      "mathematics"
+    ],
+    [
+      "How is integration the reverse of differentiation?",
+      "mathematics"
+    ],
+    [
+      "What is a vector and how do I find its magnitude?",
+      "mathematics"
+    ],
+    [
+      "Explain logarithms and powers",
+      "mathematics"
+    ],
+    [
+      "What is momentum?",
+      "physics"
+    ],
+    [
+      "Explain impulse and change in momentum",
+      "physics"
+    ],
+    [
+      "What is the difference between heat and temperature?",
+      "physics"
+    ],
+    [
+      "Explain electric fields simply",
+      "physics"
+    ],
+    [
+      "What is dynamic equilibrium?",
+      "chemistry"
+    ],
+    [
+      "Explain Le Chatelier's principle",
+      "chemistry"
+    ],
+    [
+      "How do I identify functional groups?",
+      "chemistry"
+    ],
+    [
+      "What are dominant and recessive alleles?",
+      "biology"
+    ],
+    [
+      "Explain inheritance with a Punnett square",
+      "biology"
+    ],
+    [
+      "How do vaccines help the immune system?",
+      "biology"
+    ],
+    [
+      "What is a computer network?",
+      "computer_science"
+    ],
+    [
+      "Explain LAN and WAN",
+      "computer_science"
+    ],
+    [
+      "What is cybersecurity?",
+      "computer_science"
+    ],
+    [
+      "Explain authentication and encryption",
+      "computer_science"
+    ],
+    [
+      "What is a neural network?",
+      "data_science"
+    ],
+    [
+      "Explain precision recall and F1 score",
+      "data_science"
+    ],
+    [
+      "How do I choose a classification metric?",
+      "data_science"
+    ],
+    [
+      "What are nouns verbs adjectives and adverbs?",
+      "english_language"
+    ],
+    [
+      "Explain parts of speech with an example",
+      "english_language"
+    ],
+    [
+      "Can you explain a qudratic function?",
+      "mathematics"
+    ],
+    [
+      "I typed the topic wrong can you still understand it",
+      "concept_learning"
+    ],
+    [
+      "Please explain this in easy words",
+      "concept_learning"
+    ],
+    [
+      "Can you give me an example and then test me",
+      "concept_learning"
+    ],
+    [
+      "I do not understand this concept at all",
+      "concept_learning"
+    ],
+    [
+      "What is a derivative in calculus?",
+      "mathematics"
+    ],
+    [
+      "Can you teach me integration step by step?",
+      "mathematics"
+    ],
+    [
+      "What is the law of conservation of momentum?",
+      "physics"
+    ],
+    [
+      "Explain temperature and internal energy",
+      "physics"
+    ],
+    [
+      "What happens at chemical equilibrium?",
+      "chemistry"
+    ],
+    [
+      "What is a functional group in chemistry?",
+      "chemistry"
+    ],
+    [
+      "How do genes and alleles affect inheritance?",
+      "biology"
+    ],
+    [
+      "What is an artificial neural network?",
+      "data_science"
+    ],
+    [
+      "How do I calculate precision and recall?",
+      "data_science"
+    ],
+    [
+      "Please explain English grammar with examples",
+      "english_language"
     ]
   ],
   "knowledge_cards": [
@@ -2735,6 +2895,458 @@
         "domain and range"
       ],
       "answer": "A quadratic function is a rule where the highest power of the input x is 2. Its general form is f(x) = ax² + bx + c, where a, b and c are constants and a is not zero. For example, f(x) = x² gives outputs 0, 1, 4 and 9 when x is 0, 1, 2 and 3. When you draw its graph, you get a U-shaped or upside-down U-shaped curve called a parabola. If a is positive, the curve opens upwards and has a minimum turning point; if a is negative, it opens downwards and has a maximum turning point. The turning point is called the vertex. The axis of symmetry is the vertical line through the vertex. The roots or x-intercepts are the input values for which f(x) = 0. Worked example: for f(x) = x² - 4x + 3, factorise to get (x - 1)(x - 3), so the roots are x = 1 and x = 3. The vertex lies halfway between the roots at x = 2; substituting gives f(2) = -1, so the vertex is (2, -1) and the axis of symmetry is x = 2. Since the coefficient of x² is positive, the parabola opens upwards. The domain is all real numbers and the range is y ≥ -1. To sketch a quadratic, identify its opening direction, find the vertex and axis of symmetry, calculate the roots if they exist, and choose a few extra points."
+    },
+    {
+      "id": "math-derivatives",
+      "category": "mathematics",
+      "title": "Understand derivatives and gradients",
+      "questions": [
+        "What is a derivative?",
+        "Explain differentiation simply",
+        "How do I find the gradient of a curve?"
+      ],
+      "keywords": [
+        "derivative",
+        "differentiation",
+        "gradient",
+        "rate of change",
+        "tangent",
+        "calculus"
+      ],
+      "examples": [
+        "If f(x)=x², then f'(x)=2x"
+      ],
+      "concepts": [
+        "instantaneous rate of change",
+        "gradient function",
+        "tangent"
+      ],
+      "answer": "A derivative tells you how quickly a function changes at a particular input. On a graph, it gives the gradient of the tangent to the curve at that point. For example, if f(x)=x², then f'(x)=2x, so at x=3 the gradient is 6. Differentiation is useful for describing motion, growth and maximum or minimum values. To differentiate a power term xⁿ, multiply by n and reduce the power by one: d(xⁿ)/dx = nxⁿ⁻¹. Always check the domain and any conditions in the question."
+    },
+    {
+      "id": "math-integration",
+      "category": "mathematics",
+      "title": "Understand integration as accumulation",
+      "questions": [
+        "What is integration?",
+        "Explain indefinite integrals",
+        "How is integration related to differentiation?"
+      ],
+      "keywords": [
+        "integration",
+        "integral",
+        "antiderivative",
+        "area under curve",
+        "accumulation",
+        "constant of integration"
+      ],
+      "examples": [
+        "∫x² dx = x³/3 + C"
+      ],
+      "concepts": [
+        "reverse differentiation",
+        "area",
+        "accumulation"
+      ],
+      "answer": "Integration can be understood as reverse differentiation and as a way to measure accumulated change. An indefinite integral gives a family of antiderivatives, so include a constant C. For example, ∫x² dx = x³/3 + C because differentiating x³/3 gives x². A definite integral between two limits measures signed area or accumulated quantity over that interval. Check the limits, units and whether the question asks for total area or signed area."
+    },
+    {
+      "id": "math-vectors",
+      "category": "mathematics",
+      "title": "Understand vectors and their components",
+      "questions": [
+        "What is a vector?",
+        "Explain vector addition",
+        "How do I find the magnitude of a vector?"
+      ],
+      "keywords": [
+        "vector",
+        "magnitude",
+        "direction",
+        "components",
+        "resultant",
+        "scalar"
+      ],
+      "examples": [
+        "(3,4) has magnitude 5"
+      ],
+      "concepts": [
+        "magnitude",
+        "direction",
+        "vector components"
+      ],
+      "answer": "A vector has both magnitude and direction, unlike a scalar which has magnitude only. A displacement of 3 units east is a vector; a distance of 3 units is a scalar. In two dimensions, a vector can be written as (a,b). Its magnitude is √(a²+b²), so vector (3,4) has magnitude 5. Add vectors by adding corresponding components. Keep directions and signs consistent, and distinguish a vector's magnitude from its components."
+    },
+    {
+      "id": "math-logarithms",
+      "category": "mathematics",
+      "title": "Understand logarithms and index laws",
+      "questions": [
+        "What is a logarithm?",
+        "Explain log rules",
+        "How do logarithms undo powers?"
+      ],
+      "keywords": [
+        "logarithm",
+        "log",
+        "exponent",
+        "indices",
+        "power",
+        "base"
+      ],
+      "examples": [
+        "log₂(8)=3 because 2³=8"
+      ],
+      "concepts": [
+        "inverse operations",
+        "exponential form",
+        "log laws"
+      ],
+      "answer": "A logarithm answers the question: what power must a base be raised to in order to make a given number? For example, log₂(8)=3 because 2³=8. Logarithms and exponentials are inverse operations. For positive values, useful laws include log(ab)=log(a)+log(b), log(a/b)=log(a)-log(b), and log(aⁿ)=n log(a), when the base is the same. The argument of a real logarithm must be positive."
+    },
+    {
+      "id": "physics-momentum",
+      "category": "physics",
+      "title": "Understand momentum and impulse",
+      "questions": [
+        "What is momentum in physics?",
+        "Explain impulse",
+        "How does conservation of momentum work?"
+      ],
+      "keywords": [
+        "momentum",
+        "impulse",
+        "collision",
+        "conservation",
+        "force",
+        "mass",
+        "velocity"
+      ],
+      "examples": [
+        "p=mv",
+        "impulse=change in momentum"
+      ],
+      "concepts": [
+        "momentum",
+        "impulse",
+        "conservation law"
+      ],
+      "answer": "Momentum describes the motion of an object and is the product of mass and velocity: p=mv. It is a vector, so direction matters. Impulse is the change in momentum and is equal to force multiplied by the time for which the force acts when the force is constant. In an isolated system with no net external force, total momentum before an interaction equals total momentum after it. Choose a positive direction and use signs consistently when solving collision problems."
+    },
+    {
+      "id": "physics-thermal",
+      "category": "physics",
+      "title": "Understand temperature, heat and internal energy",
+      "questions": [
+        "What is the difference between heat and temperature?",
+        "Explain internal energy",
+        "How does specific heat capacity work?"
+      ],
+      "keywords": [
+        "temperature",
+        "heat",
+        "internal energy",
+        "specific heat capacity",
+        "thermal energy",
+        "conduction"
+      ],
+      "examples": [
+        "ΔE=mcΔT"
+      ],
+      "concepts": [
+        "particle model",
+        "energy transfer",
+        "specific heat capacity"
+      ],
+      "answer": "Temperature describes how hot or cold something is and is related to the average energy of its particles. Heat is energy transferred because of a temperature difference. Internal energy is the total microscopic kinetic and potential energy of the particles in a system. For a temperature change without a change of state, the energy transfer can be calculated using ΔE=mcΔT, where m is mass, c is specific heat capacity and ΔT is temperature change. During a change of state, latent heat is involved instead."
+    },
+    {
+      "id": "physics-fields",
+      "category": "physics",
+      "title": "Understand electric fields",
+      "questions": [
+        "What is an electric field?",
+        "Explain electric field strength",
+        "How do field lines show direction?"
+      ],
+      "keywords": [
+        "electric field",
+        "field strength",
+        "charge",
+        "force",
+        "field lines",
+        "potential"
+      ],
+      "examples": [
+        "E=F/Q"
+      ],
+      "concepts": [
+        "electric charge",
+        "field direction",
+        "force per unit charge"
+      ],
+      "answer": "An electric field is a region where an electric charge experiences a force. Electric field strength is force per unit positive test charge: E=F/Q. Field-line arrows show the direction a positive test charge would move. Lines point away from positive charges and towards negative charges. Closer field lines represent a stronger field in a field diagram. Be careful to distinguish electric field strength from electric potential and potential difference."
+    },
+    {
+      "id": "chem-equilibrium",
+      "category": "chemistry",
+      "title": "Understand dynamic chemical equilibrium",
+      "questions": [
+        "What is chemical equilibrium?",
+        "Explain Le Chatelier's principle",
+        "Why does equilibrium move when conditions change?"
+      ],
+      "keywords": [
+        "equilibrium",
+        "reversible reaction",
+        "Le Chatelier",
+        "concentration",
+        "pressure",
+        "temperature"
+      ],
+      "examples": [
+        "reactants ⇌ products"
+      ],
+      "concepts": [
+        "forward reaction",
+        "reverse reaction",
+        "dynamic equilibrium"
+      ],
+      "answer": "Dynamic equilibrium occurs in a closed system when the forward and reverse reactions continue at equal rates. The concentrations of reactants and products remain constant, but the reactions have not stopped. Le Chatelier's principle says that when conditions change, the equilibrium position shifts in the direction that opposes the change. Concentration, pressure for gaseous systems and temperature can affect the position. A catalyst speeds up both directions equally and does not change the equilibrium position."
+    },
+    {
+      "id": "chem-organic",
+      "category": "chemistry",
+      "title": "Recognise common organic functional groups",
+      "questions": [
+        "What are functional groups in organic chemistry?",
+        "Explain alcohols and carboxylic acids",
+        "How do I identify an alkene?"
+      ],
+      "keywords": [
+        "organic chemistry",
+        "functional group",
+        "alkane",
+        "alkene",
+        "alcohol",
+        "carboxylic acid",
+        "ester"
+      ],
+      "examples": [
+        "-OH alcohol",
+        "C=C alkene",
+        "-COOH carboxylic acid"
+      ],
+      "concepts": [
+        "homologous series",
+        "functional group",
+        "organic structure"
+      ],
+      "answer": "A functional group is the part of an organic molecule responsible for characteristic reactions. An alkene contains a carbon-carbon double bond, C=C. An alcohol contains the hydroxyl group, -OH. A carboxylic acid contains -COOH, while an ester contains the -COO- linkage between carbon groups. Identify the functional group from the displayed structure before naming the compound or predicting reactions. The rest of the carbon chain can affect physical properties such as boiling point."
+    },
+    {
+      "id": "bio-inheritance",
+      "category": "biology",
+      "title": "Understand inheritance, genes and alleles",
+      "questions": [
+        "What is inheritance in biology?",
+        "Explain dominant and recessive alleles",
+        "How do Punnett squares work?"
+      ],
+      "keywords": [
+        "inheritance",
+        "gene",
+        "allele",
+        "dominant",
+        "recessive",
+        "genotype",
+        "phenotype",
+        "Punnett square"
+      ],
+      "examples": [
+        "Aa × Aa gives possible genotypes AA, Aa, Aa, aa"
+      ],
+      "concepts": [
+        "genotype",
+        "phenotype",
+        "allele",
+        "probability"
+      ],
+      "answer": "Inheritance is the passing of genetic information from parents to offspring. A gene is a section of DNA, and different versions of a gene are called alleles. An organism's genotype is its allele combination; its phenotype is the observable characteristic influenced by genotype and environment. In a simple dominant-recessive model, one dominant allele can determine the phenotype, while a recessive phenotype usually requires two recessive alleles. A Punnett square lists possible allele combinations and helps calculate probabilities, not guarantees for an individual child."
+    },
+    {
+      "id": "bio-immunity",
+      "category": "biology",
+      "title": "Understand the immune system and vaccination",
+      "questions": [
+        "How does the immune system work?",
+        "What is vaccination?",
+        "Explain antibodies and memory cells"
+      ],
+      "keywords": [
+        "immune system",
+        "immunity",
+        "antibody",
+        "antigen",
+        "vaccination",
+        "memory cells",
+        "pathogen"
+      ],
+      "examples": [
+        "antigen recognition → immune response → memory cells"
+      ],
+      "concepts": [
+        "pathogens",
+        "antigens",
+        "antibodies",
+        "immune memory"
+      ],
+      "answer": "The immune system helps protect the body from pathogens. Some white blood cells recognise foreign antigens and help coordinate a response. B lymphocytes can produce antibodies that bind to specific antigens, while memory cells can help the body respond more quickly if it encounters the same antigen again. Vaccines safely train immune recognition without requiring a person to experience the full disease. Different vaccines work in different ways, and protection varies by vaccine and individual."
+    },
+    {
+      "id": "cs-networks",
+      "category": "computer_science",
+      "title": "Understand computer networks and the internet",
+      "questions": [
+        "What is a computer network?",
+        "Explain the difference between LAN and WAN",
+        "How does data travel across the internet?"
+      ],
+      "keywords": [
+        "network",
+        "LAN",
+        "WAN",
+        "router",
+        "switch",
+        "packet",
+        "IP address",
+        "internet"
+      ],
+      "examples": [
+        "device → router → network → destination server"
+      ],
+      "concepts": [
+        "packet switching",
+        "network devices",
+        "protocols"
+      ],
+      "answer": "A computer network connects devices so they can exchange data and share resources. A LAN covers a limited area such as a school, while a WAN connects devices across larger geographical areas. A switch connects devices within a local network; a router forwards data between networks. Internet data is commonly divided into packets, which are addressed and routed towards a destination. Protocols such as IP and TCP help devices address and reliably exchange information."
+    },
+    {
+      "id": "cs-security",
+      "category": "computer_science",
+      "title": "Understand basic cybersecurity principles",
+      "questions": [
+        "What is cybersecurity?",
+        "Explain authentication and encryption",
+        "How can I protect an account?"
+      ],
+      "keywords": [
+        "cybersecurity",
+        "authentication",
+        "encryption",
+        "privacy",
+        "security",
+        "phishing",
+        "multi factor"
+      ],
+      "examples": [
+        "authentication checks identity; encryption protects data confidentiality"
+      ],
+      "concepts": [
+        "confidentiality",
+        "integrity",
+        "availability",
+        "authentication"
+      ],
+      "answer": "Cybersecurity is the practice of protecting systems, accounts and information. The confidentiality, integrity and availability model is a useful way to describe security goals. Authentication checks who is signing in; authorisation controls what an authenticated user may do. Encryption makes data unreadable to people without the appropriate key. Good everyday protection includes unique passwords, multi-factor authentication where available, software updates and checking links before opening them. Never share passwords or verification codes."
+    },
+    {
+      "id": "data-neural-networks",
+      "category": "data_science",
+      "title": "Understand neural networks at a high level",
+      "questions": [
+        "What is a neural network?",
+        "Explain artificial neurons",
+        "How does a neural network learn?"
+      ],
+      "keywords": [
+        "neural network",
+        "artificial intelligence",
+        "neurons",
+        "weights",
+        "bias",
+        "activation",
+        "training"
+      ],
+      "examples": [
+        "inputs → weighted combination → activation → output"
+      ],
+      "concepts": [
+        "weights",
+        "biases",
+        "activation functions",
+        "training"
+      ],
+      "answer": "A neural network is a machine-learning model made of connected computational units often called artificial neurons. Each unit combines inputs using weights and a bias, then applies an activation function. During training, the model compares predictions with target values, calculates a loss and adjusts parameters to reduce that loss. Neural networks can learn complex patterns, but they need suitable data, evaluation and safeguards. A good training score alone does not prove that a model will perform well on new data."
+    },
+    {
+      "id": "data-metrics",
+      "category": "data_science",
+      "title": "Choose evaluation metrics for a classification model",
+      "questions": [
+        "What is precision and recall?",
+        "Explain a confusion matrix",
+        "When should I use F1 score?"
+      ],
+      "keywords": [
+        "precision",
+        "recall",
+        "F1",
+        "accuracy",
+        "confusion matrix",
+        "classification metrics"
+      ],
+      "examples": [
+        "precision=TP/(TP+FP)",
+        "recall=TP/(TP+FN)"
+      ],
+      "concepts": [
+        "true positive",
+        "false positive",
+        "false negative",
+        "class imbalance"
+      ],
+      "answer": "A confusion matrix counts true positives, false positives, true negatives and false negatives. Accuracy is the fraction of all predictions that are correct, but it can be misleading when classes are imbalanced. Precision measures how many predicted positives are actually positive: TP/(TP+FP). Recall measures how many actual positives were found: TP/(TP+FN). The F1 score is the harmonic mean of precision and recall. Choose a metric based on the real cost of different errors and report the test data used."
+    },
+    {
+      "id": "english-grammar",
+      "category": "english_language",
+      "title": "Understand parts of speech in English",
+      "questions": [
+        "What are nouns verbs and adjectives?",
+        "Explain parts of speech",
+        "How do I identify an adverb?"
+      ],
+      "keywords": [
+        "grammar",
+        "noun",
+        "verb",
+        "adjective",
+        "adverb",
+        "parts of speech",
+        "sentence"
+      ],
+      "examples": [
+        "The careful student writes clearly."
+      ],
+      "concepts": [
+        "noun",
+        "verb",
+        "adjective",
+        "adverb"
+      ],
+      "answer": "Parts of speech describe the roles words play in a sentence. A noun names a person, place, thing or idea. A verb expresses an action or state. An adjective describes a noun, while an adverb often modifies a verb, adjective or another adverb. In 'The careful student writes clearly', 'student' is a noun, 'writes' is a verb, 'careful' is an adjective and 'clearly' is an adverb. A word's role can change depending on how it is used in a sentence."
     }
   ]
 }

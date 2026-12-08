@@ -7,6 +7,7 @@ honest fallback instead of a fabricated answer.
 """
 from __future__ import annotations
 
+import difflib
 import json
 import re
 from pathlib import Path
@@ -78,6 +79,18 @@ class OfflineNavigator:
             for card in self.cards
         ]
         self.card_matrix = self.retrieval_vectorizer.fit_transform(self.card_texts)
+        self.vocabulary = {
+            token.casefold()
+            for text in self.card_texts
+            for token in re.findall(r"[a-zA-Z]{4,}", text)
+        }
+        # Character n-grams make retrieval more forgiving of everyday spelling mistakes
+        # without silently rewriting the learner's question or requiring an external API.
+        self.spelling_vectorizer = TfidfVectorizer(
+            analyzer="char_wb", ngram_range=(3, 5), min_df=1,
+            max_features=120000, sublinear_tf=True,
+        )
+        self.spelling_matrix = self.spelling_vectorizer.fit_transform(self.card_texts)
 
     @property
     def metadata(self) -> dict[str, Any]:
@@ -90,6 +103,7 @@ class OfflineNavigator:
             "knowledge_categories": sorted({str(card.get("category", "general")) for card in self.cards}),
             "intent_labels": list(self.intent_labels),
             "runtime": "local_only",
+            "spelling_tolerant_retrieval": True,
         }
 
     def answer(
@@ -110,8 +124,23 @@ class OfflineNavigator:
         best_intent_index = int(probabilities.argmax())
         predicted_intent = str(self.intent_model.classes_[best_intent_index])
         intent_confidence = float(probabilities[best_intent_index])
-        query_vector = self.retrieval_vectorizer.transform([query])
-        similarities = cosine_similarity(query_vector, self.card_matrix).ravel()
+        # Correct only high-confidence, single-word spelling variants against the
+        # curated lesson vocabulary; keep the original question in the conversation.
+        corrected_tokens = []
+        for token in query.split():
+            clean_token = re.sub(r"[^a-zA-Z]", "", token).casefold()
+            if len(clean_token) >= 5 and clean_token not in self.vocabulary:
+                match = difflib.get_close_matches(clean_token, self.vocabulary, n=1, cutoff=0.84)
+                if match:
+                    token = re.sub(re.escape(clean_token), match[0], token, flags=re.IGNORECASE)
+            corrected_tokens.append(token)
+        retrieval_query = " ".join(corrected_tokens)
+        query_vector = self.retrieval_vectorizer.transform([retrieval_query])
+        word_similarities = cosine_similarity(query_vector, self.card_matrix).ravel()
+        character_vector = self.spelling_vectorizer.transform([retrieval_query])
+        character_similarities = cosine_similarity(character_vector, self.spelling_matrix).ravel()
+        # Semantic word overlap dominates; character overlap is a small typo-tolerance signal.
+        similarities = (0.88 * word_similarities) + (0.12 * character_similarities)
         ranked = []
         for index, similarity in enumerate(similarities):
             card = self.cards[index]
