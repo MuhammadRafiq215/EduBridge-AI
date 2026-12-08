@@ -17,13 +17,13 @@ No API key, hosted model, internet request or external inference service is requ
 
 ## Current starter dataset
 
-- 98 curated knowledge cards.
-- 304 labelled example phrases used to fit the intent classifier.
+- 130 curated knowledge cards (dataset v2.3.0).
+- 400 labelled example phrases used to fit the intent classifier.
 - 14 learning categories: study planning, active learning, exam revision, concept learning, computer science, career exploration, mathematics, physics, chemistry, biology, data science, research skills, English language and digital literacy.
 - Original explanations covering core concepts, study methods, source evaluation, responsible AI use and portfolio planning.
 - Source-registry retrieval for exam-specific questions when a sufficiently relevant reviewed record exists.
 
-The expanded library is a broader general-education reference, not a complete school curriculum or a full set of exam-board specifications. More cards improve topic coverage, but they do not automatically guarantee correctness; answers still require editorial review and subject-specific verification. The generative chat is a separate capability and remains unavailable until an eligible adult-supervised provider with tested input/output screening is configured. Character n-gram matching helps with spelling variation but does not understand every possible question. Similarity scores measure text overlap, not answer accuracy. The classifier's predicted intent is a routing signal, not a validated psychological or academic assessment.
+The expanded library now includes dedicated lessons on probability, statistics, differentiation, integration, vectors, circuits, waves, energy, momentum, moles, bonding, acids and pH, reaction rates, cell division, inheritance, respiration, evolution, databases, networking, cybersecurity, object-oriented programming, data splitting, classification metrics, regression, data cleaning, pandas, academic writing, grammar, scientific method, correlation and causation, AI/ML foundations and algorithm complexity. It remains a broader general-education reference, not a complete school curriculum or a full set of exam-board specifications. More cards improve topic coverage, but they do not automatically guarantee correctness; answers still require editorial review and subject-specific verification. The generative chat is a separate capability and remains unavailable until an eligible adult-supervised provider with tested input/output screening is configured. Character n-gram matching helps with spelling variation but does not understand every possible question. Similarity scores measure text overlap, not answer accuracy. The classifier's predicted intent is a routing signal, not a validated psychological or academic assessment.
 
 ## Answer policy
 
