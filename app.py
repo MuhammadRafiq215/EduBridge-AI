@@ -512,7 +512,8 @@ if page == "Welcome":
     .eb-destination.nav{--tile-glow:rgba(20,169,159,.25);background:linear-gradient(145deg,#e9fbf8,#fff 76%);border-color:#ccefe9}
     .eb-destination.career{--tile-glow:rgba(244,124,98,.22);background:linear-gradient(145deg,#fff2ed,#fff 76%);border-color:#ffe2d7}
     .eb-destination.research{--tile-glow:rgba(66,128,220,.24);background:linear-gradient(145deg,#edf5ff,#fff 76%)}
-    .eb-destination-photo{height:118px;margin:-23px -23px 16px;border-radius:21px 21px 13px 13px;background-size:cover;background-position:center;box-shadow:inset 0 -24px 35px rgba(16,24,45,.12)}\n    .eb-destination-icon{display:grid;place-items:center;width:46px;height:46px;border-radius:15px;background:#fff;box-shadow:0 5px 16px rgba(25,39,80,.08);font-size:23px}
+    .eb-destination-photo{height:118px;margin:-23px -23px 16px;border-radius:21px 21px 13px 13px;background-size:cover;background-position:center;box-shadow:inset 0 -24px 35px rgba(16,24,45,.12)}
+    .eb-destination-icon{display:grid;place-items:center;width:46px;height:46px;border-radius:15px;background:#fff;box-shadow:0 5px 16px rgba(25,39,80,.08);font-size:23px}
     .eb-destination h3{margin:15px 0 6px;font-size:19px!important;letter-spacing:-.035em!important}
     .eb-destination p{font-size:13px;color:#68748b;line-height:1.65;min-height:42px;margin:0}
     .eb-destination-tag{display:inline-block;margin-top:13px;color:#5663c9;font-size:9px;font-weight:850;letter-spacing:1.25px}
@@ -1507,7 +1508,7 @@ elif page == "About EduBridge":
     privacy_left, privacy_right = st.columns([1, 1.1], gap="large")
     with privacy_left:
         st.image(
-            "https://images.unsplash.com/photo-155594:".replace("photo-155594:", "photo-1555949963-ff9fe0c870eb") + "?auto=format&fit=crop&w=1000&q=85",
+            "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=1000&q=85",
             use_container_width=True,
         )
     with privacy_right:
