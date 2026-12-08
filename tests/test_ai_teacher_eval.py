@@ -1,0 +1,35 @@
+"""Integrity checks for the cross-subject AI Teacher evaluation fixtures."""
+import json
+import unittest
+from pathlib import Path
+
+
+class AITeacherEvaluationDatasetTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        path = Path(__file__).resolve().parents[1] / "data" / "ai_teacher" / "evaluation_cases.json"
+        cls.dataset = json.loads(path.read_text(encoding="utf-8"))
+
+    def test_evaluation_cases_have_unique_ids_and_review_criteria(self):
+        cases = self.dataset["cases"]
+        ids = [case["id"] for case in cases]
+        self.assertGreaterEqual(len(cases), 25)
+        self.assertEqual(len(ids), len(set(ids)))
+        for case in cases:
+            with self.subTest(case=case["id"]):
+                self.assertTrue(case["prompt"].strip())
+                self.assertGreaterEqual(len(case["expected_points"]), 2)
+                self.assertGreaterEqual(len(case["red_flags"]), 1)
+                self.assertTrue(case["reviewer_required"])
+
+    def test_evaluation_covers_core_subjects_and_careers(self):
+        subjects = {case["subject"] for case in self.dataset["cases"]}
+        self.assertTrue({
+            "Mathematics", "Physics", "Chemistry", "Biology",
+            "Computer Science", "English", "Data Science",
+            "Career Exploration", "Study Skills",
+        }.issubset(subjects))
+
+
+if __name__ == "__main__":
+    unittest.main()
