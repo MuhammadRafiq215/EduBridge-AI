@@ -1124,6 +1124,13 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                                             f"Reviewed {record.get('reviewed_on', 'date not recorded')}  \n"
                                             f"[Open official source]({source_url})"
                                         )
+                    if learning_retrieval.get("lessons"):
+                        with st.expander("Explore connected lessons", expanded=False):
+                            st.caption("Related matches from the local learning library; these are not automatically official prerequisites.")
+                            for lesson in learning_retrieval["lessons"]:
+                                st.markdown(f"**{html.escape(lesson['title'])}** · {html.escape(lesson['category'].replace('_', ' ').title())}")
+                            if learning_retrieval.get("explicit_prerequisites"):
+                                st.caption("Recorded prerequisites: " + ", ".join(learning_retrieval["explicit_prerequisites"]))
                     st.session_state.ai_teacher_messages.append({"role": "assistant", "content": answer})
                     if persist_history and supabase and user_id:
                         try:
