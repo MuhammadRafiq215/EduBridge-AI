@@ -193,7 +193,7 @@ class AITeacherTests(unittest.TestCase):
         with patch("src.ai_teacher.urllib.request.urlopen", return_value=FakeResponse()):
             provider = OpenAIResponsesProvider("test-key", "gpt-6.2-sol")
             answer = provider.answer([{"role": "user", "content": "Explain a school topic"}])
-        self.assertIn("can't show that response", answer.lower())
+        self.assertIn("can’t show that response", answer.lower())
         self.assertNotIn("Do not show this", answer)
 
     def test_responses_provider_fails_closed_on_moderation_error(self):
