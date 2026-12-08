@@ -481,74 +481,99 @@ if page == "Welcome":
     <style>
     .eb-welcome {
       position:relative;isolation:isolate;overflow:hidden;
-      padding:clamp(30px,5.5vw,72px);border-radius:32px;color:#fff;
-      margin:8px 0 30px;min-height:390px;display:flex;align-items:center;
+      padding:clamp(34px,5.8vw,78px);border-radius:32px;color:#fff;
+      margin:8px 0 34px;min-height:440px;display:flex;align-items:center;
       background:
-        linear-gradient(100deg,rgba(10,19,43,.97) 0%,rgba(20,34,82,.88) 48%,rgba(20,116,128,.48) 100%),
+        linear-gradient(100deg,rgba(10,19,43,.96) 0%,rgba(20,34,82,.86) 48%,rgba(20,116,128,.42) 100%),
         url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=2200&q=88") center 48%/cover;
-      box-shadow:0 30px 80px rgba(18,31,74,.24);
-      border:1px solid rgba(255,255,255,.22);
+      box-shadow:0 30px 80px rgba(18,31,74,.24);border:1px solid rgba(255,255,255,.22);
     }
     .eb-welcome:before,.eb-welcome:after{content:"";position:absolute;pointer-events:none;z-index:-1}
     .eb-welcome:before{width:390px;height:390px;right:-100px;top:-210px;border:1px solid #ffffff45;border-radius:50%;box-shadow:0 0 0 32px #ffffff10,0 0 0 68px #ffffff08}
     .eb-welcome:after{width:320px;height:320px;right:13%;bottom:-245px;border-radius:50%;background:radial-gradient(circle,#42dfd0a0,transparent 68%)}
-    .eb-welcome-copy{max-width:780px;position:relative;z-index:1}
-    .eb-welcome-kicker{display:inline-flex;align-items:center;gap:9px;font-size:10px;letter-spacing:2.2px;font-weight:850;color:#d9ff91;text-transform:uppercase;padding:9px 13px;border:1px solid #d9ff9140;background:#d9ff9114;border-radius:999px}
-    .eb-welcome h1{color:#fff!important;font-size:clamp(39px,6vw,76px)!important;max-width:780px;margin:23px 0 16px;line-height:.99!important;letter-spacing:-.065em!important;text-wrap:balance}
+    .eb-welcome-copy{max-width:820px;position:relative;z-index:1}
+    .eb-welcome-kicker{display:inline-flex;align-items:center;gap:9px;font-size:11px;letter-spacing:2.2px;font-weight:850;color:#d9ff91;text-transform:uppercase;padding:9px 13px;border:1px solid #d9ff9140;background:#d9ff9114;border-radius:999px}
+    .eb-welcome h1{color:#fff!important;font-size:clamp(44px,6.4vw,82px)!important;max-width:820px;margin:23px 0 17px;line-height:.99!important;letter-spacing:-.065em!important;text-wrap:balance}
     .eb-welcome h1 em{font-style:normal;color:#83e6dc}
-    .eb-welcome p{color:#e4eaff;max-width:610px;font-size:clamp(15px,1.5vw,18px);line-height:1.75;margin:0}
+    .eb-welcome p{color:#e4eaff;max-width:680px;font-size:clamp(15px,1.5vw,18px);line-height:1.78;margin:0}
     .eb-welcome-chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:27px}
     .eb-welcome-chips span{padding:9px 13px;border:1px solid #ffffff38;background:#ffffff17;border-radius:999px;font-size:12px;font-weight:700;color:#f5f7ff;backdrop-filter:blur(12px)}
     .eb-welcome-orbit{position:absolute;right:7%;top:22%;width:220px;height:220px;border:1px solid #ffffff38;border-radius:50%;box-shadow:0 0 0 24px #ffffff0c,0 0 0 52px #ffffff08;animation:ebWelcomeOrbit 34s linear infinite}
     .eb-welcome-orbit:after{content:"✦";position:absolute;right:22px;top:27px;color:#d9ff91;font-size:25px;text-shadow:0 0 28px #d9ff91}
     @keyframes ebWelcomeOrbit{to{transform:rotate(360deg)}}
-    .eb-section-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:34px 0 17px}
-    .eb-section-heading h2{margin:0!important;font-size:clamp(23px,3vw,32px)!important;letter-spacing:-.045em!important}
-    .eb-section-heading p{margin:6px 0 0;color:#68748b;font-size:13px}
-    .eb-destination{height:100%;min-height:300px;padding:23px;border-radius:22px;border:1px solid #e2e7f1;background:linear-gradient(150deg,#fff,#f7f9ff);box-shadow:0 10px 30px rgba(18,31,61,.045);position:relative;overflow:hidden;transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease}
-    .eb-destination:after{content:"";position:absolute;width:140px;height:140px;right:-72px;bottom:-82px;border-radius:50%;background:radial-gradient(circle,var(--tile-glow,rgba(70,88,245,.18)),transparent 70%)}
-    .eb-destination:hover{transform:translateY(-5px);border-color:#c9d2ff;box-shadow:0 20px 42px rgba(27,43,91,.1)}
+    @keyframes ebWelcomeRise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes ebWelcomeGlow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+    .eb-section-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:38px 0 18px}
+    .eb-section-heading h2{margin:0!important;font-size:clamp(25px,3.2vw,36px)!important;letter-spacing:-.045em!important}
+    .eb-section-heading p{margin:7px 0 0;color:#68748b;font-size:14px;line-height:1.65}
+    .eb-destination{height:100%;min-height:340px;padding:22px;border-radius:23px;border:1px solid #e2e7f1;background:linear-gradient(150deg,#fff,#f7f9ff);box-shadow:0 10px 30px rgba(18,31,61,.055);position:relative;overflow:hidden;transition:transform .26s ease,box-shadow .26s ease,border-color .26s ease;animation:ebWelcomeRise .65s both}
+    .eb-destination:after{content:"";position:absolute;width:160px;height:160px;right:-82px;bottom:-92px;border-radius:50%;background:radial-gradient(circle,var(--tile-glow,rgba(70,88,245,.18)),transparent 70%);pointer-events:none}
+    .eb-destination:hover{transform:translateY(-6px);border-color:#bfcafa;box-shadow:0 22px 46px rgba(27,43,91,.13)}
     .eb-destination.ai{--tile-glow:rgba(91,78,235,.3);background:linear-gradient(145deg,#f0efff,#fff 76%);border-color:#dcd8ff}
     .eb-destination.nav{--tile-glow:rgba(20,169,159,.25);background:linear-gradient(145deg,#e9fbf8,#fff 76%);border-color:#ccefe9}
     .eb-destination.career{--tile-glow:rgba(244,124,98,.22);background:linear-gradient(145deg,#fff2ed,#fff 76%);border-color:#ffe2d7}
     .eb-destination.research{--tile-glow:rgba(66,128,220,.24);background:linear-gradient(145deg,#edf5ff,#fff 76%)}
-    .eb-destination-photo{height:118px;margin:-23px -23px 16px;border-radius:21px 21px 13px 13px;background-size:cover;background-position:center;box-shadow:inset 0 -24px 35px rgba(16,24,45,.12)}
-    .eb-destination-icon{display:grid;place-items:center;width:46px;height:46px;border-radius:15px;background:#fff;box-shadow:0 5px 16px rgba(25,39,80,.08);font-size:23px}
-    .eb-destination h3{margin:15px 0 6px;font-size:19px!important;letter-spacing:-.035em!important}
-    .eb-destination p{font-size:13px;color:#68748b;line-height:1.65;min-height:42px;margin:0}
+    .eb-destination-photo{height:148px;margin:-22px -22px 17px;border-radius:22px 22px 13px 13px;background-size:cover;background-position:center;box-shadow:inset 0 -28px 38px rgba(16,24,45,.15);transition:transform .4s ease,filter .4s ease}
+    .eb-destination:hover .eb-destination-photo{filter:saturate(1.12);background-position:center 44%}
+    .eb-destination-icon{display:grid;place-items:center;width:47px;height:47px;border-radius:15px;background:#fff;box-shadow:0 5px 16px rgba(25,39,80,.09);font-size:23px}
+    .eb-destination h3{margin:14px 0 7px;font-size:20px!important;letter-spacing:-.035em!important}
+    .eb-destination p{font-size:13px;color:#68748b;line-height:1.68;min-height:62px;margin:0}
     .eb-destination-tag{display:inline-block;margin-top:13px;color:#5663c9;font-size:9px;font-weight:850;letter-spacing:1.25px}
-    .eb-rhythm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:14px 0 22px}
-    .eb-rhythm-step{padding:18px 19px;border:1px solid #e2e7f1;border-radius:18px;background:rgba(255,255,255,.78)}
+    .eb-welcome-button{margin-top:12px}
+    .eb-feature-story{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:0;overflow:hidden;margin:18px 0;border:1px solid #e1e7f1;border-radius:25px;background:#fff;box-shadow:0 14px 36px rgba(18,31,61,.06);animation:ebWelcomeRise .7s both}
+    .eb-feature-story.reverse{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}
+    .eb-feature-story.reverse .eb-feature-photo{order:2}
+    .eb-feature-photo{min-height:290px;background-size:cover;background-position:center}
+    .eb-feature-copy{padding:clamp(22px,3vw,38px);align-self:center}
+    .eb-feature-kicker{color:#5a5fd1;font-size:10px;font-weight:850;letter-spacing:1.6px;text-transform:uppercase}
+    .eb-feature-copy h3{font-size:clamp(22px,2.7vw,30px)!important;margin:10px 0 9px}
+    .eb-feature-copy p{font-size:14px;color:#68748b;line-height:1.75;margin:0}
+    .eb-feature-points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:17px}
+    .eb-feature-points span{padding:10px 12px;border:1px solid #e7eaf3;border-radius:12px;background:#f8f9ff;color:#35415f;font-size:12px;font-weight:650}
+    .eb-info-band{margin:24px 0;padding:24px 26px;border:1px solid #dfe6f1;border-radius:22px;background:linear-gradient(110deg,#f0efff,#e8fbfc);box-shadow:0 10px 28px rgba(35,48,92,.045)}
+    .eb-info-band strong{display:block;color:#202747;font-family:'Space Grotesk',sans-serif;font-size:19px}
+    .eb-info-band p{margin:7px 0 0;color:#68748b;font-size:13px;line-height:1.7}
+    .eb-rhythm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0 24px}
+    .eb-rhythm-step{padding:21px;border:1px solid #e2e7f1;border-radius:19px;background:rgba(255,255,255,.88);box-shadow:0 8px 24px rgba(18,31,61,.035);transition:transform .2s ease,box-shadow .2s ease}
+    .eb-rhythm-step:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(27,43,91,.09)}
     .eb-rhythm-step span{font-size:10px;font-weight:850;letter-spacing:1.4px;color:#5963d7}
-    .eb-rhythm-step strong{display:block;margin:7px 0 4px;color:#17213d;font-size:16px}
-    .eb-rhythm-step p{margin:0;color:#68748b;font-size:12px;line-height:1.6}
-    .eb-welcome-footer{position:relative;overflow:hidden;margin:24px 0 4px;padding:24px 27px;border-radius:22px;background:linear-gradient(105deg,#121d3b,#283b79 58%,#087f83);color:#fff;box-shadow:0 16px 38px rgba(20,39,86,.13)}
-    .eb-welcome-footer strong{font-family:'Space Grotesk',sans-serif;font-size:18px;color:#fff}
-    .eb-welcome-footer p{margin:6px 0 0;color:#e3ebff;font-size:13px;line-height:1.65;max-width:760px}
-    @media(max-width:850px){.eb-welcome{min-height:340px}.eb-welcome-orbit{right:-65px;opacity:.6}}
-    @media(max-width:650px){.eb-welcome{border-radius:23px;padding:26px 22px;min-height:0;background-position:center,62% center}.eb-welcome h1{font-size:clamp(37px,10vw,52px)!important}.eb-welcome-orbit{width:130px;height:130px;right:-60px;top:8%;opacity:.45}.eb-destination{min-height:0;padding:18px}.eb-destination-photo{height:105px;margin:-18px -18px 14px;border-radius:17px 17px 11px 11px}.eb-destination p{min-height:0}.eb-rhythm{grid-template-columns:1fr;gap:9px}.eb-section-heading{display:block}}
-    @media(prefers-reduced-motion:reduce){.eb-welcome-orbit{animation:none}.eb-destination{transition:none}.eb-destination:hover{transform:none}}
+    .eb-rhythm-step strong{display:block;margin:8px 0 5px;color:#17213d;font-size:17px}
+    .eb-rhythm-step p{margin:0;color:#68748b;font-size:13px;line-height:1.65}
+    .eb-ai-status{display:grid;grid-template-columns:52px 1fr;gap:15px;align-items:start;padding:21px;border:1px solid #f0dfb7;border-radius:19px;background:linear-gradient(110deg,#fff9eb,#fff)}
+    .eb-ai-status-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:#fff0c9;font-size:24px}
+    .eb-ai-status h3{margin:0 0 6px;font-size:18px!important;color:#5a4213!important}
+    .eb-ai-status p{margin:0;color:#6f6043;font-size:13px;line-height:1.7}
+    .eb-welcome-footer{position:relative;overflow:hidden;margin:25px 0 4px;padding:25px 28px;border-radius:23px;background:linear-gradient(105deg,#121d3b,#283b79 58%,#087f83);color:#fff;box-shadow:0 16px 38px rgba(20,39,86,.13)}
+    .eb-welcome-footer strong{font-family:'Space Grotesk',sans-serif;font-size:19px;color:#fff}
+    .eb-welcome-footer p{margin:7px 0 0;color:#e3ebff;font-size:13px;line-height:1.7;max-width:850px}
+    @media(max-width:900px){.eb-feature-story,.eb-feature-story.reverse{grid-template-columns:1fr}.eb-feature-story.reverse .eb-feature-photo{order:0}.eb-feature-photo{min-height:230px}.eb-welcome{min-height:370px}}
+    @media(max-width:850px){.eb-welcome-orbit{right:-65px;opacity:.6}}
+    @media(max-width:650px){.eb-welcome{border-radius:23px;padding:28px 22px;min-height:0;background-position:center,62% center}.eb-welcome h1{font-size:clamp(40px,10vw,56px)!important}.eb-welcome-orbit{width:130px;height:130px;right:-60px;top:8%;opacity:.45}.eb-destination{min-height:0;padding:18px}.eb-destination-photo{height:128px;margin:-18px -18px 14px;border-radius:17px 17px 11px 11px}.eb-destination p{min-height:0}.eb-rhythm{grid-template-columns:1fr;gap:10px}.eb-section-heading{display:block}.eb-feature-points{grid-template-columns:1fr}.eb-feature-photo{min-height:190px}.eb-ai-status{grid-template-columns:1fr}.eb-info-band{padding:19px}}
+    @media(prefers-reduced-motion:reduce){.eb-welcome-orbit{animation:none}.eb-destination,.eb-rhythm-step{transition:none}.eb-destination:hover,.eb-rhythm-step:hover{transform:none}.eb-destination,.eb-feature-story{animation:none}}
     </style>
     <section class="eb-welcome">
       <div class="eb-welcome-orbit" aria-hidden="true"></div>
       <div class="eb-welcome-copy">
         <div class="eb-welcome-kicker">✦ A LEARNING STUDIO FOR CURIOUS MINDS</div>
         <h1>Make learning<br><em>move you forward.</em></h1>
-        <p>Understand what feels difficult. Build confidence through practice. Discover possibilities beyond the classroom — all in one connected learning space.</p>
-        <div class="eb-welcome-chips"><span>✦ Learn with AI</span><span>◎ Reflect on your progress</span><span>↗ Explore what comes next</span></div>
+        <p>Understand what feels difficult. Build confidence through practice. Discover possibilities beyond the classroom — all in one connected learning space designed to help you take your next step.</p>
+        <div class="eb-welcome-chips"><span>✦ Guided learning</span><span>◎ Your progress, your control</span><span>↗ Explore future possibilities</span></div>
       </div>
     </section>
-    <div class="eb-section-heading">
-      <div><h2>Choose your next move</h2><p>Start with the part of your learning journey that matters today.</p></div>
-    </div>
+
+    <div class="eb-section-heading"><div><h2>Explore your learning workspaces</h2><p>Each space has a different purpose. Choose one, explore it, and return whenever you need another kind of support.</p></div></div>
     """, unsafe_allow_html=True)
+
     cards = [
-        ("🤖", "AI Teacher", "Explore concepts, ask questions and learn through guided explanations.", "OPEN LEARNING STUDIO", "ai", "Open AI Teacher", "photo-1516321318423-f06f85e504b3"),
-        ("🧭", "Student Navigator", "Turn your learning priorities into one clear, practical next step.", "FIND YOUR NEXT STEP", "nav", "Open Navigator", "photo-1523240795612-9a054b0db644"),
-        ("👤", "My learning profile", "Bring your subjects, interests and goals into one organised space.", "YOUR LEARNING PROFILE", "", "Build your profile", "photo-1434030216411-0b793f4b4173"),
-        ("🧩", "Career pathways", "Discover degree directions, preparation areas and starter projects.", "CAREER DISCOVERY", "career", "Explore pathways", "photo-1521737711867-e3b97375f902"),
-        ("📅", "Study planner", "Shape a realistic weekly plan around your time and priorities.", "YOUR WEEKLY PLAN", "", "Plan your week", "photo-1498050108023-c5249f4df085"),
-        ("🌍", "Research insights", "Explore public education data and transparent research experiments.", "DATA & DISCOVERY", "research", "View research", "photo-1551288049-bebda4e38f71"),
+        ("🤖", "AI Teacher", "Ask a learning question, unpack a difficult idea, request a worked explanation and use curated subject evidence where available.", "GUIDED LEARNING", "ai", "Open AI Teacher", "photo-1516321318423-f06f85e504b3"),
+        ("🧭", "Student Navigator", "Choose a subject, tell EduBridge what you need today and get a practical next action based on your own priorities and topic reflections.", "YOUR NEXT STEP", "nav", "Open Student Navigator", "photo-1523240795612-9a054b0db644"),
+        ("👤", "My learning profile", "Bring your qualification, subjects, interests and goals together. Add only the information you need for learning guidance.", "YOUR LEARNING CONTEXT", "", "Open My learning profile", "photo-1434030216411-0b793f4b4173"),
+        ("🧩", "Career pathways", "Explore degree directions, compare subject connections and find starter projects that help turn curiosity into practical experience.", "CAREER DISCOVERY", "career", "Explore Career pathways", "photo-1521737711867-e3b97375f902"),
+        ("📅", "Study planner", "Organise a flexible week around your available time, priorities and study sessions. Adjust it as your week changes.", "YOUR WEEKLY PLAN", "", "Open Study planner", "photo-1498050108023-c5249f4df085"),
+        ("🌍", "Research insights", "Explore public education indicators and transparent data-science experiments. Learn what the data can—and cannot—tell you.", "DATA & DISCOVERY", "research", "Open Research insights", "photo-1551288049-bebda4e38f71"),
+        ("📊", "Global Knowledge Hub", "Browse international education information and discovery resources to understand learning systems around the world.", "GLOBAL EDUCATION", "", "Open Global Knowledge Hub", "photo-1523580494863-6f3031224c94"),
+        ("🧠", "Academic Profile Analyzer", "Review your self-entered academic profile and explore structured guidance. It is a planning aid, not an admissions decision or grade prediction.", "ACADEMIC DISCOVERY", "", "Open Academic Profile Analyzer", "photo-1454165804606-c3d57bc86b40"),
+        ("📚", "Subject Catalogue", "Explore subject areas, descriptions and linked reference material to help you understand what different fields cover.", "SUBJECT EXPLORER", "", "Open Subject Catalogue", "photo-1507842217343-583bb7270b66"),
     ]
     for start_index in range(0, len(cards), 3):
         cols = st.columns(3, gap="medium")
@@ -557,26 +582,77 @@ if page == "Welcome":
             with col:
                 st.markdown(
                     f'<div class="eb-destination {style}">'
-                    f'<div class="eb-destination-photo" role="img" aria-label="{title} visual" style="background-image:url(https://images.unsplash.com/{photo}?auto=format&fit=crop&w=900&q=82)"></div>'
+                    f'<div class="eb-destination-photo" role="img" aria-label="{title} visual" style="background-image:url(https://images.unsplash.com/{photo}?auto=format&fit=crop&w=1000&q=84)"></div>'
                     f'<div class="eb-destination-icon">{icon}</div>'
                     f'<h3>{title}</h3><p>{description}</p><span class="eb-destination-tag">{tag}</span></div>',
                     unsafe_allow_html=True,
                 )
                 if st.button(label, key=f"welcome_{title}", use_container_width=True):
-                    st.session_state["navigate_to_workspace"] = title
-                    st.rerun()
+                    page_routes = {
+                        "Global Knowledge Hub": "pages/1_Global_Knowledge_Hub.py",
+                        "Academic Profile Analyzer": "pages/2_Academic_Profile_Analyzer.py",
+                        "Subject Catalogue": "pages/3_Subject_Catalogue.py",
+                    }
+                    if title in page_routes:
+                        st.switch_page(page_routes[title])
+                    else:
+                        st.session_state["navigate_to_workspace"] = title
+                        st.rerun()
+
     st.markdown("""
-    <div class="eb-section-heading"><div><h2>A simple rhythm. Meaningful progress.</h2>
-    <p>Learning works best when every step has a purpose.</p></div></div>
+    <div class="eb-section-heading"><div><h2>Meet the two spaces that guide your learning</h2><p>One helps you understand a topic. The other helps you decide what to do next.</p></div></div>
+    <article class="eb-feature-story">
+      <div class="eb-feature-photo" role="img" aria-label="Student learning with a laptop" style="background-image:url(https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=88)"></div>
+      <div class="eb-feature-copy">
+        <span class="eb-feature-kicker">01 · AI TEACHER</span>
+        <h3>Learn through questions, not just answers.</h3>
+        <p>Use the AI Teacher workspace to ask about a concept, request a step-by-step explanation, work through an example, or explore a question with relevant subject context. The experience is designed as study support: check important details against your teacher, textbook and official specification.</p>
+        <div class="eb-feature-points"><span>Ask and clarify concepts</span><span>Request worked examples</span><span>Explore curated evidence</span><span>Keep learning age-appropriate</span></div>
+      </div>
+    </article>
+    <article class="eb-feature-story reverse">
+      <div class="eb-feature-photo" role="img" aria-label="Students planning their studies together" style="background-image:url(https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1400&q=88)"></div>
+      <div class="eb-feature-copy">
+        <span class="eb-feature-kicker">02 · STUDENT NAVIGATOR</span>
+        <h3>Turn a big goal into one manageable action.</h3>
+        <p>Choose a subject, select what would help most—understanding a concept, practising, reviewing or exploring careers—and set the time you have available. The Navigator uses your chosen subjects and topic reflections to suggest a next step. Its study signals are not formal grades or predictions.</p>
+        <div class="eb-feature-points"><span>Choose a subject and focus</span><span>Set your available time</span><span>Record topic reflections</span><span>Build a revision queue</span></div>
+      </div>
+    </article>
+
+    <div class="eb-section-heading"><div><h2>How the other workspaces fit together</h2><p>EduBridge connects academic discovery, planning and research without pretending to replace teachers or official sources.</p></div></div>
     <div class="eb-rhythm">
-      <div class="eb-rhythm-step"><span>01 / UNDERSTAND</span><strong>Make the idea click</strong><p>Break complex topics into clear explanations and examples.</p></div>
-      <div class="eb-rhythm-step"><span>02 / PRACTISE</span><strong>Build understanding</strong><p>Try questions, reflect on mistakes and revisit key concepts.</p></div>
-      <div class="eb-rhythm-step"><span>03 / GROW</span><strong>Choose what comes next</strong><p>Use your own learning reflections to plan a useful next action.</p></div>
+      <div class="eb-rhythm-step"><span>03 / YOUR PROFILE</span><strong>Give guidance useful context</strong><p>Add your subjects, interests and goals if you want. Your profile is a planning aid, not an official academic record.</p></div>
+      <div class="eb-rhythm-step"><span>04 / CAREER PATHWAYS</span><strong>Explore possible directions</strong><p>Compare fields, degree routes and starter projects. Use the results as ideas to research, not guaranteed outcomes.</p></div>
+      <div class="eb-rhythm-step"><span>05 / STUDY PLANNER</span><strong>Make a realistic weekly plan</strong><p>Turn priorities into manageable sessions, leave room for breaks and revise the plan when life changes.</p></div>
+      <div class="eb-rhythm-step"><span>06 / RESEARCH INSIGHTS</span><strong>Learn from public data</strong><p>Explore indicators and experiments with transparent sources, definitions and limitations.</p></div>
+      <div class="eb-rhythm-step"><span>07 / KNOWLEDGE HUB</span><strong>Discover global education</strong><p>Browse education systems and reference material to widen your understanding of study opportunities.</p></div>
+      <div class="eb-rhythm-step"><span>08 / ACADEMIC TOOLS</span><strong>Explore subjects and your profile</strong><p>Use the Analyzer and Subject Catalogue to organise what you know and discover what to learn next.</p></div>
+    </div>
+
+    <div class="eb-section-heading"><div><h2>About the AI Teacher and Cloudflare</h2><p>Here is the honest status of the model connection, so you know what is ready and what still needs work.</p></div></div>
+    <div class="eb-ai-status">
+      <div class="eb-ai-status-icon">🛡️</div>
+      <div>
+        <h3>Cloudflare Workers AI is an integration option—not yet an enabled student-facing service.</h3>
+        <p>The codebase includes a Cloudflare Workers AI provider adapter, but it deliberately blocks student-facing requests until a separate input-and-output safety-screening layer has been implemented and tested. The AI Teacher interface and offline learning workflows can still be explored; do not assume live Cloudflare-generated answers are active. Any future credentials belong in the deployment's private secrets settings, never in source code, screenshots or GitHub. The provider's terms, privacy, age suitability and adult-supervised configuration must be reviewed before activation.</p>
+      </div>
+    </div>
+    <div class="eb-info-band">
+      <strong>What should a student do inside AI Teacher?</strong>
+      <p>Start with one clear learning question. Mention the subject and topic, say whether you want a simple explanation or a worked example, then check the reasoning against trusted course materials. Avoid entering passwords, identity numbers or private documents. If the model is unavailable, use your textbook, teacher and the offline guided-practice tools instead.</p>
+    </div>
+
+    <div class="eb-section-heading"><div><h2>A simple rhythm. Meaningful progress.</h2><p>Move between the workspaces as your learning needs change.</p></div></div>
+    <div class="eb-rhythm">
+      <div class="eb-rhythm-step"><span>01 / UNDERSTAND</span><strong>Make the idea click</strong><p>Break a difficult concept into clear explanations, examples and smaller questions.</p></div>
+      <div class="eb-rhythm-step"><span>02 / PRACTISE</span><strong>Build understanding</strong><p>Try a question, explain your method and reflect on what you would improve.</p></div>
+      <div class="eb-rhythm-step"><span>03 / GROW</span><strong>Choose what comes next</strong><p>Use your own learning reflections to choose a useful next action and plan your time.</p></div>
     </div>
     <div class="eb-welcome-footer"><strong>Built around your learning — not made-up numbers.</strong>
-    <p>EduBridge keeps your learning reflections distinct from formal grades, and its research spaces explain where their data comes from. You stay in control of what you choose to share.</p></div>
+    <p>EduBridge keeps your learning reflections distinct from formal grades, and its research spaces explain where their data comes from. You stay in control of what you choose to share. Explore freely, check important information against official sources, and ask a trusted teacher when you need help.</p></div>
     """, unsafe_allow_html=True)
-    st.caption("Start anywhere. Your learning stays in your control.")
+    st.caption("Start anywhere. Explore every workspace. Your learning stays in your control.")
 
 elif page == "AI Teacher":
     render_ai_teacher(profile, supabase=supabase, user_id=str(user.id) if user else None)
