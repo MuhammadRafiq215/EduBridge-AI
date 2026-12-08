@@ -308,7 +308,7 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
                     )
                     grounded_evidence = evidence
                     if learning_retrieval.get("status") == "grounded":
-                        grounded_evidence = (grounded_evidence + "\\n\\n" + learning_context).strip()
+                        grounded_evidence = (grounded_evidence + "\n\n" + learning_context).strip()
                     if learning_reference.get("status") == "answered":
                         grounded_evidence += (
                             "\n\nCURATED EDUBridge LEARNING NOTE (NOT AN OFFICIAL EXAM-BOARD SOURCE):\n"
@@ -588,7 +588,7 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
                         learning_retrieval,
                         difficulty=request["difficulty"],
                         practice_format=request["practice_format"],
-                    ) + "\\n\\n" + question
+                    ) + "\n\n" + question
                     learning_context = learning_engine.format_context(learning_retrieval)
                 qualification = profile.get("qualification") or profile.get("custom_qualification")
                 board = profile.get("board")
@@ -603,7 +603,7 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
                 records = retrieve_specifications(query)
                 evidence = build_specification_context(records, query) if records else ""
                 if learning_context:
-                    evidence = (evidence + "\\n\\n" + learning_context).strip()
+                    evidence = (evidence + "\n\n" + learning_context).strip()
                 evidence = evidence or None
                 generated = provider.answer([{"role": "user", "content": question}], knowledge_context=evidence)
                 st.session_state["guided_practice_active"] = {
@@ -1097,7 +1097,7 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                         )
                         grounded_evidence = evidence
                         if learning_retrieval.get("status") == "grounded":
-                            grounded_evidence = (grounded_evidence + "\\n\\n" + learning_context).strip()
+                            grounded_evidence = (grounded_evidence + "\n\n" + learning_context).strip()
                         if learning_reference.get("status") == "answered":
                             grounded_evidence += (
                                 "\n\nCURATED EDUBridge LEARNING NOTE (NOT AN OFFICIAL EXAM-BOARD SOURCE):\n"
