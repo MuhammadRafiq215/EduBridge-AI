@@ -1,0 +1,45 @@
+# Offline Student Navigator
+
+## What runs locally
+
+The Student Navigator's built-in Q&A path uses two small scikit-learn components trained or indexed from files shipped in this repository:
+
+1. A TF-IDF + Logistic Regression intent classifier is fitted from the phrase examples in `data/navigator/offline_knowledge.json` when the process first loads the engine.
+2. A TF-IDF retrieval index is fitted over the curated knowledge cards in that same file. The best matching card supplies a pre-written explanation; the system does not ask a hosted model to write an answer.
+
+The source-aware fallback searches the existing local `data/knowledge/source_registry.json` through `EducationalKnowledgeBase`. It returns stored notes and official source links, not generated explanations.
+
+No API key, hosted model, internet request or external inference service is required for this Navigator Q&A path at runtime. The wider EduBridge app may still use Supabase for optional account/profile persistence and other separately configured services.
+
+## Current starter dataset
+
+- 25 curated knowledge cards.
+- 30 labelled example phrases used to fit the intent classifier.
+- Six intent categories: study planning, active learning, exam revision, concept learning, computer science and career exploration.
+- Source-registry retrieval for exam-specific questions when a sufficiently relevant reviewed record exists.
+
+The starter content is deliberately limited. It is not a complete school curriculum, a full set of exam-board specifications, or a generative tutor. Similarity scores measure text overlap, not answer accuracy. The classifier's predicted intent is a routing signal, not a validated psychological or academic assessment.
+
+## Answer policy
+
+- Return a curated card only when retrieval passes a conservative match threshold.
+- Prefer local source-registry records for questions that explicitly concern exam boards, specifications, qualifications, papers or assessment requirements.
+- Preserve the registry's source status, scope and limitations.
+- If no sufficiently close record exists, say that the library has no reliable match. Do not fill gaps with invented facts.
+- Do not infer grades, admissions chances, diagnoses, identity, or ability from profile information.
+- Do not use private learner profiles as classifier training data. The model trains only on the versioned public project dataset.
+
+## Updating the dataset
+
+1. Add a knowledge card with a unique `id`, a short title, one intent category, example questions, keywords and a reviewed answer.
+2. Add representative, non-identifying training phrases for its intent category.
+3. For exam-specific claims, add or update the separate source registry with the official source URL, exact qualification scope, review date, notes and limitations.
+4. Add tests for expected retrieval and for questions that should not match.
+5. Update the dataset version and this document when coverage changes.
+6. Run the repository compile and unit-test workflow before merging.
+
+Do not scrape or copy complete copyrighted textbooks, exam papers, paid course materials or private student records into the dataset. Use original explanations and concise factual notes grounded in appropriately licensed or official sources.
+
+## Limitations and future work
+
+This is an explainable retrieval prototype, not a locally trained foundation model. To support broader open-ended explanations without an API, a separate local language model would need to run on the same machine or server and would bring hardware, latency, safety and maintenance requirements. The Streamlit Cloud deployment cannot access a model running on a learner's own laptop through localhost. The current offline Navigator intentionally stays small, deterministic and transparent.
