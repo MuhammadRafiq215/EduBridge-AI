@@ -79,6 +79,25 @@ class OfflineNavigator:
             for card in self.cards
         ]
         self.card_matrix = self.retrieval_vectorizer.fit_transform(self.card_texts)
+        # A focused index gives titles, learner-style questions and keywords more
+        # influence than long explanatory answers. This reduces dilution when a
+        # card has a detailed answer but the student's wording is short.
+        self.focused_texts = [
+            _clean(" ".join([
+                str(card.get("title", "")),
+                str(card.get("category", "")),
+                " ".join(map(str, card.get("questions", []))),
+                " ".join(map(str, card.get("keywords", []))),
+                " ".join(map(str, card.get("examples", []))),
+                " ".join(map(str, card.get("concepts", []))),
+            ]))
+            for card in self.cards
+        ]
+        self.focused_vectorizer = TfidfVectorizer(
+            lowercase=True, strip_accents="unicode", ngram_range=(1, 3),
+            sublinear_tf=True, token_pattern=r"(?u)\\b\\w+\\b",
+        )
+        self.focused_matrix = self.focused_vectorizer.fit_transform(self.focused_texts)
         self.vocabulary = {
             token.casefold()
             for text in self.card_texts
@@ -103,7 +122,7 @@ class OfflineNavigator:
             "knowledge_categories": sorted({str(card.get("category", "general")) for card in self.cards}),
             "intent_labels": list(self.intent_labels),
             "runtime": "local_only",
-            "spelling_tolerant_retrieval": True,
+            "spelling_tolerant_retrieval": True,\n            "retrieval_strategy": "focused_plus_full_text_and_character_ngrams",
         }
 
     def answer(
@@ -136,11 +155,18 @@ class OfflineNavigator:
             corrected_tokens.append(token)
         retrieval_query = " ".join(corrected_tokens)
         query_vector = self.retrieval_vectorizer.transform([retrieval_query])
-        word_similarities = cosine_similarity(query_vector, self.card_matrix).ravel()
+        full_text_similarities = cosine_similarity(query_vector, self.card_matrix).ravel()
+        focused_query_vector = self.focused_vectorizer.transform([retrieval_query])
+        focused_similarities = cosine_similarity(focused_query_vector, self.focused_matrix).ravel()
         character_vector = self.spelling_vectorizer.transform([retrieval_query])
         character_similarities = cosine_similarity(character_vector, self.spelling_matrix).ravel()
-        # Semantic word overlap dominates; character overlap is a small typo-tolerance signal.
-        similarities = (0.88 * word_similarities) + (0.12 * character_similarities)
+        # Prioritise the card's title, example questions and keywords while retaining
+        # answer-text context and a smaller character n-gram signal for spelling variation.
+        similarities = (
+            0.58 * focused_similarities
+            + 0.30 * full_text_similarities
+            + 0.12 * character_similarities
+        )
         ranked = []
         for index, similarity in enumerate(similarities):
             card = self.cards[index]
