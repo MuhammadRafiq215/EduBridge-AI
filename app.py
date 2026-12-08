@@ -239,6 +239,42 @@ header[data-testid="stHeader"] [data-testid="stToolbar"] > div > div > :nth-chil
 @media(max-width:900px){.eb-learning-loop{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:600px){.eb-learning-loop{grid-template-columns:minmax(0,1fr);gap:12px;margin:12px 0;}.eb-loop-card{min-height:0;padding:18px;border-radius:18px;}.eb-loop-top{margin-bottom:14px;}.eb-loop-card h3{font-size:20px!important;}.eb-loop-card p{font-size:14px;max-width:none;}.welcome-loop-title{margin-top:22px!important;}}
 
+
+/* Dashboard & onboarding studio */
+.eb-dashboard-stage {
+  position:relative;isolation:isolate;overflow:hidden;min-height:255px;
+  display:flex;align-items:center;padding:clamp(25px,4vw,40px);
+  margin:6px 0 25px;border-radius:25px;color:#fff;
+  background:linear-gradient(100deg,rgba(12,22,49,.96) 0%,rgba(24,42,83,.88) 53%,rgba(25,105,117,.42) 100%),
+    url("https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1900&q=88") center 46%/cover no-repeat;
+  box-shadow:0 22px 55px rgba(22,39,75,.16);
+}
+.eb-dashboard-stage-copy{max-width:740px;position:relative;z-index:1;}
+.eb-dashboard-kicker{display:inline-flex;padding:7px 11px;border-radius:999px;border:1px solid rgba(215,243,106,.3);background:rgba(215,243,106,.12);color:#e4f89a;font-size:10px;font-weight:850;letter-spacing:1.6px;}
+.eb-dashboard-stage h2{color:#fff!important;font-size:clamp(27px,3.8vw,42px)!important;line-height:1.08!important;margin:15px 0 10px!important;max-width:680px;}
+.eb-dashboard-stage p{color:#e7edff!important;font-size:14px;line-height:1.7;max-width:650px;margin:0;}
+.eb-dash-action,.eb-dash-tool,.eb-onboard-card{height:100%;min-height:145px;padding:19px;border:1px solid #e4e9f4;border-radius:19px;background:linear-gradient(145deg,#fff 0%,#fbfcff 70%,#effafa 100%);box-shadow:0 9px 25px rgba(25,39,76,.05);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;}
+.eb-dash-action:hover,.eb-dash-tool:hover,.eb-onboard-card:hover{transform:translateY(-3px);border-color:#c9d1ff;box-shadow:0 15px 32px rgba(25,39,76,.09);}
+.eb-dash-action>span,.eb-dash-tool>span,.eb-onboard-icon{display:grid;place-items:center;width:40px;height:40px;border-radius:13px;background:linear-gradient(140deg,#eef0ff,#e5fbfa);font-size:21px;margin-bottom:12px;}
+.eb-dash-action strong,.eb-dash-tool strong{display:block;color:#20264a;font-size:15px;margin:0 0 5px;}
+.eb-dash-action p,.eb-dash-tool p,.eb-onboard-card p{color:#69748b;font-size:12px;line-height:1.6;margin:0;}
+.eb-onboard-card{min-height:190px;padding:21px;}
+.eb-onboard-number{display:grid;place-items:center;width:36px;height:36px;border-radius:12px;background:#eef0ff;color:#4e59d9;font-size:12px;font-weight:850;margin-bottom:16px;}
+.eb-onboard-card h3{font-size:17px!important;margin:0 0 8px!important;}
+.eb-onboard-note{padding:19px 21px;border:1px solid #dce5f2;border-radius:18px;background:linear-gradient(110deg,#f0f1ff,#e9fbf8);margin:18px 0;}
+.eb-onboard-note strong{color:#27315e;}
+.eb-onboard-note p{margin:6px 0 0;color:#68748b;font-size:13px;line-height:1.65;}
+@media(max-width:700px){
+  .eb-dashboard-stage{min-height:225px;padding:23px 20px;border-radius:20px;background-position:58% center;}
+  .eb-dashboard-stage p{font-size:13px;}
+  .eb-dash-action,.eb-dash-tool,.eb-onboard-card{min-height:0;padding:17px;border-radius:17px;}
+  .eb-onboard-card h3{font-size:16px!important;}
+}
+@media(prefers-reduced-motion:reduce){
+  .eb-dash-action,.eb-dash-tool,.eb-onboard-card{transition:none!important;}
+  .eb-dash-action:hover,.eb-dash-tool:hover,.eb-onboard-card:hover{transform:none!important;}
+}
+
 </style>
 """, unsafe_allow_html=True)
 
@@ -548,68 +584,50 @@ elif page == "Student Navigator":
 elif page == "Dashboard":
     if user and profile_ready():
         snapshot = build_learning_snapshot(profile)
-        hero("Your next move starts here.", "A clearer view of what you're learning, what needs attention and what you can do next.", "YOUR LEARNING HQ")
-        st.markdown(f'<div class="dash-kicker">✦ PERSONAL LEARNING SNAPSHOT</div><div class="dash-heading">Welcome back to your workspace.</div><p class="dash-subheading">Your dashboard reflects the subjects and goals you entered. Update your profile whenever your priorities change.</p>', unsafe_allow_html=True)
+        hero("Your next move starts here.", "A clear, practical home for your learning — see what you've explored and choose one useful next step.", "YOUR LEARNING HQ")
+        st.markdown(
+            """
+            <section class="eb-dashboard-stage">
+              <div class="eb-dashboard-stage-copy">
+                <span class="eb-dashboard-kicker">YOUR SPACE · YOUR PACE</span>
+                <h2>Good learning starts with a clear next step.</h2>
+                <p>Your dashboard brings your own learning reflections, study priorities and discovery tools together. Nothing here is an admission prediction or a judgement of your ability.</p>
+              </div>
+            </section>
+            """,
+            unsafe_allow_html=True,
+        )
+        st.markdown("### Pick up where you want to go")
+        quick_cols = st.columns(3, gap="medium")
+        quick_actions = [
+            ("AI Teacher", "🤖", "Understand a topic with guided explanations."),
+            ("Student Navigator", "🧭", "Turn a learning priority into a practical action."),
+            ("Study planner", "📅", "Shape your week around your available time."),
+        ]
+        for col, (destination, icon, description) in zip(quick_cols, quick_actions):
+            with col:
+                st.markdown(
+                    f'<div class="eb-dash-action"><span>{icon}</span><strong>{destination}</strong><p>{description}</p></div>',
+                    unsafe_allow_html=True,
+                )
+                if st.button(f"Open {destination}", key=f"dash_primary_{destination}", use_container_width=True, type="primary" if destination == "Study planner" else "secondary"):
+                    st.session_state["navigate_to_workspace"] = destination
+                    st.rerun()
+
+        st.markdown("### Your learning snapshot")
+        st.caption("These indicators come from information you entered or reflections you recorded. They are not formal grades.")
+        intelligence = build_student_intelligence(profile.get("topic_progress", []))
         metrics = st.columns(4)
         metrics[0].metric("Subjects reviewed", snapshot["subjects_rated"])
-        metrics[1].metric("Average confidence", f'{snapshot["average_confidence"]:.1f} / 5')
-        metrics[2].metric("Weekly study budget", f'{int(profile.get("weekly_hours", 0))} hrs')
-        metrics[3].metric("Learning stage", snapshot["confidence_label"])
+        metrics[1].metric("Topics reflected on", intelligence["topic_count"])
+        metrics[2].metric("Practice attempts", intelligence["practice_attempts"])
+        metrics[3].metric("Weekly time budget", f'{int(profile.get("weekly_hours", 0))} hrs')
+        st.caption(f"Current self-reflection: {snapshot['confidence_label']}. You can update your profile whenever your goals or confidence change.")
 
-        intelligence = build_student_intelligence(profile.get("topic_progress", []))
-        st.markdown('<div class="dash-divider"></div>', unsafe_allow_html=True)
-        st.markdown("### ✦ Student Intelligence")
-        st.caption("A transparent view of recorded topic reflections and practice. These indicators are learning-planning signals, not exam grades.")
-        intel_cols = st.columns(4)
-        intel_cols[0].metric("Topics tracked", intelligence["topic_count"])
-        intel_cols[1].metric("Practice attempts", intelligence["practice_attempts"])
-        intel_cols[2].metric("Active days · 7 days", intelligence["active_days_last_7"])
-        intel_cols[3].metric("Learning streak", f'{intelligence["learning_streak"]} days')
-        intel_left, intel_right = st.columns([1.2, 1], gap="large")
-        with intel_left:
-            st.markdown("#### Topic confidence map")
-            if intelligence["topics"]:
-                topic_frame = pd.DataFrame([
-                    {"Topic": f'{row["subject"]} · {row["topic"]}', "Signal": row["signal"],
-                     "Evidence": row["evidence"]}
-                    for row in intelligence["topics"][:12]
-                ])
-                topic_chart = px.bar(
-                    topic_frame, x="Signal", y="Topic", orientation="h", color="Signal",
-                    color_continuous_scale=["#F29A78", "#5B4DE8", "#12A6A6"],
-                    range_x=[0, 100], text="Signal",
-                )
-                topic_chart.update_traces(textposition="outside", cliponaxis=False)
-                topic_chart.update_layout(
-                    height=max(260, 38 * len(topic_frame)), margin=dict(l=8,r=28,t=8,b=8),
-                    coloraxis_showscale=False, xaxis_title="Descriptive learning signal (0–100)",
-                    yaxis_title="", plot_bgcolor="rgba(0,0,0,0)",paper_bgcolor="rgba(0,0,0,0)",
-                    font=dict(family="DM Sans",color="#525a78"),
-                    xaxis=dict(range=[0,110],dtick=20,gridcolor="#eef0f8",zeroline=False),
-                    yaxis=dict(autorange="reversed",automargin=True),
-                )
-                st.plotly_chart(topic_chart,use_container_width=True,config={"displayModeBar":False})
-            else:
-                st.info("Your topic intelligence view will appear after you record a topic reflection in Student Navigator.")
-        with intel_right:
-            st.markdown("#### Your next review priorities")
-            if intelligence["review_first"]:
-                for row in intelligence["review_first"]:
-                    with st.container(border=True):
-                        st.markdown(f'**{row["subject"]} · {row["topic"]}**')
-                        st.caption(f'{row["evidence"]} · confidence {row["confidence"]}/5')
-                        st.caption("Recorded practice accuracy: " + (f'{row["accuracy"]}%' if row["accuracy"] is not None else "not available"))
-                if st.button("Open Student Navigator",key="intel_open_navigator",type="primary",use_container_width=True):
-                    st.session_state["navigate_to_workspace"]="Student Navigator"
-                    st.rerun()
-            else:
-                st.caption("No topic reflections have been recorded yet.")
-        st.caption(intelligence["note"])
-        st.markdown('<div class="dash-divider"></div>', unsafe_allow_html=True)
-        left, right = st.columns([1.25, 0.9], gap="large")
+        left, right = st.columns([1.15, 1], gap="large")
         with left:
             st.markdown("### Your subject pulse")
-            st.caption("A visual summary of your own confidence ratings — not exam grades.")
+            st.caption("A view of your own confidence ratings — not exam grades or a comparison with other students.")
             ratings_frame = pd.DataFrame(
                 [{"Subject": name, "Confidence": int(score)} for name, score in profile["confidence"].items()]
             ).sort_values(["Confidence", "Subject"])
@@ -620,8 +638,8 @@ elif page == "Dashboard":
             )
             chart.update_traces(textposition="outside", cliponaxis=False, marker_line_width=0)
             chart.update_layout(
-                height=max(280, 48 * len(ratings_frame)), margin=dict(l=8, r=28, t=12, b=12),
-                coloraxis_showscale=False, xaxis_title="Self-rated confidence (1–5)",
+                height=max(260, 46 * len(ratings_frame)), margin=dict(l=8, r=28, t=12, b=12),
+                coloraxis_showscale=False, xaxis_title="Your confidence (1–5)",
                 yaxis_title="", plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
                 font=dict(family="DM Sans", color="#525a78"),
                 xaxis=dict(range=[0, 5.6], dtick=1, gridcolor="#eef0f8", zeroline=False),
@@ -629,129 +647,177 @@ elif page == "Dashboard":
             )
             st.plotly_chart(chart, use_container_width=True, config={"displayModeBar": False})
         with right:
-            st.markdown("### Your next best moves")
+            st.markdown("### What could help next?")
+            recommendations = build_personalised_recommendations(profile)
             with st.container(border=True):
-                st.markdown(f"**Current direction**  \n{snapshot['pathway']}")
+                st.markdown("**Your current direction**")
+                st.write(snapshot["pathway"])
                 st.caption(f"{profile.get('level', 'Learning stage not set')} · {profile.get('programme') or 'Programme not specified'}")
-                recommendations = build_personalised_recommendations(profile)
-                st.markdown("**Your personalised priorities**")
                 for item in recommendations["recommendations"]:
                     st.markdown(f"**{item['subject']} · {item['priority']}**")
-                    st.caption(f"Why: {item['reason']}")
+                    st.caption(f"Why this may help: {item['reason']}")
                     st.write(item["action"])
                 if recommendations["pathway_gaps"]:
-                    st.markdown("**Pathway themes you have not rated yet**")
+                    st.markdown("**Other themes you could explore**")
                     st.caption(", ".join(recommendations["pathway_gaps"]))
                 st.caption(recommendations["note"])
-                st.divider()
-                if st.button("Open my study planner", type="primary", use_container_width=True, key="dash_open_planner"):
-                    st.session_state["navigate_to_workspace"] = "Study planner"
-                    st.rerun()
-                if st.button("Update my learning profile", use_container_width=True, key="dash_edit_profile"):
+                if st.button("Update my learning profile", key="dash_update_profile", use_container_width=True):
                     st.session_state["navigate_to_workspace"] = "My learning profile"
                     st.rerun()
-        st.markdown("### Your weekly game plan")
+
+        if intelligence["topics"]:
+            with st.expander("Explore your recorded topic reflections"):
+                st.caption("These are descriptive learning signals based on recorded activity, not objective measures of ability.")
+                topic_frame = pd.DataFrame([
+                    {"Topic": f'{row["subject"]} · {row["topic"]}', "Signal": row["signal"], "Evidence": row["evidence"]}
+                    for row in intelligence["topics"][:12]
+                ])
+                topic_chart = px.bar(
+                    topic_frame, x="Signal", y="Topic", orientation="h", color="Signal",
+                    color_continuous_scale=["#F29A78", "#5B4DE8", "#12A6A6"],
+                    range_x=[0, 100], text="Signal",
+                )
+                topic_chart.update_traces(textposition="outside", cliponaxis=False)
+                topic_chart.update_layout(
+                    height=max(240, 36 * len(topic_frame)), margin=dict(l=8, r=28, t=8, b=8),
+                    coloraxis_showscale=False, xaxis_title="Descriptive learning signal (0–100)",
+                    yaxis_title="", plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
+                    font=dict(family="DM Sans", color="#525a78"),
+                    xaxis=dict(range=[0, 110], dtick=20, gridcolor="#eef0f8", zeroline=False),
+                    yaxis=dict(autorange="reversed", automargin=True),
+                )
+                st.plotly_chart(topic_chart, use_container_width=True, config={"displayModeBar": False})
+        else:
+            st.info("Your topic reflection view will appear after you record a topic reflection in Student Navigator. You can use the other dashboard tools in the meantime.")
+
+        st.markdown("### Your weekly starting points")
         plan = build_weekly_plan(profile)
         plan_cols = st.columns(min(3, len(plan)))
         for index, row in enumerate(plan):
             with plan_cols[index % len(plan_cols)]:
                 st.markdown(
                     f'<div class="dash-card"><div class="card-icon">⏱️</div><h3>{row["subject"]}</h3>'
-                    f'<p>{row["activity"]}</p><span class="card-meta">{row["hours"]} hour(s) this week</span></div>',
+                    f'<p>{row["activity"]}</p><span class="card-meta">{row["hours"]} suggested hour(s)</span></div>',
                     unsafe_allow_html=True,
                 )
-        st.caption("Ticking a focus block below is a temporary browser-session checklist; it is not stored as completed study history.")
-        with st.expander("Track today's focus blocks"):
-            for row in plan:
-                st.checkbox(
-                    f"{row['subject']} focus block ({row['hours']} hour(s))",
-                    key=f"dash_focus_{row['subject']}",
-                )
-        st.markdown("### Keep exploring")
-        action_cols = st.columns(3)
-        actions = [
-            ("Career pathways", "Explore degree families, preparation areas and starter projects.", "Explore pathways"),
-            ("Research insights", "Inspect reproducible machine-learning experiments and their limits.", "Visit research lab"),
-            ("My learning profile", "Refresh your subjects, interests and confidence reflections.", "Edit profile"),
+        st.caption("This is a suggested allocation from your profile, not a target you must complete. Adjust it around rest, school and other responsibilities.")
+        if st.button("Open the full weekly planner", key="dash_full_planner", type="primary", use_container_width=True):
+            st.session_state["navigate_to_workspace"] = "Study planner"
+            st.rerun()
+
+        st.markdown("### Explore more of EduBridge")
+        explore_cols = st.columns(3, gap="medium")
+        explore_actions = [
+            ("Career pathways", "🧩", "Explore degree directions, preparation themes and starter projects."),
+            ("Research insights", "🌍", "Explore public education data and transparent research."),
+            ("My learning profile", "👤", "Update your subjects, interests and confidence reflections."),
         ]
-        for col, (destination, description, label) in zip(action_cols, actions):
+        for col, (destination, icon, description) in zip(explore_cols, explore_actions):
             with col:
                 st.markdown(
-                    f'<div class="dash-card"><div class="card-icon">🗂️</div><h3>{destination}</h3><p>{description}</p></div>',
+                    f'<div class="eb-dash-tool"><span>{icon}</span><strong>{destination}</strong><p>{description}</p></div>',
                     unsafe_allow_html=True,
                 )
-                if st.button(label, use_container_width=True, key=f"dash_go_{destination}"):
+                if st.button(f"Explore {destination}", key=f"dash_explore_{destination}", use_container_width=True):
                     st.session_state["navigate_to_workspace"] = destination
                     st.rerun()
-        st.caption("Everything above is derived from your saved profile or clearly marked session-only interactions. EduBridge AI does not predict grades, admissions or individual outcomes.")
+        st.caption("Your dashboard uses your saved learning profile and recorded reflections. EduBridge does not predict grades, admissions or individual outcomes.")
 
     elif user:
-        hero("Your learning HQ is ready.", "Start with a few learning details. EduBridge will organise your subjects and turn your priorities into a practical plan.", "LET'S GET STARTED")
-        st.markdown('<div class="dash-kicker">✦ YOUR FIRST STEPS</div><div class="dash-heading">Build a workspace that feels like yours.</div><p class="dash-subheading">Your account is signed in, but you have not saved a learning snapshot yet. Add only the education details you need for guidance.</p>', unsafe_allow_html=True)
-        setup_cols = st.columns(3)
+        hero("Let's build your learning space.", "You are signed in. A few optional learning details will help EduBridge organise your subjects and suggest useful next steps.", "YOUR FIRST VISIT")
+        st.markdown(
+            """
+            <section class="eb-dashboard-stage">
+              <div class="eb-dashboard-stage-copy">
+                <span class="eb-dashboard-kicker">START SMALL · BUILD AS YOU GO</span>
+                <h2>Your first three steps, made simple.</h2>
+                <p>You don't need to fill in everything at once. Start with the subjects you study and the areas where you'd like more support. You can edit your choices later.</p>
+              </div>
+            </section>
+            """,
+            unsafe_allow_html=True,
+        )
+        st.markdown("### A simple route through EduBridge")
+        setup_cols = st.columns(3, gap="medium")
         setup_cards = [
-            ("👤", "Set your learning profile", "Choose your level, subjects, field of interest and confidence ratings.", "My learning profile"),
-            ("🧭", "Explore possible directions", "Compare broad degree families, preparation areas and project ideas.", "Career pathways"),
-            ("📅", "Turn priorities into a plan", "Create a realistic weekly allocation from your own study-time estimate.", "Study planner"),
+            ("01", "Build your learning profile", "Choose your education stage, subjects, interests and a realistic weekly time budget.", "My learning profile", "Create my profile"),
+            ("02", "Explore possible directions", "Discover broad degree areas, useful preparation themes and beginner project ideas.", "Career pathways", "Explore pathways"),
+            ("03", "Make a flexible plan", "Turn your priorities into manageable sessions, with room for breaks and other responsibilities.", "Study planner", "Open the planner"),
         ]
-        for col, (number, title, description, destination) in zip(setup_cols, setup_cards):
+        for col, (number, title, description, destination, label) in zip(setup_cols, setup_cards):
             with col:
                 st.markdown(
-                    f'<div class="dash-card"><div class="card-icon">{number}</div><h3>{title}</h3><p>{description}</p></div>',
+                    f'<div class="eb-onboard-card"><span class="eb-onboard-number">{number}</span><h3>{title}</h3><p>{description}</p></div>',
                     unsafe_allow_html=True,
                 )
-                if st.button("Open workspace", use_container_width=True, key=f"setup_{number}"):
+                if st.button(label, key=f"dash_onboard_{number}", use_container_width=True, type="primary" if number == "01" else "secondary"):
                     st.session_state["navigate_to_workspace"] = destination
                     st.rerun()
-        st.info("Your dashboard will show personal analytics after you add a learning profile. No sample scores or made-up progress are displayed.")
+        st.markdown("### What each learning tool does")
+        tool_cols = st.columns(2, gap="medium")
+        onboarding_tools = [
+            ("🤖", "AI Teacher", "Ask learning questions and work through explanations."),
+            ("🧭", "Student Navigator", "Organise priorities and reflect on topics you're learning."),
+            ("📚", "Subject Catalogue", "Browse subject areas and discover what they cover."),
+            ("🧪", "Research insights", "Explore public datasets and reproducible research examples."),
+        ]
+        for col, (icon, title, description) in zip(tool_cols * 2, onboarding_tools):
+            with col:
+                st.markdown(
+                    f'<div class="eb-dash-tool"><span>{icon}</span><strong>{title}</strong><p>{description}</p></div>',
+                    unsafe_allow_html=True,
+                )
+        st.info("Your dashboard will show personal learning summaries after you save a profile. We don't fill empty spaces with invented scores or activity.")
+        st.caption("Only enter education details you need for guidance. Avoid passwords, identity numbers, private documents and other sensitive information.")
 
     else:
-        hero("Your learning journey, upgraded.", "Explore your next direction, build better study habits and understand the data behind education — all in one student-first space.", "WELCOME TO EDUBRIDGE")
-        render_share_strip()
-        st.markdown('<div class="dash-kicker">✦ ONE SPACE. MORE POSSIBILITIES.</div><div class="dash-heading">Less guesswork. More direction.</div><p class="dash-subheading">A learning companion for curious students — designed to make academic planning feel clearer, more visual and more actionable.</p>', unsafe_allow_html=True)
-        feature_cols = st.columns(3, gap="large")
-        feature_cards = [
-            ("👤", "Know your learning style", "Organise your subjects and reflect on where you feel confident or want more practice.", "PERSONAL PROFILE"),
-            ("🧭", "Explore what comes next", "Browse broad degree pathways, useful preparation areas and small projects to try.", "CAREER DISCOVERY"),
-            ("📅", "Make your time count", "Turn your own priorities and available hours into a manageable weekly plan.", "STUDY PLANNING"),
+        hero("Welcome to your learning starting point.", "Explore learning tools, discover possible directions and see how EduBridge works — you can look around before deciding whether to create an account.", "EXPLORE EDUBRIDGE")
+        st.markdown(
+            """
+            <section class="eb-dashboard-stage">
+              <div class="eb-dashboard-stage-copy">
+                <span class="eb-dashboard-kicker">OPEN LEARNING · CLEAR NEXT STEPS</span>
+                <h2>Not sure where to begin? Start with curiosity.</h2>
+                <p>Explore broad career directions, learn how education data is used, or see the tools available to help organise your learning. You can explore public workspaces without signing in.</p>
+              </div>
+            </section>
+            """,
+            unsafe_allow_html=True,
+        )
+        st.markdown("### Choose a first step")
+        guest_cols = st.columns(3, gap="medium")
+        guest_actions = [
+            ("🧩", "Explore career pathways", "Browse degree directions, subject connections and small project ideas.", "Career pathways"),
+            ("🌍", "Explore education research", "See public education data and understand what research results can and cannot tell us.", "Research insights"),
+            ("🤖", "Meet the AI Teacher", "Explore the learning assistant and its guided explanation workspace.", "AI Teacher"),
         ]
-        for col, (number, title, description, meta) in zip(feature_cols, feature_cards):
+        for col, (icon, title, description, destination) in zip(guest_cols, guest_actions):
             with col:
                 st.markdown(
-                    f'<div class="dash-card"><div class="card-icon">{number}</div><h3>{title}</h3><p>{description}</p><span class="card-meta">{meta}</span></div>',
+                    f'<div class="eb-onboard-card"><span class="eb-onboard-icon">{icon}</span><h3>{title}</h3><p>{description}</p></div>',
                     unsafe_allow_html=True,
                 )
-        st.markdown("### Explore a few pathways")
-        pathway_cols = st.columns(4, gap="medium")
-        pathway_preview = [
-            ("Computer Science & AI", "Logic · Programming · Data"),
-            ("Engineering", "Mathematics · Physics · Design"),
-            ("Medicine & Health Sciences", "Biology · Chemistry · Evidence"),
-            ("Economics & Business", "Analysis · Markets · Decisions"),
-        ]
-        for col, (name, tags) in zip(pathway_cols, pathway_preview):
-            with col:
-                st.markdown(
-                    f'<div class="dash-card"><div class="card-icon">✨</div><h3>{name}</h3><p>{tags}</p></div>',
-                    unsafe_allow_html=True,
-                )
-                if st.button("Explore", use_container_width=True, key=f"guest_path_{name}"):
-                    st.session_state["navigate_to_workspace"] = "Career pathways"
-                    st.session_state["career_pathway_select"] = name
-                    st.rerun()
-        st.markdown('<div class="dash-band"><strong>Built around real learning inputs.</strong><br><span class="small-muted">Personal dashboards use the learner’s own profile. Research results come from documented public datasets. Empty states stay honest — no fabricated streaks, scores or activity counts.</span></div>', unsafe_allow_html=True)
-        st.markdown("### Jump into the platform")
-        jump_cols = st.columns(3)
-        for col, destination, label in zip(
-            jump_cols,
-            ["Career pathways", "Research insights", "About EduBridge"],
-            ["Discover careers", "Explore the research", "See how it works"],
-        ):
-            with col:
-                if st.button(label, use_container_width=True, key=f"guest_jump_{destination}"):
+                if st.button(f"Open {destination}", key=f"dash_guest_{destination}", use_container_width=True):
                     st.session_state["navigate_to_workspace"] = destination
                     st.rerun()
-        st.caption("You can explore public learning and research features without signing in. Account features are subject to the service's eligibility requirements.")
+        st.markdown("### How a personalised learning journey works")
+        journey_cols = st.columns(3, gap="medium")
+        journey = [
+            ("01", "Reflect", "Choose subjects and describe where you'd like more support."),
+            ("02", "Explore", "Compare learning resources, subject areas and broad career directions."),
+            ("03", "Plan", "Build a flexible study plan from your own priorities and available time."),
+        ]
+        for col, (number, title, description) in zip(journey_cols, journey):
+            with col:
+                st.markdown(
+                    f'<div class="eb-onboard-card"><span class="eb-onboard-number">{number}</span><h3>{title}</h3><p>{description}</p></div>',
+                    unsafe_allow_html=True,
+                )
+        st.markdown('<div class="eb-onboard-note"><strong>When you are ready for a personalised workspace</strong><p>Sign in, review the account requirements, then create a learning profile. Your profile is used for your own guidance; it is not used to rank you against other students.</p></div>', unsafe_allow_html=True)
+        if st.button("Go to account & privacy", key="dash_guest_account", type="primary", use_container_width=True):
+            st.session_state["navigate_to_workspace"] = "Account & privacy"
+            st.rerun()
+        st.caption("Account and external service eligibility requirements may apply. If you are under 18, involve a parent or guardian before creating an online account.")
 
 elif page == "My learning profile":
     if not user:
