@@ -414,67 +414,99 @@ if page == "Welcome":
     st.markdown("""
     <style>
     .eb-welcome {
-      position:relative;overflow:hidden;padding:clamp(25px,5vw,58px);
-      border-radius:30px;color:#fff;margin:8px 0 25px;
-      background:linear-gradient(118deg,#11182f 0%,#37318a 48%,#6655ed 76%,#16a6ad 120%);
-      box-shadow:0 24px 60px rgba(54,49,138,.22);
+      position:relative;isolation:isolate;overflow:hidden;
+      padding:clamp(30px,5.5vw,72px);border-radius:32px;color:#fff;
+      margin:8px 0 30px;min-height:390px;display:flex;align-items:center;
+      background:
+        linear-gradient(100deg,rgba(10,19,43,.97) 0%,rgba(20,34,82,.88) 48%,rgba(20,116,128,.48) 100%),
+        url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=2200&q=88") center 48%/cover;
+      box-shadow:0 30px 80px rgba(18,31,74,.24);
+      border:1px solid rgba(255,255,255,.22);
     }
-    .eb-welcome:before,.eb-welcome:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
-    .eb-welcome:before{width:330px;height:330px;right:-80px;top:-170px;border:1px solid #ffffff40;box-shadow:0 0 0 28px #ffffff0c,0 0 0 58px #ffffff08}
-    .eb-welcome:after{width:190px;height:190px;right:18%;bottom:-155px;background:radial-gradient(circle,#38d7c7a0,transparent 70%)}
-    .eb-welcome-kicker{font-size:11px;letter-spacing:2px;font-weight:850;color:#d9ff83}
-    .eb-welcome h1{color:#fff!important;font-size:clamp(34px,5.5vw,66px)!important;max-width:780px;margin:18px 0 12px;line-height:1.02!important}
-    .eb-welcome p{color:#e6e9ff;max-width:620px;font-size:clamp(14px,1.5vw,17px)}
-    .eb-welcome-chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}
-    .eb-welcome-chips span{padding:8px 12px;border:1px solid #ffffff38;background:#ffffff16;border-radius:999px;font-size:12px;font-weight:700}
-    .eb-destination{height:100%;min-height:178px;padding:20px;border-radius:20px;border:1px solid #e4e8f4;background:linear-gradient(150deg,#fff,#f7f8ff);box-shadow:0 10px 30px #18264b0a}
-    .eb-destination-icon{font-size:28px}.eb-destination h3{margin:10px 0 5px;font-size:19px!important}.eb-destination p{font-size:13px;color:#68748b;min-height:40px}
-    .eb-destination.ai{background:linear-gradient(145deg,#f0efff,#fff 70%);border-color:#d8d4ff}
-    .eb-destination.nav{background:linear-gradient(145deg,#e8fbf8,#fff 70%);border-color:#c9efea}
-    .eb-destination.career{background:linear-gradient(145deg,#fff2ed,#fff 70%);border-color:#ffe0d5}
-    @media(max-width:650px){.eb-welcome{border-radius:22px;padding:25px 21px}.eb-destination{min-height:0}.eb-destination p{min-height:0}}
+    .eb-welcome:before,.eb-welcome:after{content:"";position:absolute;pointer-events:none;z-index:-1}
+    .eb-welcome:before{width:390px;height:390px;right:-100px;top:-210px;border:1px solid #ffffff45;border-radius:50%;box-shadow:0 0 0 32px #ffffff10,0 0 0 68px #ffffff08}
+    .eb-welcome:after{width:320px;height:320px;right:13%;bottom:-245px;border-radius:50%;background:radial-gradient(circle,#42dfd0a0,transparent 68%)}
+    .eb-welcome-copy{max-width:780px;position:relative;z-index:1}
+    .eb-welcome-kicker{display:inline-flex;align-items:center;gap:9px;font-size:10px;letter-spacing:2.2px;font-weight:850;color:#d9ff91;text-transform:uppercase;padding:9px 13px;border:1px solid #d9ff9140;background:#d9ff9114;border-radius:999px}
+    .eb-welcome h1{color:#fff!important;font-size:clamp(39px,6vw,76px)!important;max-width:780px;margin:23px 0 16px;line-height:.99!important;letter-spacing:-.065em!important;text-wrap:balance}
+    .eb-welcome h1 em{font-style:normal;color:#83e6dc}
+    .eb-welcome p{color:#e4eaff;max-width:610px;font-size:clamp(15px,1.5vw,18px);line-height:1.75;margin:0}
+    .eb-welcome-chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:27px}
+    .eb-welcome-chips span{padding:9px 13px;border:1px solid #ffffff38;background:#ffffff17;border-radius:999px;font-size:12px;font-weight:700;color:#f5f7ff;backdrop-filter:blur(12px)}
+    .eb-welcome-orbit{position:absolute;right:7%;top:22%;width:220px;height:220px;border:1px solid #ffffff38;border-radius:50%;box-shadow:0 0 0 24px #ffffff0c,0 0 0 52px #ffffff08;animation:ebWelcomeOrbit 34s linear infinite}
+    .eb-welcome-orbit:after{content:"✦";position:absolute;right:22px;top:27px;color:#d9ff91;font-size:25px;text-shadow:0 0 28px #d9ff91}
+    @keyframes ebWelcomeOrbit{to{transform:rotate(360deg)}}
+    .eb-section-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:34px 0 17px}
+    .eb-section-heading h2{margin:0!important;font-size:clamp(23px,3vw,32px)!important;letter-spacing:-.045em!important}
+    .eb-section-heading p{margin:6px 0 0;color:#68748b;font-size:13px}
+    .eb-destination{height:100%;min-height:190px;padding:23px;border-radius:22px;border:1px solid #e2e7f1;background:linear-gradient(150deg,#fff,#f7f9ff);box-shadow:0 10px 30px rgba(18,31,61,.045);position:relative;overflow:hidden;transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease}
+    .eb-destination:after{content:"";position:absolute;width:140px;height:140px;right:-72px;bottom:-82px;border-radius:50%;background:radial-gradient(circle,var(--tile-glow,rgba(70,88,245,.18)),transparent 70%)}
+    .eb-destination:hover{transform:translateY(-5px);border-color:#c9d2ff;box-shadow:0 20px 42px rgba(27,43,91,.1)}
+    .eb-destination.ai{--tile-glow:rgba(91,78,235,.3);background:linear-gradient(145deg,#f0efff,#fff 76%);border-color:#dcd8ff}
+    .eb-destination.nav{--tile-glow:rgba(20,169,159,.25);background:linear-gradient(145deg,#e9fbf8,#fff 76%);border-color:#ccefe9}
+    .eb-destination.career{--tile-glow:rgba(244,124,98,.22);background:linear-gradient(145deg,#fff2ed,#fff 76%);border-color:#ffe2d7}
+    .eb-destination.research{--tile-glow:rgba(66,128,220,.24);background:linear-gradient(145deg,#edf5ff,#fff 76%)}
+    .eb-destination-icon{display:grid;place-items:center;width:46px;height:46px;border-radius:15px;background:#fff;box-shadow:0 5px 16px rgba(25,39,80,.08);font-size:23px}
+    .eb-destination h3{margin:15px 0 6px;font-size:19px!important;letter-spacing:-.035em!important}
+    .eb-destination p{font-size:13px;color:#68748b;line-height:1.65;min-height:42px;margin:0}
+    .eb-destination-tag{display:inline-block;margin-top:13px;color:#5663c9;font-size:9px;font-weight:850;letter-spacing:1.25px}
+    .eb-rhythm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:14px 0 22px}
+    .eb-rhythm-step{padding:18px 19px;border:1px solid #e2e7f1;border-radius:18px;background:rgba(255,255,255,.78)}
+    .eb-rhythm-step span{font-size:10px;font-weight:850;letter-spacing:1.4px;color:#5963d7}
+    .eb-rhythm-step strong{display:block;margin:7px 0 4px;color:#17213d;font-size:16px}
+    .eb-rhythm-step p{margin:0;color:#68748b;font-size:12px;line-height:1.6}
+    .eb-welcome-footer{position:relative;overflow:hidden;margin:24px 0 4px;padding:24px 27px;border-radius:22px;background:linear-gradient(105deg,#121d3b,#283b79 58%,#087f83);color:#fff;box-shadow:0 16px 38px rgba(20,39,86,.13)}
+    .eb-welcome-footer strong{font-family:'Space Grotesk',sans-serif;font-size:18px;color:#fff}
+    .eb-welcome-footer p{margin:6px 0 0;color:#e3ebff;font-size:13px;line-height:1.65;max-width:760px}
+    @media(max-width:850px){.eb-welcome{min-height:340px}.eb-welcome-orbit{right:-65px;opacity:.6}}
+    @media(max-width:650px){.eb-welcome{border-radius:23px;padding:26px 22px;min-height:0;background-position:center,62% center}.eb-welcome h1{font-size:clamp(37px,10vw,52px)!important}.eb-welcome-orbit{width:130px;height:130px;right:-60px;top:8%;opacity:.45}.eb-destination{min-height:0;padding:18px}.eb-destination p{min-height:0}.eb-rhythm{grid-template-columns:1fr;gap:9px}.eb-section-heading{display:block}}
+    @media(prefers-reduced-motion:reduce){.eb-welcome-orbit{animation:none}.eb-destination{transition:none}.eb-destination:hover{transform:none}}
     </style>
     <section class="eb-welcome">
-      <div class="eb-welcome-kicker">YOUR NEXT CHAPTER STARTS HERE</div>
-      <h1>Make learning<br>move you forward.</h1>
-      <p>One connected space to understand, practise and discover what comes next.</p>
-      <div class="eb-welcome-chips"><span>✦ Learn with AI</span><span>◎ Track your growth</span><span>↗ Explore possibilities</span></div>
+      <div class="eb-welcome-orbit" aria-hidden="true"></div>
+      <div class="eb-welcome-copy">
+        <div class="eb-welcome-kicker">✦ A LEARNING STUDIO FOR CURIOUS MINDS</div>
+        <h1>Make learning<br><em>move you forward.</em></h1>
+        <p>Understand what feels difficult. Build confidence through practice. Discover possibilities beyond the classroom — all in one connected learning space.</p>
+        <div class="eb-welcome-chips"><span>✦ Learn with AI</span><span>◎ Reflect on your progress</span><span>↗ Explore what comes next</span></div>
+      </div>
     </section>
+    <div class="eb-section-heading">
+      <div><h2>Choose your next move</h2><p>Start with the part of your learning journey that matters today.</p></div>
+    </div>
     """, unsafe_allow_html=True)
-    st.markdown("### Choose your next move")
     cards = [
-        ("🤖", "AI Teacher", "Clear explanations. Guided questions.", "Open AI Teacher", "ai"),
-        ("🧭", "Student Navigator", "A practical next step for your learning.", "Open Navigator", "nav"),
-        ("👤", "My learning profile", "Your subjects. Your goals. Your choices.", "Build your profile", ""),
-        ("🧩", "Career pathways", "Explore study and career directions.", "Explore pathways", "career"),
-        ("📅", "Study planner", "Shape a study week that works.", "Plan your week", ""),
-        ("🌍", "Research insights", "Explore global education and your progress.", "View research", ""),
+        ("🤖", "AI Teacher", "Explore concepts, ask questions and learn through guided explanations.", "OPEN LEARNING STUDIO", "ai", "Open AI Teacher"),
+        ("🧭", "Student Navigator", "Turn your learning priorities into one clear, practical next step.", "FIND YOUR NEXT STEP", "nav", "Open Navigator"),
+        ("👤", "My learning profile", "Bring your subjects, interests and goals into one organised space.", "YOUR LEARNING PROFILE", "", "Build your profile"),
+        ("🧩", "Career pathways", "Discover degree directions, preparation areas and starter projects.", "CAREER DISCOVERY", "career", "Explore pathways"),
+        ("📅", "Study planner", "Shape a realistic weekly plan around your time and priorities.", "YOUR WEEKLY PLAN", "", "Plan your week"),
+        ("🌍", "Research insights", "Explore public education data and transparent research experiments.", "DATA & DISCOVERY", "research", "View research"),
     ]
     for start_index in range(0, len(cards), 3):
         cols = st.columns(3, gap="medium")
         for col, card in zip(cols, cards[start_index:start_index + 3]):
-            icon, title, description, label, style = card
+            icon, title, description, tag, style, label = card
             with col:
                 st.markdown(
                     f'<div class="eb-destination {style}"><div class="eb-destination-icon">{icon}</div>'
-                    f'<h3>{title}</h3><p>{description}</p></div>',
+                    f'<h3>{title}</h3><p>{description}</p><span class="eb-destination-tag">{tag}</span></div>',
                     unsafe_allow_html=True,
                 )
                 if st.button(label, key=f"welcome_{title}", use_container_width=True):
                     st.session_state["navigate_to_workspace"] = title
                     st.rerun()
-    st.markdown("### Your learning rhythm")
-    rhythm = st.columns(3, gap="small")
-    for col, icon, title, caption in [
-        (rhythm[0], "01", "Understand", "Make a difficult idea clear."),
-        (rhythm[1], "02", "Practise", "Try it yourself, one step at a time."),
-        (rhythm[2], "03", "Grow", "See progress and choose what is next."),
-    ]:
-        with col:
-            st.markdown(
-                f'<div class="eb-destination"><div class="eb-destination-icon">{icon}</div>'
-                f'<h3>{title}</h3><p>{caption}</p></div>', unsafe_allow_html=True
-            )
+    st.markdown("""
+    <div class="eb-section-heading"><div><h2>A simple rhythm. Meaningful progress.</h2>
+    <p>Learning works best when every step has a purpose.</p></div></div>
+    <div class="eb-rhythm">
+      <div class="eb-rhythm-step"><span>01 / UNDERSTAND</span><strong>Make the idea click</strong><p>Break complex topics into clear explanations and examples.</p></div>
+      <div class="eb-rhythm-step"><span>02 / PRACTISE</span><strong>Build understanding</strong><p>Try questions, reflect on mistakes and revisit key concepts.</p></div>
+      <div class="eb-rhythm-step"><span>03 / GROW</span><strong>Choose what comes next</strong><p>Use your own learning reflections to plan a useful next action.</p></div>
+    </div>
+    <div class="eb-welcome-footer"><strong>Built around your learning — not made-up numbers.</strong>
+    <p>EduBridge keeps your learning reflections distinct from formal grades, and its research spaces explain where their data comes from. You stay in control of what you choose to share.</p></div>
+    """, unsafe_allow_html=True)
     st.caption("Start anywhere. Your learning stays in your control.")
 
 elif page == "AI Teacher":
