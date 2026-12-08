@@ -56,6 +56,19 @@ def apply_visual_identity() -> None:
         section[data-testid="stSidebar"] * { color: #f5f7ff; }
         section[data-testid="stSidebar"] [data-testid="stCaptionContainer"] { color: #aeb9d2 !important; }
         section[data-testid="stSidebar"] hr { border-color: rgba(255,255,255,.13) !important; }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label {
+          display:flex !important; align-items:center !important; gap:10px !important;
+          min-height:44px; padding:10px 12px !important; border-radius:12px !important;
+          font-weight:620 !important; transition:background .16s ease,border-color .16s ease;
+        }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label:hover {
+          background:rgba(255,255,255,.09) !important;
+        }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked) {
+          background:linear-gradient(105deg,#4a5cf4,#267f9d) !important;
+          border:1px solid rgba(255,255,255,.14) !important;
+          color:#fff !important; box-shadow:0 8px 22px rgba(45,75,210,.22);
+        }
         section[data-testid="stSidebar"] [data-testid="stButton"] button,
         section[data-testid="stSidebar"] [data-testid="stPageLink"] a {
           min-height: 43px;
@@ -147,6 +160,41 @@ def apply_visual_identity() -> None:
           box-shadow: 0 10px 24px rgba(19,32,62,.1);
         }
         div[data-testid="stAlert"] { border-radius: 14px !important; }
+        section[data-testid="stSidebar"] [data-testid="stAlert"] {
+          background:#eaf1ff !important; border:1px solid #d4def8 !important;
+        }
+        section[data-testid="stSidebar"] [data-testid="stAlert"] * {
+          color:#263653 !important; opacity:1 !important;
+        }
+        section[data-testid="stSidebar"] [data-testid="stAlert"] svg {
+          fill:#4357f5 !important;
+        }
+        .stApp [data-testid="stImage"] img {
+          border-radius:18px !important;
+          box-shadow:0 14px 34px rgba(19,32,62,.10) !important;
+        }
+        .eb-about-kicker {
+          display:inline-flex; padding:7px 11px; border-radius:999px;
+          background:#eeedff; color:#4b4cce; font-size:10px;
+          font-weight:850; letter-spacing:1.35px; text-transform:uppercase;
+        }
+        .eb-about-panel {
+          padding:22px 23px; border:1px solid #e0e6f2; border-radius:20px;
+          background:linear-gradient(145deg,#fff 0%,#f6f8ff 70%,#eefbf8 100%);
+          box-shadow:0 12px 32px rgba(20,33,61,.055);
+        }
+        .eb-about-panel h3 { margin-top:0 !important; }
+        .eb-about-panel p { color:#586780; line-height:1.72; }
+        .eb-about-quote {
+          padding:24px 26px; border-radius:22px; color:#fff;
+          background:linear-gradient(110deg,#172344,#4145a6 58%,#087f88);
+          box-shadow:0 18px 42px rgba(35,46,110,.16);
+        }
+        .eb-about-quote strong { color:#e4f69a; font-size:12px; letter-spacing:1.4px; }
+        .eb-about-quote p { color:#f0f3ff; font-size:clamp(17px,2vw,22px); line-height:1.6; margin:10px 0 0; }
+        .eb-about-section { margin:28px 0 13px; }
+        .eb-about-section p { color:#65718a; }
+
         div[data-testid="stChatMessage"] {
           border: 1px solid var(--eb-line) !important;
           border-radius: 18px !important;
