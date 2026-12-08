@@ -600,6 +600,67 @@ if page == "Welcome":
                         st.rerun()
 
     st.markdown("""
+    <style>
+    .eb-launch-panel {
+      position:relative;isolation:isolate;overflow:hidden;
+      display:grid;grid-template-columns:minmax(0,1.25fr) minmax(190px,.75fr);
+      gap:20px;align-items:center;margin:30px 0 34px;padding:clamp(22px,3vw,34px);
+      border:1px solid #dfe6f2;border-radius:25px;
+      background:linear-gradient(105deg,#f0f2ff 0%,#eaf9f7 65%,#fff 100%);
+      box-shadow:0 16px 38px rgba(20,33,61,.07);
+    }
+    .eb-launch-panel:after {
+      content:"";position:absolute;z-index:-1;right:-70px;top:-120px;width:260px;height:260px;
+      border:1px solid rgba(70,88,245,.16);border-radius:50%;
+      box-shadow:0 0 0 26px rgba(70,88,245,.035),0 0 0 55px rgba(70,88,245,.025);
+      animation:ebLaunchOrbit 32s linear infinite;
+    }
+    .eb-launch-copy{position:relative;z-index:1}
+    .eb-launch-kicker{display:inline-flex;padding:7px 11px;border-radius:999px;
+      background:#e7e9ff;color:#4b52c7;font-size:10px;font-weight:850;letter-spacing:1.4px}
+    .eb-launch-copy h2{margin:12px 0 7px!important;font-size:clamp(23px,3vw,32px)!important}
+    .eb-launch-copy p{margin:0;color:#66738b;font-size:13px;line-height:1.7;max-width:620px}
+    .eb-launch-art{min-height:155px;border-radius:19px;background:
+      linear-gradient(100deg,rgba(17,29,60,.25),rgba(17,29,60,.05)),
+      url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85") center/cover;
+      box-shadow:0 12px 28px rgba(20,33,61,.12);animation:ebLaunchFloat 6s ease-in-out infinite}
+    .eb-launch-hint{margin:10px 0 13px;padding:12px 15px;border:1px solid #e1e7f2;
+      border-radius:14px;background:rgba(255,255,255,.82);color:#596780;font-size:13px;line-height:1.6}
+    @keyframes ebLaunchOrbit{to{transform:rotate(360deg)}}
+    @keyframes ebLaunchFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    @media(max-width:700px){.eb-launch-panel{grid-template-columns:1fr;padding:20px;border-radius:20px}
+      .eb-launch-art{min-height:125px;grid-row:1}.eb-launch-panel:after{right:-150px}}
+    @media(prefers-reduced-motion:reduce){.eb-launch-panel:after,.eb-launch-art{animation:none!important}}
+    </style>
+    <section class="eb-launch-panel">
+      <div class="eb-launch-copy">
+        <span class="eb-launch-kicker">✦ INTERACTIVE LEARNING LAUNCHPAD</span>
+        <h2>What would help you most today?</h2>
+        <p>Choose the kind of support you need right now. EduBridge will take you directly to the workspace built for that next step.</p>
+      </div>
+      <div class="eb-launch-art" role="img" aria-label="Students learning together"></div>
+    </section>
+    """, unsafe_allow_html=True)
+    launch_routes = {
+        "Understand a topic": ("AI Teacher", "Open a guided learning space for concept explanations and worked examples."),
+        "Choose my next learning step": ("Student Navigator", "Turn a subject or topic priority into a manageable action."),
+        "Plan my study week": ("Study planner", "Build a flexible weekly plan around your own available time."),
+        "Explore future pathways": ("Career pathways", "Discover degree directions, subject connections and starter projects."),
+    }
+    selected_launch = st.radio(
+        "Choose your learning focus",
+        list(launch_routes),
+        horizontal=True,
+        key="welcome_learning_launchpad",
+        label_visibility="collapsed",
+    )
+    launch_destination, launch_description = launch_routes[selected_launch]
+    st.markdown(f'<div class="eb-launch-hint">✦ <strong>{launch_destination}:</strong> {launch_description}</div>', unsafe_allow_html=True)
+    if st.button(f"Continue to {launch_destination}  →", key="welcome_launch_continue", type="primary", use_container_width=True):
+        st.session_state["navigate_to_workspace"] = launch_destination
+        st.rerun()
+
+    st.markdown("""
     <div class="eb-section-heading"><div><h2>Meet the two spaces that guide your learning</h2><p>One helps you understand a topic. The other helps you decide what to do next.</p></div></div>
     <article class="eb-feature-story">
       <div class="eb-feature-photo" role="img" aria-label="Student learning with a laptop" style="background-image:url(https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=88)"></div>
