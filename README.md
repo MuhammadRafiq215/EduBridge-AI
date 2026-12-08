@@ -42,7 +42,7 @@ The main Streamlit app is designed around the learner rather than development mi
 |---|---|
 | Welcome | Explore the learning workspaces through a photo-led launchpad and direct actions |
 | Dashboard | Review your saved learning snapshot, subject confidence and next priorities |
-| Student Navigator | Ask questions against a bundled offline learning library, explore source-backed exam notes and choose a next study action |
+| Student Navigator | Use a conversational learning workspace with a moderation-gated generative tutor when an approved provider is configured, plus curated offline explanations and trusted exam-source context |
 | My learning profile | Select an education level from middle school through BS, record subjects, choose a field and self-rate confidence |
 | Career pathways | Explore preparation areas, degree families and small project ideas across engineering, computing/AI, medicine/health, economics/business, sciences, social sciences and design |
 | Study planner | Turn self-reported priorities and available weekly time into a simple study allocation |
@@ -63,7 +63,7 @@ EduBridge includes a specification-aware AI Teacher, a Student Navigator, opt-in
 
 The Student Navigator includes a local scikit-learn intent classifier trained at app startup from bundled example phrases, plus TF-IDF retrieval over a versioned JSON knowledge library. It can return curated explanations for supported learning strategies, study planning, computer-science foundations and career exploration without calling a hosted model or external API. Exam-specific questions can retrieve locally stored reviewed source notes and official links. When the library has no sufficiently close match, the Navigator says so instead of inventing an answer.
 
-This is a small retrieval-based educational assistant, not a generative large language model. It does not compose unrestricted answers, and its starter library is not a complete syllabus or a substitute for teachers and official awarding-body documents. Dataset updates should be reviewed, versioned and covered by retrieval tests. See [Offline Student Navigator design and data policy](docs/OFFLINE_STUDENT_NAVIGATOR.md).
+The Student Navigator combines a curated offline learning library with a conversational interface. When an adult-configured provider has the reviewed input/output moderation path enabled, it can generate step-by-step explanations; otherwise it safely falls back to reviewed local learning cards and source records. The local library is not a complete syllabus or a substitute for teachers and official awarding-body documents. Dataset updates should be reviewed, versioned and covered by retrieval tests. See [Offline Student Navigator design and data policy](docs/OFFLINE_STUDENT_NAVIGATOR.md) and [AI Teacher runtime and safety requirements](docs/AI_TEACHER_RUNTIME.md).
 
 ## Product design
 
