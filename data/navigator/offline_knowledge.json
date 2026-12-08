@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "dataset_name": "EduBridge Offline Learning Library",
-  "dataset_version": "3.1.0",
-  "description": "Expanded learning library with 621 knowledge cards across Mathematics, Physics, Chemistry, Biology, Computer Science and supporting learning categories. The latest 125 core-subject cards cover 25 additional topics with concept explanations, worked examples, misconceptions, applications and practice prompts. Newly added content is pending editorial review. This is general educational support, not a complete curriculum or substitute for official qualification specifications.",
+  "dataset_version": "3.2.0",
+  "description": "Expanded learning library with 721 knowledge cards across core academic subjects and supporting learning categories. This release adds 100 original cards across 20 focused topics, each with a core concept, worked example, misconception check, real-world application and practice prompt. New content is pending editorial review. This is general educational support, not a complete curriculum or substitute for official qualification specifications.",
   "training_examples": [
     [
       "Help me make a realistic study timetable",
@@ -5918,6 +5918,166 @@
     ],
     [
       "Practice question: network protocols",
+      "computer_science"
+    ],
+    [
+      "Explain logarithms in simple words",
+      "mathematics"
+    ],
+    [
+      "Give me an example of logarithms",
+      "mathematics"
+    ],
+    [
+      "Explain arithmetic sequences in simple words",
+      "mathematics"
+    ],
+    [
+      "Give me an example of arithmetic sequences",
+      "mathematics"
+    ],
+    [
+      "Explain differentiation in simple words",
+      "mathematics"
+    ],
+    [
+      "Give me an example of differentiation",
+      "mathematics"
+    ],
+    [
+      "Explain integration in simple words",
+      "mathematics"
+    ],
+    [
+      "Give me an example of integration",
+      "mathematics"
+    ],
+    [
+      "Explain wave properties in simple words",
+      "physics"
+    ],
+    [
+      "Give me an example of wave properties",
+      "physics"
+    ],
+    [
+      "Explain momentum in simple words",
+      "physics"
+    ],
+    [
+      "Give me an example of momentum",
+      "physics"
+    ],
+    [
+      "Explain electric circuits in simple words",
+      "physics"
+    ],
+    [
+      "Give me an example of electric circuits",
+      "physics"
+    ],
+    [
+      "Explain thermal energy transfer in simple words",
+      "physics"
+    ],
+    [
+      "Give me an example of thermal energy transfer",
+      "physics"
+    ],
+    [
+      "Explain atomic structure in simple words",
+      "chemistry"
+    ],
+    [
+      "Give me an example of atomic structure",
+      "chemistry"
+    ],
+    [
+      "Explain ionic bonding in simple words",
+      "chemistry"
+    ],
+    [
+      "Give me an example of ionic bonding",
+      "chemistry"
+    ],
+    [
+      "Explain acids and bases in simple words",
+      "chemistry"
+    ],
+    [
+      "Give me an example of acids and bases",
+      "chemistry"
+    ],
+    [
+      "Explain redox reactions in simple words",
+      "chemistry"
+    ],
+    [
+      "Give me an example of redox reactions",
+      "chemistry"
+    ],
+    [
+      "Explain enzymes in simple words",
+      "biology"
+    ],
+    [
+      "Give me an example of enzymes",
+      "biology"
+    ],
+    [
+      "Explain inheritance and alleles in simple words",
+      "biology"
+    ],
+    [
+      "Give me an example of inheritance and alleles",
+      "biology"
+    ],
+    [
+      "Explain cell division in simple words",
+      "biology"
+    ],
+    [
+      "Give me an example of cell division",
+      "biology"
+    ],
+    [
+      "Explain transport in plants in simple words",
+      "biology"
+    ],
+    [
+      "Give me an example of transport in plants",
+      "biology"
+    ],
+    [
+      "Explain algorithm complexity in simple words",
+      "computer_science"
+    ],
+    [
+      "Give me an example of algorithm complexity",
+      "computer_science"
+    ],
+    [
+      "Explain arrays and indexing in simple words",
+      "computer_science"
+    ],
+    [
+      "Give me an example of arrays and indexing",
+      "computer_science"
+    ],
+    [
+      "Explain relational database joins in simple words",
+      "computer_science"
+    ],
+    [
+      "Give me an example of relational database joins",
+      "computer_science"
+    ],
+    [
+      "Explain cybersecurity fundamentals in simple words",
+      "computer_science"
+    ],
+    [
+      "Give me an example of cybersecurity fundamentals",
       "computer_science"
     ]
   ],
@@ -20964,6 +21124,2611 @@
         "computer_science"
       ],
       "answer": "Check your understanding of network protocols: What does a protocol standardise between communicating devices? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-logarithms-concept",
+      "title": "Logarithms: Core concept",
+      "category": "mathematics",
+      "questions": [
+        "Explain logarithms in simple words.",
+        "Help me understand logarithms.",
+        "What should I know about logarithms?"
+      ],
+      "keywords": [
+        "logarithms",
+        "logarithms",
+        "core concept",
+        "mathematics"
+      ],
+      "concepts": [
+        "logarithms",
+        "mathematics"
+      ],
+      "answer": "A logarithm answers the question: to what power must a base be raised to produce a given number? For example, log₂(8)=3 because 2³=8. For positive x and base b>0 with b≠1, log_b(x)=y is equivalent to bʸ=x.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-logarithms-worked",
+      "title": "Logarithms: Worked example",
+      "category": "mathematics",
+      "questions": [
+        "Explain logarithms in simple words.",
+        "Help me understand logarithms.",
+        "What should I know about logarithms?"
+      ],
+      "keywords": [
+        "logarithms",
+        "logarithms",
+        "worked example",
+        "mathematics"
+      ],
+      "concepts": [
+        "logarithms",
+        "mathematics"
+      ],
+      "answer": "Evaluate log₃(81). Since 3⁴=81, the value is 4. Check by raising the base 3 to the proposed answer.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-logarithms-misconception",
+      "title": "Logarithms: Common misconception",
+      "category": "mathematics",
+      "questions": [
+        "Explain logarithms in simple words.",
+        "Help me understand logarithms.",
+        "What should I know about logarithms?"
+      ],
+      "keywords": [
+        "logarithms",
+        "logarithms",
+        "common misconception",
+        "mathematics"
+      ],
+      "concepts": [
+        "logarithms",
+        "mathematics"
+      ],
+      "answer": "A logarithm is not the same as dividing by a number. It gives an exponent, and its argument must be positive in the real-number system.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-logarithms-application",
+      "title": "Logarithms: Real-world application",
+      "category": "mathematics",
+      "questions": [
+        "Explain logarithms in simple words.",
+        "Help me understand logarithms.",
+        "What should I know about logarithms?"
+      ],
+      "keywords": [
+        "logarithms",
+        "logarithms",
+        "real-world application",
+        "mathematics"
+      ],
+      "concepts": [
+        "logarithms",
+        "mathematics"
+      ],
+      "answer": "Logarithmic scales help describe quantities spanning many orders of magnitude, such as sound intensity and acidity, while the scale's definition must be stated carefully.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-logarithms-practice",
+      "title": "Logarithms: Practice question",
+      "category": "mathematics",
+      "questions": [
+        "Explain logarithms in simple words.",
+        "Help me understand logarithms.",
+        "What should I know about logarithms?"
+      ],
+      "keywords": [
+        "logarithms",
+        "logarithms",
+        "practice question",
+        "mathematics"
+      ],
+      "concepts": [
+        "logarithms",
+        "mathematics"
+      ],
+      "answer": "Without a calculator, find log₅(125). Rewrite the question as 5ʸ=125, then identify y.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-arithmetic-sequences-concept",
+      "title": "Arithmetic Sequences: Core concept",
+      "category": "mathematics",
+      "questions": [
+        "Explain arithmetic sequences in simple words.",
+        "Help me understand arithmetic sequences.",
+        "What should I know about arithmetic sequences?"
+      ],
+      "keywords": [
+        "arithmetic sequences",
+        "arithmetic",
+        "sequences",
+        "core concept",
+        "mathematics"
+      ],
+      "concepts": [
+        "arithmetic sequences",
+        "mathematics"
+      ],
+      "answer": "An arithmetic sequence has a constant difference between consecutive terms. If the first term is a and the common difference is d, its nth term is aₙ=a+(n−1)d.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-arithmetic-sequences-worked",
+      "title": "Arithmetic Sequences: Worked example",
+      "category": "mathematics",
+      "questions": [
+        "Explain arithmetic sequences in simple words.",
+        "Help me understand arithmetic sequences.",
+        "What should I know about arithmetic sequences?"
+      ],
+      "keywords": [
+        "arithmetic sequences",
+        "arithmetic",
+        "sequences",
+        "worked example",
+        "mathematics"
+      ],
+      "concepts": [
+        "arithmetic sequences",
+        "mathematics"
+      ],
+      "answer": "For 4, 7, 10, 13, ... the common difference is 3. The 10th term is 4+(10−1)×3=31.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-arithmetic-sequences-misconception",
+      "title": "Arithmetic Sequences: Common misconception",
+      "category": "mathematics",
+      "questions": [
+        "Explain arithmetic sequences in simple words.",
+        "Help me understand arithmetic sequences.",
+        "What should I know about arithmetic sequences?"
+      ],
+      "keywords": [
+        "arithmetic sequences",
+        "arithmetic",
+        "sequences",
+        "common misconception",
+        "mathematics"
+      ],
+      "concepts": [
+        "arithmetic sequences",
+        "mathematics"
+      ],
+      "answer": "Do not multiply the term number by the common difference alone: the first term must be included, and there are n−1 steps from term 1 to term n.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-arithmetic-sequences-application",
+      "title": "Arithmetic Sequences: Real-world application",
+      "category": "mathematics",
+      "questions": [
+        "Explain arithmetic sequences in simple words.",
+        "Help me understand arithmetic sequences.",
+        "What should I know about arithmetic sequences?"
+      ],
+      "keywords": [
+        "arithmetic sequences",
+        "arithmetic",
+        "sequences",
+        "real-world application",
+        "mathematics"
+      ],
+      "concepts": [
+        "arithmetic sequences",
+        "mathematics"
+      ],
+      "answer": "A regular savings plan that increases a contribution by a fixed amount each month can be modelled by an arithmetic sequence.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-arithmetic-sequences-practice",
+      "title": "Arithmetic Sequences: Practice question",
+      "category": "mathematics",
+      "questions": [
+        "Explain arithmetic sequences in simple words.",
+        "Help me understand arithmetic sequences.",
+        "What should I know about arithmetic sequences?"
+      ],
+      "keywords": [
+        "arithmetic sequences",
+        "arithmetic",
+        "sequences",
+        "practice question",
+        "mathematics"
+      ],
+      "concepts": [
+        "arithmetic sequences",
+        "mathematics"
+      ],
+      "answer": "Find the 15th term of 2, 6, 10, 14, ... . Identify a and d before substituting into the nth-term formula.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-differentiation-concept",
+      "title": "Differentiation: Core concept",
+      "category": "mathematics",
+      "questions": [
+        "Explain differentiation in simple words.",
+        "Help me understand differentiation.",
+        "What should I know about differentiation?"
+      ],
+      "keywords": [
+        "differentiation",
+        "differentiation",
+        "core concept",
+        "mathematics"
+      ],
+      "concepts": [
+        "differentiation",
+        "mathematics"
+      ],
+      "answer": "Differentiation measures the instantaneous rate of change of a function. Geometrically, f′(x) is the gradient of the tangent to the curve y=f(x) at x, where the derivative exists.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-differentiation-worked",
+      "title": "Differentiation: Worked example",
+      "category": "mathematics",
+      "questions": [
+        "Explain differentiation in simple words.",
+        "Help me understand differentiation.",
+        "What should I know about differentiation?"
+      ],
+      "keywords": [
+        "differentiation",
+        "differentiation",
+        "worked example",
+        "mathematics"
+      ],
+      "concepts": [
+        "differentiation",
+        "mathematics"
+      ],
+      "answer": "Using the power rule, if f(x)=3x²+2x, then f′(x)=6x+2. At x=2 the gradient is 14.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-differentiation-misconception",
+      "title": "Differentiation: Common misconception",
+      "category": "mathematics",
+      "questions": [
+        "Explain differentiation in simple words.",
+        "Help me understand differentiation.",
+        "What should I know about differentiation?"
+      ],
+      "keywords": [
+        "differentiation",
+        "differentiation",
+        "common misconception",
+        "mathematics"
+      ],
+      "concepts": [
+        "differentiation",
+        "mathematics"
+      ],
+      "answer": "The derivative is not generally the gradient of a line joining two distant points; that is an average rate of change, whereas a derivative is local.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-differentiation-application",
+      "title": "Differentiation: Real-world application",
+      "category": "mathematics",
+      "questions": [
+        "Explain differentiation in simple words.",
+        "Help me understand differentiation.",
+        "What should I know about differentiation?"
+      ],
+      "keywords": [
+        "differentiation",
+        "differentiation",
+        "real-world application",
+        "mathematics"
+      ],
+      "concepts": [
+        "differentiation",
+        "mathematics"
+      ],
+      "answer": "Velocity is the derivative of displacement with respect to time, so a changing displacement function can be differentiated to obtain instantaneous velocity.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-differentiation-practice",
+      "title": "Differentiation: Practice question",
+      "category": "mathematics",
+      "questions": [
+        "Explain differentiation in simple words.",
+        "Help me understand differentiation.",
+        "What should I know about differentiation?"
+      ],
+      "keywords": [
+        "differentiation",
+        "differentiation",
+        "practice question",
+        "mathematics"
+      ],
+      "concepts": [
+        "differentiation",
+        "mathematics"
+      ],
+      "answer": "Differentiate f(x)=5x³−4x²+7. Apply the power rule term by term and remember that the derivative of a constant is zero.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-integration-concept",
+      "title": "Integration: Core concept",
+      "category": "mathematics",
+      "questions": [
+        "Explain integration in simple words.",
+        "Help me understand integration.",
+        "What should I know about integration?"
+      ],
+      "keywords": [
+        "integration",
+        "integration",
+        "core concept",
+        "mathematics"
+      ],
+      "concepts": [
+        "integration",
+        "mathematics"
+      ],
+      "answer": "Integration reverses differentiation for antiderivatives and can also calculate accumulated quantities such as area under a curve. An indefinite integral includes a constant of integration.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-integration-worked",
+      "title": "Integration: Worked example",
+      "category": "mathematics",
+      "questions": [
+        "Explain integration in simple words.",
+        "Help me understand integration.",
+        "What should I know about integration?"
+      ],
+      "keywords": [
+        "integration",
+        "integration",
+        "worked example",
+        "mathematics"
+      ],
+      "concepts": [
+        "integration",
+        "mathematics"
+      ],
+      "answer": "∫(6x²+4) dx = 2x³+4x+C. Differentiating the result returns 6x²+4.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-integration-misconception",
+      "title": "Integration: Common misconception",
+      "category": "mathematics",
+      "questions": [
+        "Explain integration in simple words.",
+        "Help me understand integration.",
+        "What should I know about integration?"
+      ],
+      "keywords": [
+        "integration",
+        "integration",
+        "common misconception",
+        "mathematics"
+      ],
+      "concepts": [
+        "integration",
+        "mathematics"
+      ],
+      "answer": "For an indefinite integral, do not omit +C: different constants have the same derivative. A definite integral instead uses limits and does not add an arbitrary constant to its final value.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-integration-application",
+      "title": "Integration: Real-world application",
+      "category": "mathematics",
+      "questions": [
+        "Explain integration in simple words.",
+        "Help me understand integration.",
+        "What should I know about integration?"
+      ],
+      "keywords": [
+        "integration",
+        "integration",
+        "real-world application",
+        "mathematics"
+      ],
+      "concepts": [
+        "integration",
+        "mathematics"
+      ],
+      "answer": "The integral of a rate over time can give a total change; for example, integrating velocity over a time interval gives displacement change.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-mathematics-integration-practice",
+      "title": "Integration: Practice question",
+      "category": "mathematics",
+      "questions": [
+        "Explain integration in simple words.",
+        "Help me understand integration.",
+        "What should I know about integration?"
+      ],
+      "keywords": [
+        "integration",
+        "integration",
+        "practice question",
+        "mathematics"
+      ],
+      "concepts": [
+        "integration",
+        "mathematics"
+      ],
+      "answer": "Find ∫(8x³−2x) dx. Increase each power by one, divide by the new power, and include +C.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-wave-properties-concept",
+      "title": "Wave Properties: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain wave properties in simple words.",
+        "Help me understand wave properties.",
+        "What should I know about wave properties?"
+      ],
+      "keywords": [
+        "wave properties",
+        "wave",
+        "properties",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "wave properties",
+        "physics"
+      ],
+      "answer": "A wave transfers energy without requiring a net transfer of matter. For a periodic wave, speed v equals frequency f multiplied by wavelength λ: v=fλ.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-wave-properties-worked",
+      "title": "Wave Properties: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain wave properties in simple words.",
+        "Help me understand wave properties.",
+        "What should I know about wave properties?"
+      ],
+      "keywords": [
+        "wave properties",
+        "wave",
+        "properties",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "wave properties",
+        "physics"
+      ],
+      "answer": "A wave with frequency 5 Hz and wavelength 2 m travels at v=5×2=10 m s⁻¹.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-wave-properties-misconception",
+      "title": "Wave Properties: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain wave properties in simple words.",
+        "Help me understand wave properties.",
+        "What should I know about wave properties?"
+      ],
+      "keywords": [
+        "wave properties",
+        "wave",
+        "properties",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "wave properties",
+        "physics"
+      ],
+      "answer": "Frequency and wavelength are different quantities: frequency counts cycles per second, while wavelength is the distance between corresponding points on adjacent cycles.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-wave-properties-application",
+      "title": "Wave Properties: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain wave properties in simple words.",
+        "Help me understand wave properties.",
+        "What should I know about wave properties?"
+      ],
+      "keywords": [
+        "wave properties",
+        "wave",
+        "properties",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "wave properties",
+        "physics"
+      ],
+      "answer": "Sound, light and water-surface disturbances are described using wave properties, although they differ in how they propagate and whether they need a medium.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-wave-properties-practice",
+      "title": "Wave Properties: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain wave properties in simple words.",
+        "Help me understand wave properties.",
+        "What should I know about wave properties?"
+      ],
+      "keywords": [
+        "wave properties",
+        "wave",
+        "properties",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "wave properties",
+        "physics"
+      ],
+      "answer": "A wave has frequency 12 Hz and wavelength 0.5 m. Calculate its speed and state the unit.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-momentum-concept",
+      "title": "Momentum: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain momentum in simple words.",
+        "Help me understand momentum.",
+        "What should I know about momentum?"
+      ],
+      "keywords": [
+        "momentum",
+        "momentum",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "momentum",
+        "physics"
+      ],
+      "answer": "Momentum is the product of an object's mass and velocity: p=mv. It is a vector, so its direction matters. In an isolated system, total momentum is conserved.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-momentum-worked",
+      "title": "Momentum: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain momentum in simple words.",
+        "Help me understand momentum.",
+        "What should I know about momentum?"
+      ],
+      "keywords": [
+        "momentum",
+        "momentum",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "momentum",
+        "physics"
+      ],
+      "answer": "A 2 kg trolley moving at 3 m s⁻¹ has momentum p=2×3=6 kg m s⁻¹ in its direction of travel.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-momentum-misconception",
+      "title": "Momentum: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain momentum in simple words.",
+        "Help me understand momentum.",
+        "What should I know about momentum?"
+      ],
+      "keywords": [
+        "momentum",
+        "momentum",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "momentum",
+        "physics"
+      ],
+      "answer": "Momentum is not the same as kinetic energy. Momentum depends on velocity, while kinetic energy depends on the square of speed and is scalar.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-momentum-application",
+      "title": "Momentum: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain momentum in simple words.",
+        "Help me understand momentum.",
+        "What should I know about momentum?"
+      ],
+      "keywords": [
+        "momentum",
+        "momentum",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "momentum",
+        "physics"
+      ],
+      "answer": "Momentum conservation helps analyse collisions and recoil, provided the system's external resultant impulse is negligible.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-momentum-practice",
+      "title": "Momentum: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain momentum in simple words.",
+        "Help me understand momentum.",
+        "What should I know about momentum?"
+      ],
+      "keywords": [
+        "momentum",
+        "momentum",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "momentum",
+        "physics"
+      ],
+      "answer": "A 0.5 kg ball moves east at 8 m s⁻¹. Find its momentum, including direction.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-electric-circuits-concept",
+      "title": "Electric Circuits: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain electric circuits in simple words.",
+        "Help me understand electric circuits.",
+        "What should I know about electric circuits?"
+      ],
+      "keywords": [
+        "electric circuits",
+        "electric",
+        "circuits",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "electric circuits",
+        "physics"
+      ],
+      "answer": "In a simple circuit, current is the rate of flow of charge, I=Q/t. Potential difference is energy transferred per unit charge, and resistance relates voltage and current through V=IR for an ohmic conductor at constant physical conditions.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-electric-circuits-worked",
+      "title": "Electric Circuits: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain electric circuits in simple words.",
+        "Help me understand electric circuits.",
+        "What should I know about electric circuits?"
+      ],
+      "keywords": [
+        "electric circuits",
+        "electric",
+        "circuits",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "electric circuits",
+        "physics"
+      ],
+      "answer": "A 6 Ω resistor connected across 12 V carries I=V/R=12/6=2 A, assuming it behaves ohmically.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-electric-circuits-misconception",
+      "title": "Electric Circuits: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain electric circuits in simple words.",
+        "Help me understand electric circuits.",
+        "What should I know about electric circuits?"
+      ],
+      "keywords": [
+        "electric circuits",
+        "electric",
+        "circuits",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "electric circuits",
+        "physics"
+      ],
+      "answer": "Current is not used up by a resistor in a series circuit. Energy is transferred by the circuit components, while the current is the same at every point in a single series path.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-electric-circuits-application",
+      "title": "Electric Circuits: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain electric circuits in simple words.",
+        "Help me understand electric circuits.",
+        "What should I know about electric circuits?"
+      ],
+      "keywords": [
+        "electric circuits",
+        "electric",
+        "circuits",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "electric circuits",
+        "physics"
+      ],
+      "answer": "Circuit models help engineers select components and estimate power, heating and safe operating conditions in electronic devices.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-electric-circuits-practice",
+      "title": "Electric Circuits: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain electric circuits in simple words.",
+        "Help me understand electric circuits.",
+        "What should I know about electric circuits?"
+      ],
+      "keywords": [
+        "electric circuits",
+        "electric",
+        "circuits",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "electric circuits",
+        "physics"
+      ],
+      "answer": "A 9 V supply is connected to a 3 Ω resistor. Use V=IR to calculate the current.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-thermal-energy-transfer-concept",
+      "title": "Thermal Energy Transfer: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain thermal energy transfer in simple words.",
+        "Help me understand thermal energy transfer.",
+        "What should I know about thermal energy transfer?"
+      ],
+      "keywords": [
+        "thermal energy transfer",
+        "thermal",
+        "energy",
+        "transfer",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "thermal energy transfer",
+        "physics"
+      ],
+      "answer": "Thermal energy can be transferred by conduction, convection and radiation. Conduction transfers energy through particle interactions; convection involves bulk fluid movement; radiation uses electromagnetic waves.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-thermal-energy-transfer-worked",
+      "title": "Thermal Energy Transfer: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain thermal energy transfer in simple words.",
+        "Help me understand thermal energy transfer.",
+        "What should I know about thermal energy transfer?"
+      ],
+      "keywords": [
+        "thermal energy transfer",
+        "thermal",
+        "energy",
+        "transfer",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "thermal energy transfer",
+        "physics"
+      ],
+      "answer": "A metal spoon warming in hot tea is mainly an example of conduction along the spoon, while circulating warm water transfers energy by convection.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-thermal-energy-transfer-misconception",
+      "title": "Thermal Energy Transfer: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain thermal energy transfer in simple words.",
+        "Help me understand thermal energy transfer.",
+        "What should I know about thermal energy transfer?"
+      ],
+      "keywords": [
+        "thermal energy transfer",
+        "thermal",
+        "energy",
+        "transfer",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "thermal energy transfer",
+        "physics"
+      ],
+      "answer": "Convection does not occur in solids as bulk flow, and thermal radiation does not require a material medium.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-thermal-energy-transfer-application",
+      "title": "Thermal Energy Transfer: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain thermal energy transfer in simple words.",
+        "Help me understand thermal energy transfer.",
+        "What should I know about thermal energy transfer?"
+      ],
+      "keywords": [
+        "thermal energy transfer",
+        "thermal",
+        "energy",
+        "transfer",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "thermal energy transfer",
+        "physics"
+      ],
+      "answer": "Insulation, building design and cooking appliances use different combinations of these transfer mechanisms to manage heating and cooling.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-physics-thermal-energy-transfer-practice",
+      "title": "Thermal Energy Transfer: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain thermal energy transfer in simple words.",
+        "Help me understand thermal energy transfer.",
+        "What should I know about thermal energy transfer?"
+      ],
+      "keywords": [
+        "thermal energy transfer",
+        "thermal",
+        "energy",
+        "transfer",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "thermal energy transfer",
+        "physics"
+      ],
+      "answer": "Name the main transfer mechanism through a metal pan handle and explain why it occurs.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-atomic-structure-concept",
+      "title": "Atomic Structure: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain atomic structure in simple words.",
+        "Help me understand atomic structure.",
+        "What should I know about atomic structure?"
+      ],
+      "keywords": [
+        "atomic structure",
+        "atomic",
+        "structure",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "atomic structure",
+        "chemistry"
+      ],
+      "answer": "An atom contains a tiny nucleus of protons and neutrons, with electrons occupying regions around it. Proton number identifies the element; in a neutral atom, electron number equals proton number.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-atomic-structure-worked",
+      "title": "Atomic Structure: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain atomic structure in simple words.",
+        "Help me understand atomic structure.",
+        "What should I know about atomic structure?"
+      ],
+      "keywords": [
+        "atomic structure",
+        "atomic",
+        "structure",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "atomic structure",
+        "chemistry"
+      ],
+      "answer": "A neutral sodium atom has proton number 11, so it has 11 protons and 11 electrons. Its mass number depends on the total protons and neutrons.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-atomic-structure-misconception",
+      "title": "Atomic Structure: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain atomic structure in simple words.",
+        "Help me understand atomic structure.",
+        "What should I know about atomic structure?"
+      ],
+      "keywords": [
+        "atomic structure",
+        "atomic",
+        "structure",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "atomic structure",
+        "chemistry"
+      ],
+      "answer": "Electrons do not contribute one unit each to the mass number. Mass number counts protons plus neutrons in the nucleus.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-atomic-structure-application",
+      "title": "Atomic Structure: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain atomic structure in simple words.",
+        "Help me understand atomic structure.",
+        "What should I know about atomic structure?"
+      ],
+      "keywords": [
+        "atomic structure",
+        "atomic",
+        "structure",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "atomic structure",
+        "chemistry"
+      ],
+      "answer": "Atomic structure explains isotopes, ion formation and the arrangement of elements in the periodic table.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-atomic-structure-practice",
+      "title": "Atomic Structure: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain atomic structure in simple words.",
+        "Help me understand atomic structure.",
+        "What should I know about atomic structure?"
+      ],
+      "keywords": [
+        "atomic structure",
+        "atomic",
+        "structure",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "atomic structure",
+        "chemistry"
+      ],
+      "answer": "An atom has proton number 17 and mass number 35. Calculate its number of neutrons.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-ionic-bonding-concept",
+      "title": "Ionic Bonding: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain ionic bonding in simple words.",
+        "Help me understand ionic bonding.",
+        "What should I know about ionic bonding?"
+      ],
+      "keywords": [
+        "ionic bonding",
+        "ionic",
+        "bonding",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "ionic bonding",
+        "chemistry"
+      ],
+      "answer": "Ionic bonding is the electrostatic attraction between oppositely charged ions. It commonly forms when electrons are transferred from one atom to another, producing a giant ionic lattice in a solid ionic compound.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-ionic-bonding-worked",
+      "title": "Ionic Bonding: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain ionic bonding in simple words.",
+        "Help me understand ionic bonding.",
+        "What should I know about ionic bonding?"
+      ],
+      "keywords": [
+        "ionic bonding",
+        "ionic",
+        "bonding",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "ionic bonding",
+        "chemistry"
+      ],
+      "answer": "Magnesium forms Mg²⁺ by losing two electrons; oxygen forms O²⁻ by gaining two. Their charges balance in MgO in a 1:1 ratio.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-ionic-bonding-misconception",
+      "title": "Ionic Bonding: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain ionic bonding in simple words.",
+        "Help me understand ionic bonding.",
+        "What should I know about ionic bonding?"
+      ],
+      "keywords": [
+        "ionic bonding",
+        "ionic",
+        "bonding",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "ionic bonding",
+        "chemistry"
+      ],
+      "answer": "Ionic bonding is not the attraction between a shared pair of electrons; that describes covalent bonding. The lattice contains many ions, not isolated molecular pairs.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-ionic-bonding-application",
+      "title": "Ionic Bonding: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain ionic bonding in simple words.",
+        "Help me understand ionic bonding.",
+        "What should I know about ionic bonding?"
+      ],
+      "keywords": [
+        "ionic bonding",
+        "ionic",
+        "bonding",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "ionic bonding",
+        "chemistry"
+      ],
+      "answer": "The strong attractions in ionic lattices help explain high melting points and why many ionic substances conduct electricity when molten or dissolved, but not when solid.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-ionic-bonding-practice",
+      "title": "Ionic Bonding: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain ionic bonding in simple words.",
+        "Help me understand ionic bonding.",
+        "What should I know about ionic bonding?"
+      ],
+      "keywords": [
+        "ionic bonding",
+        "ionic",
+        "bonding",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "ionic bonding",
+        "chemistry"
+      ],
+      "answer": "Use ion charges to deduce the formula of a compound made from Al³⁺ and O²⁻.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-acids-and-bases-concept",
+      "title": "Acids And Bases: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain acids and bases in simple words.",
+        "Help me understand acids and bases.",
+        "What should I know about acids and bases?"
+      ],
+      "keywords": [
+        "acids and bases",
+        "acids",
+        "and",
+        "bases",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "acids and bases",
+        "chemistry"
+      ],
+      "answer": "In aqueous solution, an acid donates protons to water and increases the concentration of H₃O⁺ ions. A Brønsted–Lowry base accepts protons. The pH scale describes acidity using hydrogen-ion concentration.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-acids-and-bases-worked",
+      "title": "Acids And Bases: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain acids and bases in simple words.",
+        "Help me understand acids and bases.",
+        "What should I know about acids and bases?"
+      ],
+      "keywords": [
+        "acids and bases",
+        "acids",
+        "and",
+        "bases",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "acids and bases",
+        "chemistry"
+      ],
+      "answer": "Hydrochloric acid transfers a proton to water: HCl + H₂O → H₃O⁺ + Cl⁻. The chloride ion is the conjugate base of HCl.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-acids-and-bases-misconception",
+      "title": "Acids And Bases: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain acids and bases in simple words.",
+        "Help me understand acids and bases.",
+        "What should I know about acids and bases?"
+      ],
+      "keywords": [
+        "acids and bases",
+        "acids",
+        "and",
+        "bases",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "acids and bases",
+        "chemistry"
+      ],
+      "answer": "A base is not necessarily a substance containing OH⁻ in its formula; ammonia accepts a proton from water and acts as a base.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-acids-and-bases-application",
+      "title": "Acids And Bases: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain acids and bases in simple words.",
+        "Help me understand acids and bases.",
+        "What should I know about acids and bases?"
+      ],
+      "keywords": [
+        "acids and bases",
+        "acids",
+        "and",
+        "bases",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "acids and bases",
+        "chemistry"
+      ],
+      "answer": "Acid-base reactions are used in neutralisation, analysis by titration, soil treatment and controlling pH in biological systems.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-acids-and-bases-practice",
+      "title": "Acids And Bases: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain acids and bases in simple words.",
+        "Help me understand acids and bases.",
+        "What should I know about acids and bases?"
+      ],
+      "keywords": [
+        "acids and bases",
+        "acids",
+        "and",
+        "bases",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "acids and bases",
+        "chemistry"
+      ],
+      "answer": "Identify the Brønsted–Lowry acid and base in NH₃ + H₂O ⇌ NH₄⁺ + OH⁻.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-redox-reactions-concept",
+      "title": "Redox Reactions: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain redox reactions in simple words.",
+        "Help me understand redox reactions.",
+        "What should I know about redox reactions?"
+      ],
+      "keywords": [
+        "redox reactions",
+        "redox",
+        "reactions",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "redox reactions",
+        "chemistry"
+      ],
+      "answer": "Oxidation is loss of electrons and reduction is gain of electrons. These processes occur together in a redox reaction. Oxidation states can help track electron transfer.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-redox-reactions-worked",
+      "title": "Redox Reactions: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain redox reactions in simple words.",
+        "Help me understand redox reactions.",
+        "What should I know about redox reactions?"
+      ],
+      "keywords": [
+        "redox reactions",
+        "redox",
+        "reactions",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "redox reactions",
+        "chemistry"
+      ],
+      "answer": "In Mg + Cu²⁺ → Mg²⁺ + Cu, magnesium loses two electrons and is oxidised; copper ions gain two electrons and are reduced.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-redox-reactions-misconception",
+      "title": "Redox Reactions: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain redox reactions in simple words.",
+        "Help me understand redox reactions.",
+        "What should I know about redox reactions?"
+      ],
+      "keywords": [
+        "redox reactions",
+        "redox",
+        "reactions",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "redox reactions",
+        "chemistry"
+      ],
+      "answer": "Oxidation is not limited to reacting with oxygen. Electron transfer and oxidation-state changes provide a broader definition.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-redox-reactions-application",
+      "title": "Redox Reactions: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain redox reactions in simple words.",
+        "Help me understand redox reactions.",
+        "What should I know about redox reactions?"
+      ],
+      "keywords": [
+        "redox reactions",
+        "redox",
+        "reactions",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "redox reactions",
+        "chemistry"
+      ],
+      "answer": "Batteries and electrolysis depend on paired oxidation and reduction processes at electrodes.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-chemistry-redox-reactions-practice",
+      "title": "Redox Reactions: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain redox reactions in simple words.",
+        "Help me understand redox reactions.",
+        "What should I know about redox reactions?"
+      ],
+      "keywords": [
+        "redox reactions",
+        "redox",
+        "reactions",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "redox reactions",
+        "chemistry"
+      ],
+      "answer": "In Zn + Cu²⁺ → Zn²⁺ + Cu, identify which species is oxidised and which is reduced, using electron changes.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-enzymes-concept",
+      "title": "Enzymes: Core concept",
+      "category": "biology",
+      "questions": [
+        "Explain enzymes in simple words.",
+        "Help me understand enzymes.",
+        "What should I know about enzymes?"
+      ],
+      "keywords": [
+        "enzymes",
+        "enzymes",
+        "core concept",
+        "biology"
+      ],
+      "concepts": [
+        "enzymes",
+        "biology"
+      ],
+      "answer": "Enzymes are biological catalysts, usually proteins, that speed up reactions by providing an alternative pathway with a lower activation energy. Their active sites bind particular substrates.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-enzymes-worked",
+      "title": "Enzymes: Worked example",
+      "category": "biology",
+      "questions": [
+        "Explain enzymes in simple words.",
+        "Help me understand enzymes.",
+        "What should I know about enzymes?"
+      ],
+      "keywords": [
+        "enzymes",
+        "enzymes",
+        "worked example",
+        "biology"
+      ],
+      "concepts": [
+        "enzymes",
+        "biology"
+      ],
+      "answer": "Amylase catalyses the breakdown of starch into smaller sugars. Its active site interacts with suitable starch fragments, allowing the reaction to proceed faster.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-enzymes-misconception",
+      "title": "Enzymes: Common misconception",
+      "category": "biology",
+      "questions": [
+        "Explain enzymes in simple words.",
+        "Help me understand enzymes.",
+        "What should I know about enzymes?"
+      ],
+      "keywords": [
+        "enzymes",
+        "enzymes",
+        "common misconception",
+        "biology"
+      ],
+      "concepts": [
+        "enzymes",
+        "biology"
+      ],
+      "answer": "Enzymes are not used up overall in the reaction, but they can be denatured when conditions disrupt their structure. They are not simply consumed as reactants.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-enzymes-application",
+      "title": "Enzymes: Real-world application",
+      "category": "biology",
+      "questions": [
+        "Explain enzymes in simple words.",
+        "Help me understand enzymes.",
+        "What should I know about enzymes?"
+      ],
+      "keywords": [
+        "enzymes",
+        "enzymes",
+        "real-world application",
+        "biology"
+      ],
+      "concepts": [
+        "enzymes",
+        "biology"
+      ],
+      "answer": "Enzymes support digestion, DNA replication and many metabolic pathways; industrial processes also use enzymes under controlled conditions.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-enzymes-practice",
+      "title": "Enzymes: Practice question",
+      "category": "biology",
+      "questions": [
+        "Explain enzymes in simple words.",
+        "Help me understand enzymes.",
+        "What should I know about enzymes?"
+      ],
+      "keywords": [
+        "enzymes",
+        "enzymes",
+        "practice question",
+        "biology"
+      ],
+      "concepts": [
+        "enzymes",
+        "biology"
+      ],
+      "answer": "Explain why a large change in temperature can reduce an enzyme's activity. Refer to its active site.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-inheritance-and-alleles-concept",
+      "title": "Inheritance And Alleles: Core concept",
+      "category": "biology",
+      "questions": [
+        "Explain inheritance and alleles in simple words.",
+        "Help me understand inheritance and alleles.",
+        "What should I know about inheritance and alleles?"
+      ],
+      "keywords": [
+        "inheritance and alleles",
+        "inheritance",
+        "and",
+        "alleles",
+        "core concept",
+        "biology"
+      ],
+      "concepts": [
+        "inheritance and alleles",
+        "biology"
+      ],
+      "answer": "An allele is a version of a gene. In a diploid organism, an individual usually inherits one allele of a gene from each parent. Genotype describes allele combination; phenotype is the observable characteristic influenced by genotype and environment.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-inheritance-and-alleles-worked",
+      "title": "Inheritance And Alleles: Worked example",
+      "category": "biology",
+      "questions": [
+        "Explain inheritance and alleles in simple words.",
+        "Help me understand inheritance and alleles.",
+        "What should I know about inheritance and alleles?"
+      ],
+      "keywords": [
+        "inheritance and alleles",
+        "inheritance",
+        "and",
+        "alleles",
+        "worked example",
+        "biology"
+      ],
+      "concepts": [
+        "inheritance and alleles",
+        "biology"
+      ],
+      "answer": "If B is dominant to b, an individual with genotype Bb shows the dominant phenotype, while bb shows the recessive phenotype under a simple complete-dominance model.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-inheritance-and-alleles-misconception",
+      "title": "Inheritance And Alleles: Common misconception",
+      "category": "biology",
+      "questions": [
+        "Explain inheritance and alleles in simple words.",
+        "Help me understand inheritance and alleles.",
+        "What should I know about inheritance and alleles?"
+      ],
+      "keywords": [
+        "inheritance and alleles",
+        "inheritance",
+        "and",
+        "alleles",
+        "common misconception",
+        "biology"
+      ],
+      "concepts": [
+        "inheritance and alleles",
+        "biology"
+      ],
+      "answer": "A dominant allele is not necessarily more common, stronger or better than a recessive allele. Dominance describes how alleles affect a phenotype in a specified genetic model.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-inheritance-and-alleles-application",
+      "title": "Inheritance And Alleles: Real-world application",
+      "category": "biology",
+      "questions": [
+        "Explain inheritance and alleles in simple words.",
+        "Help me understand inheritance and alleles.",
+        "What should I know about inheritance and alleles?"
+      ],
+      "keywords": [
+        "inheritance and alleles",
+        "inheritance",
+        "and",
+        "alleles",
+        "real-world application",
+        "biology"
+      ],
+      "concepts": [
+        "inheritance and alleles",
+        "biology"
+      ],
+      "answer": "Inheritance models help predict probabilities in breeding studies and explain patterns of genetic variation, while real traits can involve many genes and environmental effects.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-inheritance-and-alleles-practice",
+      "title": "Inheritance And Alleles: Practice question",
+      "category": "biology",
+      "questions": [
+        "Explain inheritance and alleles in simple words.",
+        "Help me understand inheritance and alleles.",
+        "What should I know about inheritance and alleles?"
+      ],
+      "keywords": [
+        "inheritance and alleles",
+        "inheritance",
+        "and",
+        "alleles",
+        "practice question",
+        "biology"
+      ],
+      "concepts": [
+        "inheritance and alleles",
+        "biology"
+      ],
+      "answer": "For a cross Bb × Bb, use a Punnett square to find the expected genotype ratio.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-cell-division-concept",
+      "title": "Cell Division: Core concept",
+      "category": "biology",
+      "questions": [
+        "Explain cell division in simple words.",
+        "Help me understand cell division.",
+        "What should I know about cell division?"
+      ],
+      "keywords": [
+        "cell division",
+        "cell",
+        "division",
+        "core concept",
+        "biology"
+      ],
+      "concepts": [
+        "cell division",
+        "biology"
+      ],
+      "answer": "Mitosis produces two daughter cells that are genetically very similar to the parent cell and usually have the same chromosome number. It supports growth, tissue repair and asexual reproduction in some organisms.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-cell-division-worked",
+      "title": "Cell Division: Worked example",
+      "category": "biology",
+      "questions": [
+        "Explain cell division in simple words.",
+        "Help me understand cell division.",
+        "What should I know about cell division?"
+      ],
+      "keywords": [
+        "cell division",
+        "cell",
+        "division",
+        "worked example",
+        "biology"
+      ],
+      "concepts": [
+        "cell division",
+        "biology"
+      ],
+      "answer": "A diploid body cell with 12 chromosomes undergoing mitosis produces daughter cells that each normally have 12 chromosomes.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-cell-division-misconception",
+      "title": "Cell Division: Common misconception",
+      "category": "biology",
+      "questions": [
+        "Explain cell division in simple words.",
+        "Help me understand cell division.",
+        "What should I know about cell division?"
+      ],
+      "keywords": [
+        "cell division",
+        "cell",
+        "division",
+        "common misconception",
+        "biology"
+      ],
+      "concepts": [
+        "cell division",
+        "biology"
+      ],
+      "answer": "Mitosis is not the process that halves chromosome number to form gametes; meiosis performs reduction division and produces genetically varied cells.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-cell-division-application",
+      "title": "Cell Division: Real-world application",
+      "category": "biology",
+      "questions": [
+        "Explain cell division in simple words.",
+        "Help me understand cell division.",
+        "What should I know about cell division?"
+      ],
+      "keywords": [
+        "cell division",
+        "cell",
+        "division",
+        "real-world application",
+        "biology"
+      ],
+      "concepts": [
+        "cell division",
+        "biology"
+      ],
+      "answer": "Mitosis allows an organism to replace damaged cells and grow while maintaining chromosome number in body tissues.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-cell-division-practice",
+      "title": "Cell Division: Practice question",
+      "category": "biology",
+      "questions": [
+        "Explain cell division in simple words.",
+        "Help me understand cell division.",
+        "What should I know about cell division?"
+      ],
+      "keywords": [
+        "cell division",
+        "cell",
+        "division",
+        "practice question",
+        "biology"
+      ],
+      "concepts": [
+        "cell division",
+        "biology"
+      ],
+      "answer": "State the chromosome number in each daughter cell if a diploid parent cell with 20 chromosomes divides by mitosis.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-transport-in-plants-concept",
+      "title": "Transport In Plants: Core concept",
+      "category": "biology",
+      "questions": [
+        "Explain transport in plants in simple words.",
+        "Help me understand transport in plants.",
+        "What should I know about transport in plants?"
+      ],
+      "keywords": [
+        "transport in plants",
+        "transport",
+        "in",
+        "plants",
+        "core concept",
+        "biology"
+      ],
+      "concepts": [
+        "transport in plants",
+        "biology"
+      ],
+      "answer": "Xylem transports water and mineral ions from roots towards leaves and also provides structural support. Phloem transports dissolved organic substances such as sucrose between sources and sinks.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-transport-in-plants-worked",
+      "title": "Transport In Plants: Worked example",
+      "category": "biology",
+      "questions": [
+        "Explain transport in plants in simple words.",
+        "Help me understand transport in plants.",
+        "What should I know about transport in plants?"
+      ],
+      "keywords": [
+        "transport in plants",
+        "transport",
+        "in",
+        "plants",
+        "worked example",
+        "biology"
+      ],
+      "concepts": [
+        "transport in plants",
+        "biology"
+      ],
+      "answer": "Water absorbed by root hair cells can move through the plant and evaporate from leaf surfaces during transpiration, helping maintain a transpiration stream through xylem.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-transport-in-plants-misconception",
+      "title": "Transport In Plants: Common misconception",
+      "category": "biology",
+      "questions": [
+        "Explain transport in plants in simple words.",
+        "Help me understand transport in plants.",
+        "What should I know about transport in plants?"
+      ],
+      "keywords": [
+        "transport in plants",
+        "transport",
+        "in",
+        "plants",
+        "common misconception",
+        "biology"
+      ],
+      "concepts": [
+        "transport in plants",
+        "biology"
+      ],
+      "answer": "Xylem and phloem do not perform the same transport role: xylem mainly carries water and mineral ions, while phloem translocates organic solutes.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-transport-in-plants-application",
+      "title": "Transport In Plants: Real-world application",
+      "category": "biology",
+      "questions": [
+        "Explain transport in plants in simple words.",
+        "Help me understand transport in plants.",
+        "What should I know about transport in plants?"
+      ],
+      "keywords": [
+        "transport in plants",
+        "transport",
+        "in",
+        "plants",
+        "real-world application",
+        "biology"
+      ],
+      "concepts": [
+        "transport in plants",
+        "biology"
+      ],
+      "answer": "Understanding plant transport helps explain water use, wilting, nutrient movement and how environmental conditions affect crop growth.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-biology-transport-in-plants-practice",
+      "title": "Transport In Plants: Practice question",
+      "category": "biology",
+      "questions": [
+        "Explain transport in plants in simple words.",
+        "Help me understand transport in plants.",
+        "What should I know about transport in plants?"
+      ],
+      "keywords": [
+        "transport in plants",
+        "transport",
+        "in",
+        "plants",
+        "practice question",
+        "biology"
+      ],
+      "concepts": [
+        "transport in plants",
+        "biology"
+      ],
+      "answer": "Which tissue transports sucrose from a leaf to a growing root, and what is this movement called?",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-algorithm-complexity-concept",
+      "title": "Algorithm Complexity: Core concept",
+      "category": "computer_science",
+      "questions": [
+        "Explain algorithm complexity in simple words.",
+        "Help me understand algorithm complexity.",
+        "What should I know about algorithm complexity?"
+      ],
+      "keywords": [
+        "algorithm complexity",
+        "algorithm",
+        "complexity",
+        "core concept",
+        "computer_science"
+      ],
+      "concepts": [
+        "algorithm complexity",
+        "computer_science"
+      ],
+      "answer": "Algorithmic complexity describes how resource use, such as time or memory, grows as input size n increases. Big-O notation expresses an asymptotic upper bound while ignoring constant factors and lower-order terms.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-algorithm-complexity-worked",
+      "title": "Algorithm Complexity: Worked example",
+      "category": "computer_science",
+      "questions": [
+        "Explain algorithm complexity in simple words.",
+        "Help me understand algorithm complexity.",
+        "What should I know about algorithm complexity?"
+      ],
+      "keywords": [
+        "algorithm complexity",
+        "algorithm",
+        "complexity",
+        "worked example",
+        "computer_science"
+      ],
+      "concepts": [
+        "algorithm complexity",
+        "computer_science"
+      ],
+      "answer": "A loop that visits each of n list items once has linear time complexity O(n). Doubling the list size roughly doubles the number of visits.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-algorithm-complexity-misconception",
+      "title": "Algorithm Complexity: Common misconception",
+      "category": "computer_science",
+      "questions": [
+        "Explain algorithm complexity in simple words.",
+        "Help me understand algorithm complexity.",
+        "What should I know about algorithm complexity?"
+      ],
+      "keywords": [
+        "algorithm complexity",
+        "algorithm",
+        "complexity",
+        "common misconception",
+        "computer_science"
+      ],
+      "concepts": [
+        "algorithm complexity",
+        "computer_science"
+      ],
+      "answer": "O(n) does not mean an algorithm always takes n seconds. It describes growth relative to input size, not a fixed wall-clock duration.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-algorithm-complexity-application",
+      "title": "Algorithm Complexity: Real-world application",
+      "category": "computer_science",
+      "questions": [
+        "Explain algorithm complexity in simple words.",
+        "Help me understand algorithm complexity.",
+        "What should I know about algorithm complexity?"
+      ],
+      "keywords": [
+        "algorithm complexity",
+        "algorithm",
+        "complexity",
+        "real-world application",
+        "computer_science"
+      ],
+      "concepts": [
+        "algorithm complexity",
+        "computer_science"
+      ],
+      "answer": "Complexity analysis helps compare approaches before implementation, especially when datasets become large.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-algorithm-complexity-practice",
+      "title": "Algorithm Complexity: Practice question",
+      "category": "computer_science",
+      "questions": [
+        "Explain algorithm complexity in simple words.",
+        "Help me understand algorithm complexity.",
+        "What should I know about algorithm complexity?"
+      ],
+      "keywords": [
+        "algorithm complexity",
+        "algorithm",
+        "complexity",
+        "practice question",
+        "computer_science"
+      ],
+      "concepts": [
+        "algorithm complexity",
+        "computer_science"
+      ],
+      "answer": "A program checks every item in a list once. What is its time complexity in terms of list length n, and why?",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-arrays-and-indexing-concept",
+      "title": "Arrays And Indexing: Core concept",
+      "category": "computer_science",
+      "questions": [
+        "Explain arrays and indexing in simple words.",
+        "Help me understand arrays and indexing.",
+        "What should I know about arrays and indexing?"
+      ],
+      "keywords": [
+        "arrays and indexing",
+        "arrays",
+        "and",
+        "indexing",
+        "core concept",
+        "computer_science"
+      ],
+      "concepts": [
+        "arrays and indexing",
+        "computer_science"
+      ],
+      "answer": "An array stores an ordered collection of elements that can be accessed by an index. In many common languages, indexing begins at zero, so the first element has index 0.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-arrays-and-indexing-worked",
+      "title": "Arrays And Indexing: Worked example",
+      "category": "computer_science",
+      "questions": [
+        "Explain arrays and indexing in simple words.",
+        "Help me understand arrays and indexing.",
+        "What should I know about arrays and indexing?"
+      ],
+      "keywords": [
+        "arrays and indexing",
+        "arrays",
+        "and",
+        "indexing",
+        "worked example",
+        "computer_science"
+      ],
+      "concepts": [
+        "arrays and indexing",
+        "computer_science"
+      ],
+      "answer": "For values [8, 3, 6], values[1] is 3 in a zero-indexed language because index 1 identifies the second element.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-arrays-and-indexing-misconception",
+      "title": "Arrays And Indexing: Common misconception",
+      "category": "computer_science",
+      "questions": [
+        "Explain arrays and indexing in simple words.",
+        "Help me understand arrays and indexing.",
+        "What should I know about arrays and indexing?"
+      ],
+      "keywords": [
+        "arrays and indexing",
+        "arrays",
+        "and",
+        "indexing",
+        "common misconception",
+        "computer_science"
+      ],
+      "concepts": [
+        "arrays and indexing",
+        "computer_science"
+      ],
+      "answer": "An index is a position, not the value stored there. Also, not every programming language uses zero-based indexing, so check the language's convention.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-arrays-and-indexing-application",
+      "title": "Arrays And Indexing: Real-world application",
+      "category": "computer_science",
+      "questions": [
+        "Explain arrays and indexing in simple words.",
+        "Help me understand arrays and indexing.",
+        "What should I know about arrays and indexing?"
+      ],
+      "keywords": [
+        "arrays and indexing",
+        "arrays",
+        "and",
+        "indexing",
+        "real-world application",
+        "computer_science"
+      ],
+      "concepts": [
+        "arrays and indexing",
+        "computer_science"
+      ],
+      "answer": "Arrays are useful for storing ordered measurements, marks or sensor readings so programs can process items systematically.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-arrays-and-indexing-practice",
+      "title": "Arrays And Indexing: Practice question",
+      "category": "computer_science",
+      "questions": [
+        "Explain arrays and indexing in simple words.",
+        "Help me understand arrays and indexing.",
+        "What should I know about arrays and indexing?"
+      ],
+      "keywords": [
+        "arrays and indexing",
+        "arrays",
+        "and",
+        "indexing",
+        "practice question",
+        "computer_science"
+      ],
+      "concepts": [
+        "arrays and indexing",
+        "computer_science"
+      ],
+      "answer": "In a zero-indexed array [12, 15, 19, 22], which value is at index 2?",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-relational-database-joins-concept",
+      "title": "Relational Database Joins: Core concept",
+      "category": "computer_science",
+      "questions": [
+        "Explain relational database joins in simple words.",
+        "Help me understand relational database joins.",
+        "What should I know about relational database joins?"
+      ],
+      "keywords": [
+        "relational database joins",
+        "relational",
+        "database",
+        "joins",
+        "core concept",
+        "computer_science"
+      ],
+      "concepts": [
+        "relational database joins",
+        "computer_science"
+      ],
+      "answer": "A relational database join combines rows from tables using a related column. An INNER JOIN returns matching rows; a LEFT JOIN keeps every row from the left table and adds matching right-table data where available.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-relational-database-joins-worked",
+      "title": "Relational Database Joins: Worked example",
+      "category": "computer_science",
+      "questions": [
+        "Explain relational database joins in simple words.",
+        "Help me understand relational database joins.",
+        "What should I know about relational database joins?"
+      ],
+      "keywords": [
+        "relational database joins",
+        "relational",
+        "database",
+        "joins",
+        "worked example",
+        "computer_science"
+      ],
+      "concepts": [
+        "relational database joins",
+        "computer_science"
+      ],
+      "answer": "If Students is left-joined to Results by student_id, a student without a result still appears, with NULL values for missing result columns.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-relational-database-joins-misconception",
+      "title": "Relational Database Joins: Common misconception",
+      "category": "computer_science",
+      "questions": [
+        "Explain relational database joins in simple words.",
+        "Help me understand relational database joins.",
+        "What should I know about relational database joins?"
+      ],
+      "keywords": [
+        "relational database joins",
+        "relational",
+        "database",
+        "joins",
+        "common misconception",
+        "computer_science"
+      ],
+      "concepts": [
+        "relational database joins",
+        "computer_science"
+      ],
+      "answer": "A LEFT JOIN does not discard unmatched rows from the left table. An INNER JOIN typically does discard rows without a match.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-relational-database-joins-application",
+      "title": "Relational Database Joins: Real-world application",
+      "category": "computer_science",
+      "questions": [
+        "Explain relational database joins in simple words.",
+        "Help me understand relational database joins.",
+        "What should I know about relational database joins?"
+      ],
+      "keywords": [
+        "relational database joins",
+        "relational",
+        "database",
+        "joins",
+        "real-world application",
+        "computer_science"
+      ],
+      "concepts": [
+        "relational database joins",
+        "computer_science"
+      ],
+      "answer": "Joins let school systems connect student profiles, course enrolments and assessment records without duplicating every detail in one table.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-relational-database-joins-practice",
+      "title": "Relational Database Joins: Practice question",
+      "category": "computer_science",
+      "questions": [
+        "Explain relational database joins in simple words.",
+        "Help me understand relational database joins.",
+        "What should I know about relational database joins?"
+      ],
+      "keywords": [
+        "relational database joins",
+        "relational",
+        "database",
+        "joins",
+        "practice question",
+        "computer_science"
+      ],
+      "concepts": [
+        "relational database joins",
+        "computer_science"
+      ],
+      "answer": "Which join should show every student even when some students have no matching exam result? Explain briefly.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-cybersecurity-fundamentals-concept",
+      "title": "Cybersecurity Fundamentals: Core concept",
+      "category": "computer_science",
+      "questions": [
+        "Explain cybersecurity fundamentals in simple words.",
+        "Help me understand cybersecurity fundamentals.",
+        "What should I know about cybersecurity fundamentals?"
+      ],
+      "keywords": [
+        "cybersecurity fundamentals",
+        "cybersecurity",
+        "fundamentals",
+        "core concept",
+        "computer_science"
+      ],
+      "concepts": [
+        "cybersecurity fundamentals",
+        "computer_science"
+      ],
+      "answer": "Cybersecurity protects systems, networks and data against unauthorised access, disruption and misuse. Common principles include confidentiality, integrity and availability, often called the CIA triad.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-cybersecurity-fundamentals-worked",
+      "title": "Cybersecurity Fundamentals: Worked example",
+      "category": "computer_science",
+      "questions": [
+        "Explain cybersecurity fundamentals in simple words.",
+        "Help me understand cybersecurity fundamentals.",
+        "What should I know about cybersecurity fundamentals?"
+      ],
+      "keywords": [
+        "cybersecurity fundamentals",
+        "cybersecurity",
+        "fundamentals",
+        "worked example",
+        "computer_science"
+      ],
+      "concepts": [
+        "cybersecurity fundamentals",
+        "computer_science"
+      ],
+      "answer": "A school can protect confidentiality by limiting access to student records, integrity by validating changes, and availability by maintaining reliable backups and recovery plans.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-cybersecurity-fundamentals-misconception",
+      "title": "Cybersecurity Fundamentals: Common misconception",
+      "category": "computer_science",
+      "questions": [
+        "Explain cybersecurity fundamentals in simple words.",
+        "Help me understand cybersecurity fundamentals.",
+        "What should I know about cybersecurity fundamentals?"
+      ],
+      "keywords": [
+        "cybersecurity fundamentals",
+        "cybersecurity",
+        "fundamentals",
+        "common misconception",
+        "computer_science"
+      ],
+      "concepts": [
+        "cybersecurity fundamentals",
+        "computer_science"
+      ],
+      "answer": "A strong password alone does not provide complete security. Access control, updates, backups, monitoring and safe user behaviour all contribute.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-cybersecurity-fundamentals-application",
+      "title": "Cybersecurity Fundamentals: Real-world application",
+      "category": "computer_science",
+      "questions": [
+        "Explain cybersecurity fundamentals in simple words.",
+        "Help me understand cybersecurity fundamentals.",
+        "What should I know about cybersecurity fundamentals?"
+      ],
+      "keywords": [
+        "cybersecurity fundamentals",
+        "cybersecurity",
+        "fundamentals",
+        "real-world application",
+        "computer_science"
+      ],
+      "concepts": [
+        "cybersecurity fundamentals",
+        "computer_science"
+      ],
+      "answer": "The CIA triad helps organisations assess risks to learning platforms, student records and online services.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum3-computer_science-cybersecurity-fundamentals-practice",
+      "title": "Cybersecurity Fundamentals: Practice question",
+      "category": "computer_science",
+      "questions": [
+        "Explain cybersecurity fundamentals in simple words.",
+        "Help me understand cybersecurity fundamentals.",
+        "What should I know about cybersecurity fundamentals?"
+      ],
+      "keywords": [
+        "cybersecurity fundamentals",
+        "cybersecurity",
+        "fundamentals",
+        "practice question",
+        "computer_science"
+      ],
+      "concepts": [
+        "cybersecurity fundamentals",
+        "computer_science"
+      ],
+      "answer": "Give one practical control that supports each of confidentiality, integrity and availability in a school portal.",
       "review_status": "editorial_review_pending",
       "content_scope": "general_education",
       "updated_at": "2026-12-08",
