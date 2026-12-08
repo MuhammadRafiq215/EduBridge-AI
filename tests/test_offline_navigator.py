@@ -1,20 +1,31 @@
 from src.offline_navigator import OfflineNavigator
 
 
-def test_offline_navigator_trains_its_local_intent_classifier():
-    engine = OfflineNavigator()
-    metadata = engine.metadata
+def test_offline_navigator_trains_a_broader_local_knowledge_library():
+    metadata = OfflineNavigator().metadata
     assert metadata["runtime"] == "local_only"
-    assert metadata["knowledge_cards"] >= 20
-    assert metadata["training_examples"] >= 25
-    assert metadata["intent_categories"] >= 5
+    assert metadata["knowledge_cards"] >= 75
+    assert metadata["training_examples"] >= 250
+    assert metadata["intent_categories"] >= 10
+    assert len(metadata["knowledge_categories"]) >= 12
 
 
-def test_offline_navigator_answers_a_supported_computer_science_question():
-    result = OfflineNavigator().answer("Can you explain recursion in simple words?")
-    assert result["status"] == "answered"
-    assert "base case" in result["answer"].lower()
-    assert result["runtime"] == "local_only"
+def test_offline_navigator_answers_supported_questions_across_subjects():
+    engine = OfflineNavigator()
+    cases = [
+        ("Can you explain recursion in simple words?", "computer_science"),
+        ("Explain Newton's laws of motion", "physics"),
+        ("How does photosynthesis work in plants?", "biology"),
+        ("How do I balance a chemical equation?", "chemistry"),
+        ("What is a quadratic equation?", "mathematics"),
+        ("What is overfitting in machine learning?", "data_science"),
+        ("How can I evaluate a reliable source?", "research_skills"),
+    ]
+    for question, category in cases:
+        result = engine.answer(question)
+        assert result["status"] == "answered", (question, result)
+        assert result["category"] == category, (question, result)
+        assert result["runtime"] == "local_only"
 
 
 def test_offline_navigator_does_not_invent_answers_for_unknown_questions():
