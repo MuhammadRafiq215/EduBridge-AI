@@ -946,15 +946,6 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                                     f"[Open official source]({record.get('source_url', '')})",
                                 ])
                             answer = "\n".join(reply_lines)
-                        elif offline_catalogue:
-                            answer = (
-                                "**A subject catalogue mention was found, but no reviewed specification matched.**\n\n"
-                                + "\n".join(
-                                    f"- {item.get('system')} · {item.get('qualification')} · {item.get('status')} — {item.get('note')}"
-                                    for item in offline_catalogue
-                                )
-                                + "\n\nA catalogue entry is not a full syllabus or proof of current assessment rules."
-                            )
                         else:
                             local_lesson = _offline_navigator_engine().answer(
                                 offline_question,
@@ -964,9 +955,18 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                             )
                             if local_lesson.get("status") == "answered":
                                 answer = (
-                                    f"**{local_lesson.get('title', 'Learning explanation')}**\\n\\n"
-                                    f"{local_lesson.get('answer', '')}\\n\\n"
+                                    f"**{local_lesson.get('title', 'Learning explanation')}**\n\n"
+                                    f"{local_lesson.get('answer', '')}\n\n"
                                     "_This is a curated local explanation, not an exam-board ruling or a live generated response._"
+                                )
+                            elif offline_catalogue:
+                                answer = (
+                                    "**A subject catalogue mention was found, but no reviewed specification matched.**\n\n"
+                                    + "\n".join(
+                                        f"- {item.get('system')} · {item.get('qualification')} · {item.get('status')} — {item.get('note')}"
+                                        for item in offline_catalogue
+                                    )
+                                    + "\n\nA catalogue entry is not a full syllabus or proof of current assessment rules."
                                 )
                             else:
                                 answer = (
