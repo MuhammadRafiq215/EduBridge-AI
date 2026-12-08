@@ -505,14 +505,14 @@ if page == "Welcome":
     .eb-section-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:34px 0 17px}
     .eb-section-heading h2{margin:0!important;font-size:clamp(23px,3vw,32px)!important;letter-spacing:-.045em!important}
     .eb-section-heading p{margin:6px 0 0;color:#68748b;font-size:13px}
-    .eb-destination{height:100%;min-height:190px;padding:23px;border-radius:22px;border:1px solid #e2e7f1;background:linear-gradient(150deg,#fff,#f7f9ff);box-shadow:0 10px 30px rgba(18,31,61,.045);position:relative;overflow:hidden;transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease}
+    .eb-destination{height:100%;min-height:300px;padding:23px;border-radius:22px;border:1px solid #e2e7f1;background:linear-gradient(150deg,#fff,#f7f9ff);box-shadow:0 10px 30px rgba(18,31,61,.045);position:relative;overflow:hidden;transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease}
     .eb-destination:after{content:"";position:absolute;width:140px;height:140px;right:-72px;bottom:-82px;border-radius:50%;background:radial-gradient(circle,var(--tile-glow,rgba(70,88,245,.18)),transparent 70%)}
     .eb-destination:hover{transform:translateY(-5px);border-color:#c9d2ff;box-shadow:0 20px 42px rgba(27,43,91,.1)}
     .eb-destination.ai{--tile-glow:rgba(91,78,235,.3);background:linear-gradient(145deg,#f0efff,#fff 76%);border-color:#dcd8ff}
     .eb-destination.nav{--tile-glow:rgba(20,169,159,.25);background:linear-gradient(145deg,#e9fbf8,#fff 76%);border-color:#ccefe9}
     .eb-destination.career{--tile-glow:rgba(244,124,98,.22);background:linear-gradient(145deg,#fff2ed,#fff 76%);border-color:#ffe2d7}
     .eb-destination.research{--tile-glow:rgba(66,128,220,.24);background:linear-gradient(145deg,#edf5ff,#fff 76%)}
-    .eb-destination-icon{display:grid;place-items:center;width:46px;height:46px;border-radius:15px;background:#fff;box-shadow:0 5px 16px rgba(25,39,80,.08);font-size:23px}
+    .eb-destination-photo{height:118px;margin:-23px -23px 16px;border-radius:21px 21px 13px 13px;background-size:cover;background-position:center;box-shadow:inset 0 -24px 35px rgba(16,24,45,.12)}\n    .eb-destination-icon{display:grid;place-items:center;width:46px;height:46px;border-radius:15px;background:#fff;box-shadow:0 5px 16px rgba(25,39,80,.08);font-size:23px}
     .eb-destination h3{margin:15px 0 6px;font-size:19px!important;letter-spacing:-.035em!important}
     .eb-destination p{font-size:13px;color:#68748b;line-height:1.65;min-height:42px;margin:0}
     .eb-destination-tag{display:inline-block;margin-top:13px;color:#5663c9;font-size:9px;font-weight:850;letter-spacing:1.25px}
@@ -525,7 +525,7 @@ if page == "Welcome":
     .eb-welcome-footer strong{font-family:'Space Grotesk',sans-serif;font-size:18px;color:#fff}
     .eb-welcome-footer p{margin:6px 0 0;color:#e3ebff;font-size:13px;line-height:1.65;max-width:760px}
     @media(max-width:850px){.eb-welcome{min-height:340px}.eb-welcome-orbit{right:-65px;opacity:.6}}
-    @media(max-width:650px){.eb-welcome{border-radius:23px;padding:26px 22px;min-height:0;background-position:center,62% center}.eb-welcome h1{font-size:clamp(37px,10vw,52px)!important}.eb-welcome-orbit{width:130px;height:130px;right:-60px;top:8%;opacity:.45}.eb-destination{min-height:0;padding:18px}.eb-destination p{min-height:0}.eb-rhythm{grid-template-columns:1fr;gap:9px}.eb-section-heading{display:block}}
+    @media(max-width:650px){.eb-welcome{border-radius:23px;padding:26px 22px;min-height:0;background-position:center,62% center}.eb-welcome h1{font-size:clamp(37px,10vw,52px)!important}.eb-welcome-orbit{width:130px;height:130px;right:-60px;top:8%;opacity:.45}.eb-destination{min-height:0;padding:18px}.eb-destination-photo{height:105px;margin:-18px -18px 14px;border-radius:17px 17px 11px 11px}.eb-destination p{min-height:0}.eb-rhythm{grid-template-columns:1fr;gap:9px}.eb-section-heading{display:block}}
     @media(prefers-reduced-motion:reduce){.eb-welcome-orbit{animation:none}.eb-destination{transition:none}.eb-destination:hover{transform:none}}
     </style>
     <section class="eb-welcome">
@@ -542,20 +542,22 @@ if page == "Welcome":
     </div>
     """, unsafe_allow_html=True)
     cards = [
-        ("🤖", "AI Teacher", "Explore concepts, ask questions and learn through guided explanations.", "OPEN LEARNING STUDIO", "ai", "Open AI Teacher"),
-        ("🧭", "Student Navigator", "Turn your learning priorities into one clear, practical next step.", "FIND YOUR NEXT STEP", "nav", "Open Navigator"),
-        ("👤", "My learning profile", "Bring your subjects, interests and goals into one organised space.", "YOUR LEARNING PROFILE", "", "Build your profile"),
-        ("🧩", "Career pathways", "Discover degree directions, preparation areas and starter projects.", "CAREER DISCOVERY", "career", "Explore pathways"),
-        ("📅", "Study planner", "Shape a realistic weekly plan around your time and priorities.", "YOUR WEEKLY PLAN", "", "Plan your week"),
-        ("🌍", "Research insights", "Explore public education data and transparent research experiments.", "DATA & DISCOVERY", "research", "View research"),
+        ("🤖", "AI Teacher", "Explore concepts, ask questions and learn through guided explanations.", "OPEN LEARNING STUDIO", "ai", "Open AI Teacher", "photo-1516321318423-f06f85e504b3"),
+        ("🧭", "Student Navigator", "Turn your learning priorities into one clear, practical next step.", "FIND YOUR NEXT STEP", "nav", "Open Navigator", "photo-1523240795612-9a054b0db644"),
+        ("👤", "My learning profile", "Bring your subjects, interests and goals into one organised space.", "YOUR LEARNING PROFILE", "", "Build your profile", "photo-1434030216411-0b793f4b4173"),
+        ("🧩", "Career pathways", "Discover degree directions, preparation areas and starter projects.", "CAREER DISCOVERY", "career", "Explore pathways", "photo-1521737711867-e3b97375f902"),
+        ("📅", "Study planner", "Shape a realistic weekly plan around your time and priorities.", "YOUR WEEKLY PLAN", "", "Plan your week", "photo-1498050108023-c5249f4df085"),
+        ("🌍", "Research insights", "Explore public education data and transparent research experiments.", "DATA & DISCOVERY", "research", "View research", "photo-1551288049-bebda4e38f71"),
     ]
     for start_index in range(0, len(cards), 3):
         cols = st.columns(3, gap="medium")
         for col, card in zip(cols, cards[start_index:start_index + 3]):
-            icon, title, description, tag, style, label = card
+            icon, title, description, tag, style, label, photo = card
             with col:
                 st.markdown(
-                    f'<div class="eb-destination {style}"><div class="eb-destination-icon">{icon}</div>'
+                    f'<div class="eb-destination {style}">'
+                    f'<div class="eb-destination-photo" role="img" aria-label="{title} visual" style="background-image:url(https://images.unsplash.com/{photo}?auto=format&fit=crop&w=900&q=82)"></div>'
+                    f'<div class="eb-destination-icon">{icon}</div>'
                     f'<h3>{title}</h3><p>{description}</p><span class="eb-destination-tag">{tag}</span></div>',
                     unsafe_allow_html=True,
                 )
