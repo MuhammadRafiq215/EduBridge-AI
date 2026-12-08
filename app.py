@@ -1362,25 +1362,179 @@ elif page == "Student feedback":
     )
 
 elif page == "About EduBridge":
-    hero("Education is a journey, not a single score.", "EduBridge AI brings learning reflection, career exploration and transparent educational data science into one student-friendly space.", "ABOUT")
-    st.markdown("### What this platform does")
-    st.markdown("- Supports learners across a broad international country and qualification catalogue, with custom curriculum options.")
-    st.markdown("- Helps learners organise a wide range of subjects and self-assess confidence.")
-    st.markdown("- Suggests study priorities and manageable weekly plans.")
-    st.markdown("- Explains broad academic and career pathways.")
-    st.markdown("- Demonstrates reproducible machine-learning research on public datasets.")
-    st.markdown("### What it does not do")
-    st.markdown("- It does not calculate admission chances, rank students or issue diagnoses.")
-    st.markdown("- It does not use your profile to train a model.")
-    st.markdown("- It does not claim that one research dataset represents every country, curriculum or learner.")
-    st.markdown("### Privacy")
-    st.write("Do not enter passwords, identity numbers, private records or sensitive personal details. Your saved learning profile is stored in your Supabase account when the database is configured. Do not enter passwords, identity numbers, private records or sensitive personal details.")
-    st.markdown("### Account registration")
-    st.write("Student accounts use Supabase Auth. Profiles are stored in a PostgreSQL table protected by row-level security after the project owner completes the setup in docs/DEPLOYMENT.md.")
-    st.caption("EduBridge does not request a learner's age or date of birth in the student profile. External AI, hosting and account services may have separate terms; EduBridge does not bypass them.")
-    st.markdown("### Research data")
-    st.markdown("- [UCI Student Performance](https://archive.ics.uci.edu/dataset/320/student+performance)")
-    st.markdown("- [OULAD](https://analyse.kmi.open.ac.uk/open_dataset)")
+    hero(
+        "A learning studio built around your next step.",
+        "Explore how EduBridge brings guided learning, student reflection, academic discovery and transparent data science together in one connected space.",
+        "MEET EDUBRIDGE",
+    )
+    st.markdown(
+        '<div class="eb-about-quote"><strong>THE IDEA</strong>'
+        '<p>Learning is more than a result. It is the questions you ask, the ideas you practise, the choices you explore and the progress you make one step at a time.</p></div>',
+        unsafe_allow_html=True,
+    )
+
+    st.markdown('<div class="eb-about-section"><span class="eb-about-kicker">01 · THE BIG PICTURE</span></div>', unsafe_allow_html=True)
+    st.subheader("One place for the whole learning journey")
+    st.write(
+        "EduBridge AI is a student-centred learning and educational data-science prototype. "
+        "It is designed to help learners understand difficult topics, organise their learning, "
+        "explore academic directions and inspect education information with clear source notes."
+    )
+    intro_cols = st.columns(3, gap="medium")
+    intro_cards = [
+        ("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85",
+         "Learn with curiosity", "Ask questions, unpack concepts and use guided practice to strengthen understanding."),
+        ("https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=85",
+         "Plan with purpose", "Bring subjects, priorities and available time into a flexible learning plan."),
+        ("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85",
+         "Explore what is next", "Discover possible academic and career directions while keeping decisions in your hands."),
+    ]
+    for col, (photo, title, description) in zip(intro_cols, intro_cards):
+        with col:
+            st.image(photo, use_container_width=True)
+            st.markdown(f"#### {title}")
+            st.write(description)
+
+    st.markdown('<div class="eb-about-section"><span class="eb-about-kicker">02 · YOUR LEARNING WORKSPACES</span></div>', unsafe_allow_html=True)
+    st.subheader("Explore the tools that work together")
+    workspace_rows = [
+        (
+            "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1100&q=85",
+            "AI Teacher",
+            "Explore concepts with guided explanations and question-led learning. Treat generated explanations as study support and check important facts against trusted learning materials.",
+            "Student Navigator",
+            "Turn a learning priority into a manageable next action. Reflect on topics and use your own choices to shape the next step.",
+        ),
+        (
+            "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1100&q=85",
+            "My learning profile",
+            "Organise your subjects, interests and self-reported confidence. Your profile is a planning aid, not a formal academic record.",
+            "Study planner",
+            "Build a flexible week around the time you actually have. Adjust sessions, leave room for breaks and use the checklist without turning it into a grade.",
+        ),
+        (
+            "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1100&q=85",
+            "Career pathways",
+            "Browse broad fields, degree directions and starter projects. Pathway information is exploratory, not a promise of admission or employment.",
+            "Research insights",
+            "Explore public education indicators and reproducible data-science experiments with explanations of their sources and limitations.",
+        ),
+    ]
+    for photo, left_title, left_copy, right_title, right_copy in workspace_rows:
+        left, right = st.columns([1, 1], gap="large")
+        with left:
+            st.image(photo, use_container_width=True)
+        with right:
+            st.markdown(f"### {left_title}")
+            st.write(left_copy)
+            st.markdown(f"### {right_title}")
+            st.write(right_copy)
+        st.divider()
+
+    st.markdown('<div class="eb-about-section"><span class="eb-about-kicker">03 · ACADEMIC DISCOVERY</span></div>', unsafe_allow_html=True)
+    st.subheader("Three specialist tools for informed exploration")
+    tool_cols = st.columns(3, gap="medium")
+    tool_cards = [
+        ("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=85",
+         "Global Knowledge Hub", "Search reviewed education-source notes, explore qualification coverage and inspect retrieval evaluation. Always open the official source for current rules.",
+         "pages/1_Global_Knowledge_Hub.py", "Open knowledge hub"),
+        ("https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=85",
+         "Academic Profile Analyzer", "Calculate transparent subject averages and marks summaries. The tool explains its formulas and does not predict admissions or assign equivalencies.",
+         "pages/2_Academic_Profile_Analyzer.py", "Open profile analyzer"),
+        ("https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=85",
+         "Global Subject Catalogue", "Browse subject offerings by education system, awarding body and subject family. A catalogue is a discovery aid, not a complete syllabus database.",
+         "pages/3_Subject_Catalogue.py", "Open subject catalogue"),
+    ]
+    for col, (photo, title, description, path, label) in zip(tool_cols, tool_cards):
+        with col:
+            st.image(photo, use_container_width=True)
+            st.markdown(f"#### {title}")
+            st.write(description)
+            st.page_link(path, label=label, icon="↗")
+
+    st.markdown('<div class="eb-about-section"><span class="eb-about-kicker">04 · HOW TO USE EDUBRIDGE</span></div>', unsafe_allow_html=True)
+    st.subheader("A simple five-step learning rhythm")
+    rhythm_cols = st.columns(5, gap="small")
+    rhythm = [
+        ("01", "Discover", "Choose a workspace or question."),
+        ("02", "Understand", "Explore an idea and its sources."),
+        ("03", "Practise", "Try a question or reflect on a topic."),
+        ("04", "Organise", "Choose a realistic next action."),
+        ("05", "Review", "Return and adjust your plan."),
+    ]
+    for col, (number, title, copy) in zip(rhythm_cols, rhythm):
+        with col:
+            st.markdown(
+                f'<div class="eb-about-panel"><span class="eb-about-kicker">{number}</span>'
+                f'<h3>{title}</h3><p>{copy}</p></div>',
+                unsafe_allow_html=True,
+            )
+
+    st.markdown('<div class="eb-about-section"><span class="eb-about-kicker">05 · DATA & RESEARCH</span></div>', unsafe_allow_html=True)
+    research_left, research_right = st.columns([1.05, 1], gap="large")
+    with research_left:
+        st.image(
+            "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85",
+            use_container_width=True,
+        )
+    with research_right:
+        st.subheader("Show the evidence. Explain the limits.")
+        st.write(
+            "EduBridge includes research spaces that demonstrate how public datasets and education indicators can be explored. "
+            "Where a page presents a chart, retrieval result or model experiment, learners should be able to inspect what data was used "
+            "and understand what the result does—and does not—say."
+        )
+        st.markdown("- Public education indicators are not a complete picture of an individual learner.")
+        st.markdown("- A model result is an experiment, not a judgement about a student.")
+        st.markdown("- Retrieval similarity is not proof that an answer is correct.")
+        st.markdown("- Qualification and subject information must be checked against current official sources.")
+
+    st.markdown('<div class="eb-about-section"><span class="eb-about-kicker">06 · TRANSPARENCY</span></div>', unsafe_allow_html=True)
+    st.subheader("What EduBridge does—and what it does not do")
+    positive, limits = st.columns(2, gap="large")
+    with positive:
+        st.markdown('<div class="eb-about-panel"><h3>What it is designed to support</h3>'
+                    '<p>Guided learning, student-led reflection, flexible planning, broad pathway exploration, academic calculations with visible formulas, and source-aware education research.</p></div>',
+                    unsafe_allow_html=True)
+    with limits:
+        st.markdown('<div class="eb-about-panel"><h3>What it does not claim</h3>'
+                    '<p>It does not calculate admission chances, rank students, issue diagnoses, guarantee outcomes, replace teachers or official awarding bodies, or treat a research dataset as representative of every learner.</p></div>',
+                    unsafe_allow_html=True)
+
+    st.markdown('<div class="eb-about-section"><span class="eb-about-kicker">07 · PRIVACY & STUDENT CONTROL</span></div>', unsafe_allow_html=True)
+    privacy_left, privacy_right = st.columns([1, 1.1], gap="large")
+    with privacy_left:
+        st.image(
+            "https://images.unsplash.com/photo-155594:".replace("photo-155594:", "photo-1555949963-ff9fe0c870eb") + "?auto=format&fit=crop&w=1000&q=85",
+            use_container_width=True,
+        )
+    with privacy_right:
+        st.subheader("Your information deserves care")
+        st.write(
+            "Only enter education information needed for the feature you are using. Never enter passwords, identity numbers, private records "
+            "or sensitive personal details into learning tools. Saved profiles use the configured Supabase account and database protections; "
+            "the project owner must complete the documented deployment setup."
+        )
+        st.markdown("- Passwords are managed by Supabase Auth, not stored in learner profiles.")
+        st.markdown("- Row-level security is intended to restrict each account to its own profile.")
+        st.markdown("- Your profile is not used to train a model.")
+        st.markdown("- If you are under 18, involve a parent or guardian before creating an online account.")
+        st.caption("External AI, hosting and account services may have their own terms. EduBridge does not bypass service eligibility or age requirements.")
+
+    st.markdown('<div class="eb-about-section"><span class="eb-about-kicker">08 · KEEP EXPLORING</span></div>', unsafe_allow_html=True)
+    st.subheader("Choose where you want to begin")
+    start_cols = st.columns(3, gap="medium")
+    start_actions = [
+        ("Welcome", "✨", "Return to the welcome page"),
+        ("AI Teacher", "🤖", "Open guided learning"),
+        ("Student Navigator", "🧭", "Plan a next step"),
+    ]
+    for col, (destination, icon, label) in zip(start_cols, start_actions):
+        with col:
+            if st.button(f"{icon}  {label}", key=f"about_open_{destination}", use_container_width=True):
+                st.session_state["navigate_to_workspace"] = destination
+                st.rerun()
+    st.caption("EduBridge AI · A student-centred learning and educational data-science prototype.")
 
 st.divider()
 st.caption("EduBridge AI · A student learning companion and educational data-science research prototype.")
