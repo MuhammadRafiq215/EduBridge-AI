@@ -11,8 +11,8 @@ class TestOfflineNavigator(unittest.TestCase):
     def test_trains_a_broader_local_knowledge_library(self):
         metadata = self.engine.metadata
         self.assertEqual(metadata["runtime"], "local_only")
-        self.assertGreaterEqual(metadata["knowledge_cards"], 95)
-        self.assertGreaterEqual(metadata["training_examples"], 300)
+        self.assertGreaterEqual(metadata["knowledge_cards"], 125)
+        self.assertGreaterEqual(metadata["training_examples"], 390)
         self.assertGreaterEqual(metadata["intent_categories"], 10)
         self.assertGreaterEqual(len(metadata["knowledge_categories"]), 12)
 
@@ -32,6 +32,26 @@ class TestOfflineNavigator(unittest.TestCase):
                 self.assertEqual(result["status"], "answered", result)
                 self.assertEqual(result["category"], category, result)
                 self.assertEqual(result["runtime"], "local_only")
+
+    def test_expanded_library_covers_additional_academic_foundations(self):
+        cases = [
+            ("How do I calculate probability for an even number on a die?", "mathematics", "favourable"),
+            ("Explain differentiation as a gradient", "mathematics", "derivative"),
+            ("How do I use Ohms law to find current?", "physics", "resistance"),
+            ("What is the mole equation using mass and molar mass?", "chemistry", "molar mass"),
+            ("Compare mitosis and meiosis", "biology", "chromosome"),
+            ("What is a primary key in a relational database?", "computer_science", "primary key"),
+            ("Why do we need a separate test set in machine learning?", "data_science", "test set"),
+            ("Explain precision and recall from a confusion matrix", "data_science", "precision"),
+            ("Does correlation prove causation?", "research_skills", "causation"),
+            ("What is the difference between an independent and dependent clause?", "english_language", "clause"),
+        ]
+        for question, category, expected in cases:
+            with self.subTest(question=question):
+                result = self.engine.answer(question)
+                self.assertEqual(result["status"], "answered", result)
+                self.assertEqual(result["category"], category, result)
+                self.assertIn(expected, result["answer"].lower())
 
     def test_recovers_common_spelling_mistakes_in_student_questions(self):
         result = self.engine.answer("Can you explain a qudratic function?")
