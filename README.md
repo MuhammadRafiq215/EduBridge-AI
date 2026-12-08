@@ -57,7 +57,7 @@ The confidence snapshot is based only on the learner's own ratings. It is not an
 
 ### Offline learning library
 
-The local Student Navigator uses an original curated dataset with **220 knowledge cards and 676 intent examples** across 14 learning categories (v2.5.0). It covers core school subjects, introductory university concepts, programming, data science, research literacy, English, digital safety and learning strategies. It is a retrieval library, not a locally trained foundation model or a complete curriculum.
+The local Student Navigator uses an original curated dataset with **221 knowledge cards and 679 intent examples** across 14 learning categories (v2.6.0). It covers core school subjects, introductory university concepts, programming, data science, research literacy, English, digital safety and learning strategies. It is a retrieval library, not a locally trained foundation model or a complete curriculum.
 
 ### AI Teacher, Student Navigator and adaptive progress
 
