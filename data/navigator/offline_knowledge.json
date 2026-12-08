@@ -26546,7 +26546,10 @@
       "questions": [
         "Explain Le Chatelier principle in simple words.",
         "How does Le Chatelier principle work?",
-        "Can you give me a Le Chatelier principle example?"
+        "Can you give me a Le Chatelier principle example?",
+        "Why does a catalyst not change the final equilibrium mixture?",
+        "Does adding a catalyst change the equilibrium position?",
+        "Why does a catalyst speed up a reaction without changing equilibrium yield?"
       ],
       "keywords": [
         "Le Chatelier principle",
@@ -26554,7 +26557,10 @@
         "Chatelier",
         "principle",
         "common misconception",
-        "chemistry"
+        "chemistry",
+        "catalyst",
+        "equilibrium position",
+        "equilibrium mixture"
       ],
       "concepts": [
         "Le Chatelier principle",
@@ -28460,14 +28466,18 @@
       "questions": [
         "Explain immune system in simple words.",
         "How does immune system work?",
-        "Can you give me a immune system example?"
+        "Can you give me a immune system example?",
+        "How do memory cells help the body respond on a second exposure?",
+        "Why is the immune response faster after a second encounter with the same antigen?"
       ],
       "keywords": [
         "immune system",
         "immune",
         "system",
         "core concept",
-        "biology"
+        "biology",
+        "memory cells",
+        "secondary immune response"
       ],
       "concepts": [
         "immune system",
