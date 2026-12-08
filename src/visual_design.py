@@ -913,6 +913,11 @@ def apply_visual_identity() -> None:
       font-weight: 680 !important;
       letter-spacing: .005em !important;
     }
+    section[data-testid="stSidebar"] [data-testid="stRadio"] label p::first-letter {
+      font-size: 25px !important;
+      line-height: 1 !important;
+      vertical-align: -2px !important;
+    }
     /* Emoji glyphs remain crisp while labels stay comfortably readable. */
     section[data-testid="stSidebar"] [data-testid="stRadio"] label p {
       font-size: 16px !important;
