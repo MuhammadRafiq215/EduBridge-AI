@@ -952,6 +952,90 @@ def apply_visual_identity() -> None:
             transition: none !important;
           }
         }
-        </style>""",
+                /* Final layout calibration: compact navigation, wider work canvas, readable controls. */
+        .main .block-container {
+          width: 100% !important;
+          max-width: 1680px !important;
+          padding: clamp(1rem, 2.2vw, 2.4rem) clamp(1rem, 2.7vw, 2.8rem) 3.2rem !important;
+        }
+        section[data-testid="stSidebar"] {
+          width: 17.25rem !important;
+          min-width: 17.25rem !important;
+          max-width: 17.25rem !important;
+        }
+        section[data-testid="stSidebar"] > div {
+          padding: .75rem .72rem 1.1rem !important;
+        }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label {
+          min-height: 41px !important;
+          padding: 7px 9px !important;
+          gap: 9px !important;
+          border-radius: 10px !important;
+        }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label p {
+          font-size: 13.25px !important;
+          line-height: 1.25 !important;
+          font-weight: 620 !important;
+        }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label p::first-letter {
+          font-size: 18px !important;
+        }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] > label {
+          margin-bottom: 3px !important;
+        }
+        section[data-testid="stSidebar"] .eb-sidebar-section {
+          margin: 11px 3px 7px !important;
+          font-size: 9px !important;
+          letter-spacing: 1.25px !important;
+        }
+        section[data-testid="stSidebar"] [data-testid="stPageLink"] a {
+          min-height: 38px !important;
+          padding: 7px 9px !important;
+          font-size: 12.5px !important;
+        }
+        section[data-testid="stSidebar"] [data-testid="stPageLink"] a span[aria-hidden="true"] {
+          font-size: 16px !important;
+        }
+        .eb-sidebar-cover {
+          height: 74px !important;
+          margin-bottom: 9px !important;
+          border-radius: 13px !important;
+        }
+        .eb-sidebar-brand { padding: 2px 0 10px !important; margin-bottom: 8px !important; }
+        .eb-sidebar-mark { flex-basis: 34px !important; height: 34px !important; border-radius: 10px !important; }
+        .eb-sidebar-brand-copy strong { font-size: 14px !important; }
+        .eb-sidebar-brand-copy small { font-size: 7px !important; letter-spacing: .9px !important; }
+        .eb-sidebar-studio { font-size: 7px !important; padding: 4px 6px !important; }
+        .eb-sidebar-workspace {
+          min-height: 78px !important;
+          margin: 9px 0 6px !important;
+          padding: 10px 11px !important;
+          border-radius: 13px !important;
+        }
+        .eb-sidebar-workspace span { font-size: 19px !important; }
+        .eb-sidebar-workspace strong { font-size: 12.5px !important; }
+        .eb-sidebar-workspace small { font-size: 9px !important; }
+        section[data-testid="stSidebar"] hr { margin: 10px 0 !important; }
+        @media(max-width: 760px) {
+          .main .block-container {
+            padding: 1rem .9rem 2.2rem !important;
+          }
+          section[data-testid="stSidebar"] {
+            width: min(17.25rem, 88vw) !important;
+            min-width: min(17.25rem, 88vw) !important;
+            max-width: min(17.25rem, 88vw) !important;
+          }
+          section[data-testid="stSidebar"] [data-testid="stRadio"] label {
+            min-height: 40px !important;
+          }
+          .eb-sidebar-cover { height: 68px !important; }
+        }
+        @media(prefers-reduced-motion:reduce) {
+          section[data-testid="stSidebar"] [data-testid="stRadio"] label,
+          section[data-testid="stSidebar"] [data-testid="stPageLink"] a {
+            transition: none !important;
+          }
+        }
+</style>""",
         unsafe_allow_html=True,
     )

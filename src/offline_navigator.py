@@ -79,6 +79,25 @@ class OfflineNavigator:
             for card in self.cards
         ]
         self.card_matrix = self.retrieval_vectorizer.fit_transform(self.card_texts)
+        # A focused index gives titles, learner-style questions and keywords more
+        # influence than long explanatory answers. This reduces dilution when a
+        # card has a detailed answer but the student's wording is short.
+        self.focused_texts = [
+            _clean(" ".join([
+                str(card.get("title", "")),
+                str(card.get("category", "")),
+                " ".join(map(str, card.get("questions", []))),
+                " ".join(map(str, card.get("keywords", []))),
+                " ".join(map(str, card.get("examples", []))),
+                " ".join(map(str, card.get("concepts", []))),
+            ]))
+            for card in self.cards
+        ]
+        self.focused_vectorizer = TfidfVectorizer(
+            lowercase=True, strip_accents="unicode", ngram_range=(1, 3),
+            sublinear_tf=True, token_pattern=r"(?u)\b\w+\b",
+        )
+        self.focused_matrix = self.focused_vectorizer.fit_transform(self.focused_texts)
         self.vocabulary = {
             token.casefold()
             for text in self.card_texts
@@ -104,6 +123,7 @@ class OfflineNavigator:
             "intent_labels": list(self.intent_labels),
             "runtime": "local_only",
             "spelling_tolerant_retrieval": True,
+            "retrieval_strategy": "focused_plus_full_text_and_character_ngrams",
         }
 
     def answer(
@@ -127,20 +147,32 @@ class OfflineNavigator:
         # Correct only high-confidence, single-word spelling variants against the
         # curated lesson vocabulary; keep the original question in the conversation.
         corrected_tokens = []
-        for token in query.split():
+        query_tokens = query.split()
+        # If a question contains a capitalised name after its first word, avoid
+        # fuzzy rewriting the rest of the question as well. Unknown named entities
+        # should not be transformed into nearby lesson vocabulary.
+        contains_proper_noun = any(index > 0 and token[:1].isupper() for index, token in enumerate(query_tokens))
+        for token in query_tokens:
             clean_token = re.sub(r"[^a-zA-Z]", "", token).casefold()
-            if len(clean_token) >= 5 and clean_token not in self.vocabulary:
+            if len(clean_token) >= 5 and clean_token not in self.vocabulary and not contains_proper_noun:
                 match = difflib.get_close_matches(clean_token, self.vocabulary, n=1, cutoff=0.84)
                 if match:
                     token = re.sub(re.escape(clean_token), match[0], token, flags=re.IGNORECASE)
             corrected_tokens.append(token)
         retrieval_query = " ".join(corrected_tokens)
         query_vector = self.retrieval_vectorizer.transform([retrieval_query])
-        word_similarities = cosine_similarity(query_vector, self.card_matrix).ravel()
+        full_text_similarities = cosine_similarity(query_vector, self.card_matrix).ravel()
+        focused_query_vector = self.focused_vectorizer.transform([retrieval_query])
+        focused_similarities = cosine_similarity(focused_query_vector, self.focused_matrix).ravel()
         character_vector = self.spelling_vectorizer.transform([retrieval_query])
         character_similarities = cosine_similarity(character_vector, self.spelling_matrix).ravel()
-        # Semantic word overlap dominates; character overlap is a small typo-tolerance signal.
-        similarities = (0.88 * word_similarities) + (0.12 * character_similarities)
+        # Prioritise the card's title, example questions and keywords while retaining
+        # answer-text context and a smaller character n-gram signal for spelling variation.
+        similarities = (
+            0.58 * focused_similarities
+            + 0.30 * full_text_similarities
+            + 0.12 * character_similarities
+        )
         ranked = []
         for index, similarity in enumerate(similarities):
             card = self.cards[index]
@@ -149,6 +181,36 @@ class OfflineNavigator:
             ranked.append((score, float(similarity), card))
         ranked.sort(key=lambda row: row[0], reverse=True)
         best_score, raw_similarity, best_card = ranked[0]
+
+        # Character n-grams can make an unrelated named entity look similar to a
+        # lesson title. Require at least one meaningful exact lexical anchor before
+        # returning a curated answer; otherwise prefer the honest no-match response.
+        stop_words = {
+            "what", "when", "where", "which", "who", "whom", "whose", "why", "how",
+            "does", "doing", "done", "have", "has", "had", "will", "would", "could",
+            "should", "can", "may", "might", "the", "and", "for", "from", "with",
+            "that", "this", "these", "those", "into", "about", "called", "name",
+            "tell", "explain", "describe", "define", "please", "give", "show",
+            "capital", "planet", "fictional", "imaginary", "made",
+        }
+        query_terms = {
+            token.casefold() for token in re.findall(r"[a-zA-Z]{3,}", retrieval_query)
+            if token.casefold() not in stop_words
+        }
+        best_card_text = self.focused_texts[self.cards.index(best_card)]
+        best_card_terms = {
+            token.casefold() for token in re.findall(r"[a-zA-Z]{3,}", best_card_text)
+        }
+        title_terms = {
+            token.casefold() for token in re.findall(r"[a-zA-Z]{3,}", str(best_card.get("title", "")))
+        }
+        anchor_terms = query_terms & best_card_terms
+        # One exact match is sufficient when it names the lesson itself (e.g. "chemistry").
+        # Otherwise require two independent anchors; generic overlaps such as "capital"
+        # must not turn an unrelated named-entity question into a false answer.
+        has_lexical_anchor = bool(anchor_terms) and (
+            len(anchor_terms) >= 2 or bool(anchor_terms & title_terms)
+        )
 
         exam_specific = any(term in query.casefold() for term in EXAM_TERMS) or bool(
             re.search(r"\b(IGCSE|GCSE|A level|AS level|IBDP|9618|9702|9709|9701)\b", query, re.I)
@@ -176,7 +238,7 @@ class OfflineNavigator:
 
         runner_up_score = ranked[1][0] if len(ranked) > 1 else 0.0
         ambiguous_match = (best_score - runner_up_score) < 0.008 and raw_similarity < 0.16
-        if best_score >= 0.105 and raw_similarity >= 0.085 and not ambiguous_match:
+        if best_score >= 0.105 and raw_similarity >= 0.085 and not ambiguous_match and has_lexical_anchor:
             return {
                 "status": "answered",
                 "title": str(best_card.get("title", "Learning guidance")),

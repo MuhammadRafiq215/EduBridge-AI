@@ -11,8 +11,9 @@ class TestOfflineNavigator(unittest.TestCase):
     def test_trains_a_broader_local_knowledge_library(self):
         metadata = self.engine.metadata
         self.assertEqual(metadata["runtime"], "local_only")
-        self.assertGreaterEqual(metadata["knowledge_cards"], 95)
-        self.assertGreaterEqual(metadata["training_examples"], 300)
+        self.assertEqual(metadata["retrieval_strategy"], "focused_plus_full_text_and_character_ngrams")
+        self.assertGreaterEqual(metadata["knowledge_cards"], 490)
+        self.assertGreaterEqual(metadata["training_examples"], 1200)
         self.assertGreaterEqual(metadata["intent_categories"], 10)
         self.assertGreaterEqual(len(metadata["knowledge_categories"]), 12)
 
@@ -33,11 +34,82 @@ class TestOfflineNavigator(unittest.TestCase):
                 self.assertEqual(result["category"], category, result)
                 self.assertEqual(result["runtime"], "local_only")
 
+    def test_expanded_library_covers_additional_academic_foundations(self):
+        cases = [
+            ("How do I calculate probability for an even number on a die?", "mathematics", "favourable"),
+            ("Explain differentiation as a gradient", "mathematics", "derivative"),
+            ("How do I use Ohms law to find current?", "physics", "resistance"),
+            ("What is the mole equation using mass and molar mass?", "chemistry", "molar mass"),
+            ("Compare mitosis and meiosis", "biology", "chromosome"),
+            ("What is a primary key in a relational database?", "computer_science", "primary key"),
+            ("Why do we need a separate test set in machine learning?", "data_science", "test set"),
+            ("Explain precision and recall from a confusion matrix", "data_science", "precision"),
+            ("Does correlation prove causation?", "research_skills", "causal"),
+            ("What is the difference between an independent and dependent clause?", "english_language", "clause"),
+        ]
+        for question, category, expected in cases:
+            with self.subTest(question=question):
+                result = self.engine.answer(question)
+                self.assertEqual(result["status"], "answered", result)
+                self.assertEqual(result["category"], category, result)
+                self.assertIn(expected, result["answer"].lower())
+
+    def test_version_2_4_library_retrieves_practical_and_university_foundations(self):
+        cases = [
+            ("What is SOH CAH TOA used for?", "mathematics", "hypotenuse"),
+            ("What does a velocity time graph gradient show?", "physics", "acceleration"),
+            ("Explain Le Chatelier principle", "chemistry", "equilibrium"),
+            ("What is negative feedback in homeostasis?", "biology", "receptors"),
+            ("How does a left join work in SQL?", "computer_science", "left join"),
+            ("Why do I need cross validation?", "data_science", "cross-validation"),
+            ("How do I reference sources and avoid plagiarism?", "research_skills", "acknowledging"),
+            ("How do I make an argument with a thesis statement?", "english_language", "thesis"),
+            ("How do I check if online information is true?", "digital_literacy", "source"),
+            ("How do I build a good GitHub portfolio?", "career_exploration", "readme"),
+            ("What is active recall?", "active_learning", "retriev"),
+            ("What does evaluate mean in an exam question?", "exam_revision", "reasoned judgement"),
+        ]
+        for question, category, expected in cases:
+            with self.subTest(question=question):
+                result = self.engine.answer(question)
+                self.assertEqual(result["status"], "answered", result)
+                self.assertEqual(result["category"], category, result)
+                self.assertIn(expected, result["answer"].lower())
+
+    def test_answers_basic_chemistry_definition_without_subject_selection(self):
+        result = self.engine.answer("What is chemistry?")
+        self.assertEqual(result["status"], "answered", result)
+        self.assertEqual(result["category"], "chemistry", result)
+        self.assertIn("matter", result["answer"].lower())
+
     def test_recovers_common_spelling_mistakes_in_student_questions(self):
         result = self.engine.answer("Can you explain a qudratic function?")
         self.assertEqual(result["status"], "answered", result)
         self.assertEqual(result["category"], "mathematics", result)
         self.assertIn("parabola", result["answer"].lower())
+
+
+    def test_core_subject_library_is_balanced_and_doubled(self):
+        counts = {}
+        for card in self.engine.cards:
+            counts[card["category"]] = counts.get(card["category"], 0) + 1
+        for category in ("mathematics", "physics", "chemistry", "biology", "computer_science"):
+            with self.subTest(category=category):
+                self.assertGreaterEqual(counts.get(category, 0), 55)
+
+    def test_new_core_subject_foundations_are_retrievable(self):
+        cases = [
+            ("Explain logarithms in simple words", "mathematics"),
+            ("What is Newton's third law?", "physics"),
+            ("What are isotopes?", "chemistry"),
+            ("Explain osmosis", "biology"),
+            ("What is binary representation?", "computer_science"),
+        ]
+        for question, category in cases:
+            with self.subTest(question=question):
+                result = self.engine.answer(question)
+                self.assertEqual(result["status"], "answered", result)
+                self.assertEqual(result["category"], category, result)
 
     def test_does_not_invent_answers_for_unknown_questions(self):
         result = self.engine.answer("What is the capital of a fictional planet called Zorblax?")

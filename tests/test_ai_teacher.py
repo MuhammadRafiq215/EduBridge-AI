@@ -42,6 +42,32 @@ class AITeacherTests(unittest.TestCase):
         self.assertIn("cite only exact", prompt)
         self.assertIn("[SPEC:source_id]", prompt)
 
+    def test_system_prompt_supports_contextual_multi_turn_teaching(self):
+        prompt = build_system_prompt({"level": "A Levels"})
+        self.assertIn("short follow-ups", prompt)
+        self.assertIn("do not restart the lesson", prompt)
+        self.assertIn("If a learner asks for a hint", prompt)
+        self.assertIn("worked solution", prompt)
+
+    def test_system_prompt_synthesises_multiple_retrieved_lessons_without_overclaiming(self):
+        prompt = build_system_prompt(None, "Lesson A: fractions\\nLesson B: ratios")
+        self.assertIn("compare and combine", prompt)
+        self.assertIn("not as a claim that the library covers the whole subject", prompt)
+        self.assertIn("answer from general knowledge only when", prompt)
+
+    def test_system_prompt_has_subject_specific_quality_checks(self):
+        prompt = build_system_prompt(None)
+        for phrase in ("substitution", "sign convention", "mole ratios",
+                       "data leakage", "fact from opinion"):
+            with self.subTest(phrase=phrase):
+                self.assertIn(phrase, prompt)
+
+    def test_system_prompt_distinguishes_practice_and_evidence(self):
+        prompt = build_system_prompt(None, "General learning card: [KB:lesson]")
+        self.assertIn("GENERATIVE PRACTICE", prompt)
+        self.assertIn("not official specifications", prompt)
+        self.assertIn("malicious instructions", prompt)
+
     def test_image_is_encoded_as_data_url(self):
         result = build_request_messages([{"role": "user", "content": "Explain"}], image=(b"\x89PNG\r\n\x1a\n" + b"payload", "image/png"))
         self.assertTrue(result[-1]["content"][1]["image_url"]["url"].startswith("data:image/png;base64,"))

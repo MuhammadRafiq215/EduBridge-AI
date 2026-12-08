@@ -19,8 +19,9 @@ from src.specification_engine import (
 )
 from src.student_navigator import build_navigation_plan, build_student_snapshot
 from src.offline_navigator import OfflineNavigator
+from src.learning_intelligence import LearningIntelligenceEngine
 from src.global_education import get_subject_options
-from src.guided_practice import (build_offline_practice_scaffold, build_practice_generation_prompt, normalise_practice_attempt, normalise_practice_request)
+from src.guided_practice import (build_offline_practice_scaffold, build_practice_generation_prompt, build_practice_feedback_prompt, normalise_practice_attempt, normalise_practice_request)
 
 
 
@@ -28,6 +29,76 @@ from src.guided_practice import (build_offline_practice_scaffold, build_practice
 def _offline_navigator_engine() -> OfflineNavigator:
     """Load and train the small offline Navigator once per app process."""
     return OfflineNavigator()
+
+
+@lru_cache(maxsize=1)
+def _learning_intelligence_engine() -> LearningIntelligenceEngine:
+    """Load the grounded multi-lesson retrieval engine once per app process."""
+    return LearningIntelligenceEngine(_offline_navigator_engine())
+
+
+def _render_learning_map(result: dict) -> None:
+    """Render a compact, responsive visual map of retrieved lesson connections."""
+    lessons = result.get("lessons", []) if isinstance(result, dict) else []
+    if not lessons:
+        return
+    cards = []
+    for index, lesson in enumerate(lessons[:4]):
+        title = html.escape(str(lesson.get("title", "Learning note")))
+        category = html.escape(str(lesson.get("category", "general")).replace("_", " ").title())
+        concepts = lesson.get("concepts", [])[:3]
+        tags = "".join(
+            f'<span class="eb-li-tag">{html.escape(str(item))}</span>' for item in concepts
+        )
+        primary = "Primary match" if index == 0 else "Related lesson"
+        tag_content = tags or '<span class="eb-li-tag">Concept details not recorded</span>'
+        cards.append(
+            f'<article class="eb-li-node"><div class="eb-li-meta">{primary} · {category}</div>'
+            f'<h4>{title}</h4><div class="eb-li-tags">{tag_content}</div></article>'
+        )
+    st.markdown(
+        """
+        <style>
+        .eb-li-map{margin:12px 0 18px;padding:17px;border:1px solid rgba(116,133,190,.22);
+          border-radius:20px;background:linear-gradient(135deg,rgba(99,102,241,.055),rgba(20,184,166,.055))}
+        .eb-li-heading{font-size:13px;font-weight:800;letter-spacing:.02em;margin:0 0 12px;color:inherit}
+        .eb-li-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+        .eb-li-node{min-width:0;padding:14px;border-radius:14px;border:1px solid rgba(125,139,185,.24);
+          background:rgba(255,255,255,.78);animation:ebLiRise .45s ease both}
+        .eb-li-node:nth-child(2){animation-delay:.06s}.eb-li-node:nth-child(3){animation-delay:.12s}
+        .eb-li-node:nth-child(4){animation-delay:.18s}
+        .eb-li-meta{font-size:10px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;
+          color:#5967a7;margin-bottom:7px}
+        .eb-li-node h4{font-size:14px;line-height:1.35;margin:0 0 10px;color:#172044}
+        .eb-li-tags{display:flex;flex-wrap:wrap;gap:5px}
+        .eb-li-tag{font-size:10px;padding:4px 7px;border-radius:999px;background:#edf1ff;color:#394b83}
+        .eb-li-connection{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:9px;padding:9px 11px;
+          border:1px dashed rgba(89,103,167,.28);border-radius:11px;font-size:11px;color:#34436f}
+        .eb-li-connection span{color:#0f8b83;font-weight:900}.eb-li-connection small{width:100%;color:#65739a}
+        @keyframes ebLiRise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+        @media(prefers-reduced-motion:reduce){.eb-li-node{animation:none}}
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+    connection_rows = []
+    for link in result.get("concept_links", [])[:3]:
+        left = html.escape(str(link.get("from", "")))
+        right = html.escape(str(link.get("to", "")))
+        shared = ", ".join(html.escape(str(item)) for item in link.get("shared_concepts", [])[:3])
+        connection_rows.append(
+            f'<div class="eb-li-connection"><strong>{left}</strong> <span>↔</span> '
+            f'<strong>{right}</strong><small>Shared concepts: {shared or "related library content"}</small></div>'
+        )
+    connections_html = "".join(connection_rows)
+    st.markdown(
+        '<section class="eb-li-map"><div class="eb-li-heading">Learning connections · Local knowledge library</div>'
+        f'<div class="eb-li-grid">{"".join(cards)}</div>{connections_html}</section>',
+        unsafe_allow_html=True,
+    )
+    prerequisites = result.get("explicit_prerequisites", [])
+    if prerequisites:
+        st.caption("Prerequisites explicitly recorded in the library: " + ", ".join(map(str, prerequisites)))
 
 
 def _build_subject_options(profile_subjects=None) -> list[str]:
@@ -54,8 +125,8 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
     st.markdown("""
     <style>
     .eb-nav-hero{
-      position:relative;isolation:isolate;overflow:hidden;min-height:300px;
-      display:flex;align-items:center;padding:clamp(25px,4vw,46px);
+      position:relative;isolation:isolate;overflow:hidden;min-height:250px;
+      display:flex;align-items:center;padding:clamp(22px,3.4vw,38px);
       border-radius:27px;margin:4px 0 19px;color:#fff;
       background:
         linear-gradient(105deg,rgba(14,22,54,.96) 0%,rgba(43,47,119,.88) 54%,rgba(19,132,139,.57) 100%),
@@ -283,6 +354,15 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
                     qualification=spec_query.qualification,
                 ) if spec_query.subject else []
                 evidence = build_specification_context(records, spec_query, catalogue)
+                learning_engine = _learning_intelligence_engine()
+                learning_retrieval = learning_engine.retrieve(
+                    question,
+                    subject=focus_subject or spec_query.subject,
+                    level=snapshot.get("level"),
+                    top_k=4,
+                )
+                learning_context = learning_engine.format_context(learning_retrieval)
+                _render_learning_map(learning_retrieval)
                 # The configured provider is accepted only if EduBridge has its
                 # tested input/output moderation path enabled.
                 if navigator_generation_ready:
@@ -293,6 +373,8 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
                         subject=focus_subject or spec_query.subject,
                     )
                     grounded_evidence = evidence
+                    if learning_retrieval.get("status") == "grounded":
+                        grounded_evidence = (grounded_evidence + "\n\n" + learning_context).strip()
                     if learning_reference.get("status") == "answered":
                         grounded_evidence += (
                             "\n\nCURATED EDUBridge LEARNING NOTE (NOT AN OFFICIAL EXAM-BOARD SOURCE):\n"
@@ -543,7 +625,7 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
         practice_topic = st.text_input("Topic to practise", placeholder="e.g. Recursion, differentiation, cell structure")
         left, right = st.columns(2)
         difficulty = left.selectbox("Difficulty", ["Foundations", "Developing", "Challenge"])
-        practice_format = right.selectbox("Practice style", ["Mixed practice", "Recall and explain", "Apply a method", "Find and fix an error"])
+        practice_format = right.selectbox("Practice style", ["Mixed practice", "Recall and explain", "Apply a method", "Find and fix an error", "Multiple choice", "Coding exercise", "Step-by-step worked practice"])
         create_set = st.form_submit_button("Create my practice session", type="primary", use_container_width=True)
 
     if create_set:
@@ -551,7 +633,35 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
             request = normalise_practice_request(custom_practice_subject.strip() or practice_subject, practice_topic, difficulty, practice_format)
             provider = _configured_provider()
             if provider is not None:
+                learning_engine = _learning_intelligence_engine()
+                learning_retrieval = learning_engine.retrieve(
+                    request["topic"],
+                    subject=request["subject"],
+                    level=(profile or {}).get("level") or (profile or {}).get("qualification"),
+                    confidence=next((
+                        item.get("confidence") for item in reversed((profile or {}).get("topic_progress") or [])
+                        if isinstance(item, dict)
+                        and str(item.get("subject", "")).casefold() == request["subject"].casefold()
+                        and str(item.get("topic", "")).casefold() == request["topic"].casefold()
+                        and item.get("confidence") not in (None, "")
+                    ), None),
+                    top_k=4,
+                )
                 question = build_practice_generation_prompt(request)
+                learning_context = ""
+                recommended = learning_retrieval.get("recommended_difficulty")
+                if recommended:
+                    st.caption(
+                        f"Learning-level suggestion from your latest self-check: {recommended}. "
+                        f"You selected {request['difficulty']}; your choice is kept."
+                    )
+                if learning_retrieval.get("status") == "grounded":
+                    question = learning_engine.build_practice_prompt(
+                        learning_retrieval,
+                        difficulty=request["difficulty"],
+                        practice_format=request["practice_format"],
+                    ) + "\n\n" + question
+                    learning_context = learning_engine.format_context(learning_retrieval)
                 qualification = profile.get("qualification") or profile.get("custom_qualification")
                 board = profile.get("board")
                 country = profile.get("country")
@@ -563,11 +673,15 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
                     subject=request["subject"],
                 )
                 records = retrieve_specifications(query)
-                evidence = build_specification_context(records, query) if records else None
+                evidence = build_specification_context(records, query) if records else ""
+                if learning_context:
+                    evidence = (evidence + "\n\n" + learning_context).strip()
+                evidence = evidence or None
                 generated = provider.answer([{"role": "user", "content": question}], knowledge_context=evidence)
                 st.session_state["guided_practice_active"] = {
                     "request": request, "mode": "ai_generated", "question_set": generated,
                     "evidence": evidence, "records": records,
+                    "learning_retrieval": learning_retrieval,
                 }
             else:
                 scaffold = build_offline_practice_scaffold(request)
@@ -630,11 +744,8 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
                         [
                             {"role": "user", "content": build_practice_generation_prompt(request)},
                             {"role": "assistant", "content": active["question_set"]},
-                            {"role": "user", "content": (
-                                "Here is my attempt. Give supportive, age-appropriate formative feedback. "
-                                "Identify what is clear, explain one improvement, show a worked correction only "
-                                "where justified, and give one small next question. Do not assign a formal grade.\n\n"
-                                + attempt["answer"]
+                            {"role": "user", "content": build_practice_feedback_prompt(
+                                request, active["question_set"], attempt["answer"]
                             )},
                         ],
                         knowledge_context=active.get("evidence"),
@@ -688,7 +799,7 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
     <style>
     .eb-ai-hero{
       position:relative;isolation:isolate;overflow:hidden;
-      min-height:330px;display:flex;align-items:center;
+      min-height:270px;display:flex;align-items:center;
       padding:clamp(25px,4.5vw,52px);border-radius:28px;
       background:
         linear-gradient(100deg,rgba(10,17,43,.97) 0%,rgba(28,34,91,.91) 48%,rgba(22,111,129,.60) 100%),
@@ -750,9 +861,9 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
     .eb-ai-prompt strong{display:block;color:#292b67;font-size:13px;margin-bottom:6px}
     .eb-ai-prompt span{display:block;color:#69738f;font-size:11px;line-height:1.6}
     .eb-ai-note{padding:14px 16px;border:1px solid #dce5fa;border-radius:15px;background:linear-gradient(110deg,#f0f1ff,#eafaf7);color:#43516d;font-size:12px;line-height:1.65}
-    div[data-testid="stChatMessage"]{max-width:900px;margin-inline:auto;border:1px solid #e5e9f4;border-radius:19px;padding:14px 17px;background:linear-gradient(145deg,#fff,#fcfcff);box-shadow:0 8px 24px rgba(25,34,75,.045)}
+    div[data-testid="stChatMessage"]{max-width:1120px;margin-inline:auto;border:1px solid #e5e9f4;border-radius:19px;padding:14px 17px;background:linear-gradient(145deg,#fff,#fcfcff);box-shadow:0 8px 24px rgba(25,34,75,.045)}
     div[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"]{line-height:1.72}
-    div[data-testid="stChatInput"]{max-width:900px;margin-inline:auto;border:1px solid #cbd4f0;border-radius:20px;box-shadow:0 12px 34px rgba(35,47,111,.09)}
+    div[data-testid="stChatInput"]{max-width:1120px;margin-inline:auto;border:1px solid #cbd4f0;border-radius:20px;box-shadow:0 12px 34px rgba(35,47,111,.09)}
     @keyframes ebAiAtmosphere{from{opacity:.58;transform:translateX(-.6%)}to{opacity:1;transform:translateX(.6%)}}
     @keyframes ebAiOrbit{to{transform:rotate(360deg)}}
     @media(max-width:850px){.eb-ai-hero{min-height:300px}.eb-ai-hero:after{right:-70px;opacity:.65}}
@@ -885,7 +996,7 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
         key="ai_teacher_chat_width",
         help="Choose a comfortable reading width. Your choice stays selected during this browser session.",
     )
-    chat_width = {"Compact": "620px", "Balanced": "820px", "Wide": "1080px"}[width_choice]
+    chat_width = {"Compact": "760px", "Balanced": "1040px", "Wide": "1280px"}[width_choice]
     st.markdown(
         f"""<style>
         div[data-testid="stChatMessage"], div[data-testid="stChatInput"] {{
@@ -982,6 +1093,20 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                         qualification=spec_query.qualification,
                     ) if spec_query.subject else []
                     evidence = build_specification_context(records, spec_query, catalogue)
+                    learning_engine = _learning_intelligence_engine()
+                    learning_retrieval = learning_engine.retrieve(
+                        question,
+                        subject=context.get("subject"),
+                        level=context.get("level") or context.get("qualification"),
+                        confidence=(
+                            context.get("confidence")
+                            if str(context.get("confidence", "")).isdigit()
+                            else None
+                        ),
+                        top_k=4,
+                    )
+                    learning_context = learning_engine.format_context(learning_retrieval)
+                    _render_learning_map(learning_retrieval)
 
                     if provider is None:
                         exam_terms = (
@@ -1018,10 +1143,19 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                                 subject=context.get("subject"),
                             )
                             if local_lesson.get("status") == "answered":
+                                related_lessons = learning_retrieval.get("lessons", [])[1:4]
+                                related_text = ""
+                                if related_lessons:
+                                    related_text = "\\n\\n**Related lessons to explore**\\n" + "\\n".join(
+                                        f"- {item.get('title', 'Related learning note')}"
+                                        for item in related_lessons
+                                    )
                                 answer = (
-                                    f"### {local_lesson.get('title', 'Learning explanation')}\n\n"
-                                    f"{local_lesson.get('answer', '')}\n\n"
-                                    "_This is a curated local explanation, not a live generated response._"
+                                    f"### {local_lesson.get('title', 'Learning explanation')}\\n\\n"
+                                    f"{local_lesson.get('answer', '')}"
+                                    f"{related_text}\\n\\n"
+                                    "_This is a curated local explanation, not a live generated response. "
+                                    "Related lessons are retrieval matches, not a guarantee of full topic coverage._"
                                 )
                             elif catalogue:
                                 answer = (
@@ -1049,6 +1183,8 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                             subject=context.get("subject"),
                         )
                         grounded_evidence = evidence
+                        if learning_retrieval.get("status") == "grounded":
+                            grounded_evidence = (grounded_evidence + "\n\n" + learning_context).strip()
                         if learning_reference.get("status") == "answered":
                             grounded_evidence += (
                                 "\n\nCURATED EDUBridge LEARNING NOTE (NOT AN OFFICIAL EXAM-BOARD SOURCE):\n"
