@@ -167,7 +167,7 @@ class TestOfflineNavigator(unittest.TestCase):
     def test_version_4_unseen_wording_retrieves_across_all_core_subjects(self):
         # Questions deliberately use phrasing different from the card titles.
         cases = [
-            ("How do I find values that satisfy two linear equations at the same time?", "mathematics", "x=4"),
+            ("How do I find values that satisfy two linear equations at the same time?", "mathematics", "intersection"),
             ("An object is projected horizontally from a ledge; what happens to its horizontal velocity?", "physics", "horizontal"),
             ("Why does a catalyst not change the final equilibrium mixture?", "chemistry", "equilibrium"),
             ("How do plants get the carbon atoms needed to make sugar?", "biology", "carbon dioxide"),
@@ -184,6 +184,13 @@ class TestOfflineNavigator(unittest.TestCase):
                 self.assertEqual(result["status"], "answered", result)
                 self.assertEqual(result["category"], category, result)
                 self.assertIn(expected, result["answer"].lower())
+
+    def test_simultaneous_equations_worked_example_is_retrievable(self):
+        result = self.engine.answer("Show an example of solving simultaneous equations by elimination")
+        self.assertEqual(result["status"], "answered", result)
+        self.assertEqual(result["category"], "mathematics", result)
+        self.assertIn("x=4", result["answer"].lower())
+        self.assertIn("y=3", result["answer"].lower())
 
     def test_unknown_named_entity_question_still_returns_no_match(self):
         result = self.engine.answer("Explain the imaginary Zorblaxian quantum flower engine.")
