@@ -188,13 +188,23 @@ class OfflineNavigator:
             "tell", "explain", "describe", "define", "please", "give", "show",
         }
         query_terms = {
-            token.casefold() for token in re.findall(r"[a-zA-Z]{4,}", retrieval_query)
+            token.casefold() for token in re.findall(r"[a-zA-Z]{3,}", retrieval_query)
             if token.casefold() not in stop_words
         }
+        best_card_text = self.focused_texts[self.cards.index(best_card)]
         best_card_terms = {
-            token.casefold() for token in re.findall(r"[a-zA-Z]{4,}", self.focused_texts[self.cards.index(best_card)])
+            token.casefold() for token in re.findall(r"[a-zA-Z]{3,}", best_card_text)
         }
-        has_lexical_anchor = bool(query_terms & best_card_terms)
+        title_terms = {
+            token.casefold() for token in re.findall(r"[a-zA-Z]{3,}", str(best_card.get("title", "")))
+        }
+        anchor_terms = query_terms & best_card_terms
+        # One exact match is sufficient when it names the lesson itself (e.g. "chemistry").
+        # Otherwise require two independent anchors; generic overlaps such as "capital"
+        # must not turn an unrelated named-entity question into a false answer.
+        has_lexical_anchor = bool(anchor_terms) and (
+            len(anchor_terms) >= 2 or bool(anchor_terms & title_terms)
+        )
 
         exam_specific = any(term in query.casefold() for term in EXAM_TERMS) or bool(
             re.search(r"\b(IGCSE|GCSE|A level|AS level|IBDP|9618|9702|9709|9701)\b", query, re.I)
