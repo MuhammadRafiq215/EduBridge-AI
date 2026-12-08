@@ -45,21 +45,91 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
     """Render a concise, action-first learning navigator."""
     st.markdown("""
     <style>
-    .eb-nav-hero{padding:24px 26px;border-radius:22px;background:linear-gradient(115deg,#14213d,#5148c8 68%,#13a6a4);color:#fff;margin:5px 0 16px}
-    .eb-nav-kicker{font-size:10px;font-weight:850;letter-spacing:1.7px;color:#e1ff8d}
-    .eb-nav-hero h2{color:#fff!important;margin:8px 0 5px;font-size:clamp(25px,3.5vw,36px)!important}
-    .eb-nav-hero p{color:#e8edff;margin:0;font-size:14px}
-    .eb-nav-step{border:1px solid #e5e9f5;border-radius:18px;padding:17px 19px;background:linear-gradient(145deg,#fff,#f7f8ff);margin:8px 0}
-    .eb-nav-step.primary{border-color:#d7d2ff;background:linear-gradient(120deg,#f1efff,#fff 75%)}
+    .eb-nav-hero{
+      position:relative;isolation:isolate;overflow:hidden;min-height:300px;
+      display:flex;align-items:center;padding:clamp(25px,4vw,46px);
+      border-radius:27px;margin:4px 0 19px;color:#fff;
+      background:
+        linear-gradient(105deg,rgba(14,22,54,.96) 0%,rgba(43,47,119,.88) 54%,rgba(19,132,139,.57) 100%),
+        url("https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=2100&q=88") center 48%/cover;
+      border:1px solid rgba(255,255,255,.25);
+      box-shadow:0 25px 64px rgba(35,44,111,.22)
+    }
+    .eb-nav-hero:before{
+      content:"";position:absolute;inset:0;z-index:-1;
+      background:radial-gradient(circle at 84% 20%,rgba(135,240,222,.28),transparent 25%),
+      linear-gradient(120deg,transparent 35%,rgba(255,255,255,.08));
+      animation:ebNavGlow 9s ease-in-out infinite alternate
+    }
+    .eb-nav-hero:after{
+      content:"";position:absolute;z-index:-1;right:8%;top:12%;
+      width:190px;height:190px;border:1px solid rgba(255,255,255,.36);
+      border-radius:50%;box-shadow:0 0 0 23px rgba(255,255,255,.06),0 0 0 48px rgba(255,255,255,.035);
+      animation:ebNavOrbit 32s linear infinite
+    }
+    .eb-nav-copy{max-width:680px;position:relative;z-index:1}
+    .eb-nav-kicker{
+      display:inline-flex;padding:8px 12px;border-radius:999px;
+      border:1px solid rgba(225,255,155,.34);background:rgba(225,255,155,.11);
+      color:#e1ff9b;font-size:10px;font-weight:850;letter-spacing:1.8px
+    }
+    .eb-nav-hero h2{
+      color:#fff!important;margin:17px 0 11px!important;
+      font-size:clamp(34px,4.7vw,54px)!important;line-height:1.04!important;
+      letter-spacing:-.055em!important;max-width:650px;text-wrap:balance
+    }
+    .eb-nav-hero h2 em{font-style:normal;color:#8ce9df}
+    .eb-nav-hero p{color:#e8edff;margin:0;max-width:570px;font-size:14px;line-height:1.75}
+    .eb-nav-chip{
+      display:inline-block;padding:7px 11px;margin:17px 6px 0 0;
+      border:1px solid rgba(255,255,255,.23);border-radius:999px;
+      background:rgba(255,255,255,.12);color:#f8f9ff;font-size:10px;font-weight:750;
+      backdrop-filter:blur(10px)
+    }
+    .eb-nav-step{
+      position:relative;overflow:hidden;border:1px solid #e1e6f4;
+      border-radius:19px;padding:18px 20px;
+      background:linear-gradient(145deg,#fff 0%,#f7f7ff 72%,#effaf9 100%);
+      margin:9px 0;box-shadow:0 8px 24px rgba(36,43,93,.045);
+      transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease
+    }
+    .eb-nav-step:hover{transform:translateY(-3px);border-color:#c9d0fa;box-shadow:0 16px 34px rgba(42,49,120,.10)}
+    .eb-nav-step.primary{
+      border-color:#d8d5ff;
+      background:linear-gradient(112deg,#eeedff 0%,#f5f6ff 48%,#e9faf7 100%);
+      box-shadow:0 12px 30px rgba(82,77,187,.08)
+    }
+    .eb-nav-step.primary:after{
+      content:"";position:absolute;right:-30px;top:-48px;width:150px;height:150px;
+      border-radius:50%;background:radial-gradient(circle,rgba(107,103,232,.14),transparent 70%)
+    }
     .eb-nav-label{font-size:10px;letter-spacing:1.2px;text-transform:uppercase;font-weight:850;color:#6254d9}
     .eb-nav-step h3{font-size:19px!important;margin:7px 0 5px}
-    .eb-nav-step p{font-size:13px;color:#64708a;margin:0}
-    @media(max-width:650px){.eb-nav-hero{padding:21px;border-radius:18px}.eb-nav-step{padding:15px}}
+    .eb-nav-step p{font-size:13px;color:#64708a;margin:0;line-height:1.6}
+    @keyframes ebNavGlow{from{opacity:.55;transform:translateX(-.5%)}to{opacity:1;transform:translateX(.5%)}}
+    @keyframes ebNavOrbit{to{transform:rotate(360deg)}}
+    @media(max-width:760px){.eb-nav-hero{min-height:260px}.eb-nav-hero:after{right:-65px;opacity:.65}}
+    @media(max-width:650px){
+      .eb-nav-hero{min-height:0;padding:25px 20px;border-radius:21px;background-position:center,62% center}
+      .eb-nav-hero h2{font-size:clamp(32px,8.5vw,43px)!important}
+      .eb-nav-step{padding:15px}
+      .eb-nav-chip{margin-top:12px;font-size:9px}
+    }
+    @media(prefers-reduced-motion:reduce){
+      .eb-nav-hero:before,.eb-nav-hero:after{animation:none!important}
+      .eb-nav-step{transition:none!important}
+      .eb-nav-step:hover{transform:none}
+    }
     </style>
     <section class="eb-nav-hero">
-      <div class="eb-nav-kicker">YOUR STUDY COMPASS</div>
-      <h2>Know your next move.</h2>
-      <p>One clear priority. A practical action. Progress you can understand.</p>
+      <div class="eb-nav-copy">
+        <div class="eb-nav-kicker">✦ YOUR PERSONAL STUDY COMPASS</div>
+        <h2>Turn your goals into<br><em>your next great move.</em></h2>
+        <p>A calmer way to choose what to study, build momentum and understand your progress — one practical step at a time.</p>
+        <span class="eb-nav-chip">◎ Personalised direction</span>
+        <span class="eb-nav-chip">✦ Daily study focus</span>
+        <span class="eb-nav-chip">↗ Progress you control</span>
+      </div>
     </section>
     """, unsafe_allow_html=True)
 
