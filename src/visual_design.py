@@ -61,6 +61,20 @@ def apply_visual_identity() -> None:
           min-height:44px; padding:10px 12px !important; border-radius:12px !important;
           font-weight:620 !important; transition:background .16s ease,border-color .16s ease;
         }
+        /* Make the two primary navigation destinations easier to read at a glance. */
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label {
+          min-height: 49px !important;
+          padding: 12px 13px !important;
+        }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label p {
+          font-size: 15.5px !important;
+          line-height: 1.32 !important;
+          font-weight: 680 !important;
+          letter-spacing: .005em;
+        }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked) p {
+          font-weight: 760 !important;
+        }
         section[data-testid="stSidebar"] [data-testid="stRadio"] label:hover {
           background:rgba(255,255,255,.09) !important;
         }
