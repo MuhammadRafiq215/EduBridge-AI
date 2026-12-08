@@ -665,7 +665,61 @@ def apply_visual_identity() -> None:
             background-attachment:scroll,scroll,scroll,scroll,scroll !important;
           }
         }
-</style>
+
+
+        /* Phase 34 — tactile imagery, lively controls and clearer interaction feedback. */
+        .stApp [data-testid="stImage"] { overflow:hidden; border-radius:18px; }
+        .stApp [data-testid="stImage"] img {
+          transition: transform .55s cubic-bezier(.2,.75,.25,1), filter .35s ease;
+          transform: translateZ(0);
+        }
+        .stApp [data-testid="stImage"]:hover img { transform:scale(1.035); filter:saturate(1.08); }
+        .eb-destination-photo,.eb-feature-photo {
+          transition: transform .65s cubic-bezier(.2,.75,.25,1), filter .4s ease, background-position .5s ease;
+        }
+        .eb-destination:hover .eb-destination-photo { transform:scale(1.045); filter:saturate(1.13) contrast(1.025); }
+        .eb-feature-story { transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+        .eb-feature-story:hover { transform:translateY(-3px); border-color:#cbd5ee; box-shadow:0 20px 44px rgba(20,33,61,.10); }
+        .eb-feature-story:hover .eb-feature-photo { background-position:center 44%; filter:saturate(1.08); }
+        .eb-rhythm-step { position:relative; overflow:hidden; }
+        .eb-rhythm-step:after {
+          content:"";position:absolute;left:0;right:100%;bottom:0;height:3px;
+          background:linear-gradient(90deg,#4b5df0,#18aaa3);transition:right .3s ease;
+        }
+        .eb-rhythm-step:hover:after { right:0; }
+        .stApp .stRadio [role="radiogroup"] { gap:9px; }
+        .stApp .stRadio [role="radio"] {
+          border:1px solid #dfe5f1;border-radius:13px;padding:9px 13px;
+          background:rgba(255,255,255,.82);transition:background .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease;
+        }
+        .stApp .stRadio [role="radio"]:hover { transform:translateY(-2px);border-color:#aeb9f3;box-shadow:0 8px 20px rgba(45,60,130,.08); }
+        .stApp .stRadio [role="radio"][aria-checked="true"] {
+          background:linear-gradient(110deg,#eeefff,#e8faf8);border-color:#9ca9f1;
+          box-shadow:inset 0 0 0 1px rgba(70,88,245,.12);
+        }
+        .stApp .stButton button,.stApp .stDownloadButton button,.stApp .stLinkButton a {
+          overflow:hidden;isolation:isolate;
+        }
+        .stApp .stButton button:active,.stApp .stDownloadButton button:active { transform:scale(.985); }
+        .stApp [data-testid="stExpander"] summary { transition:background .18s ease,color .18s ease; }
+        .stApp [data-testid="stExpander"] summary:hover { background:rgba(70,88,245,.045); }
+        .stApp [data-testid="stTab"] { transition:color .18s ease,background .18s ease; }
+        .stApp a { text-underline-offset:3px; }
+        .stApp a:hover { text-decoration-thickness:2px; }
+        @media(max-width:700px) {
+          .stApp .stRadio [role="radiogroup"] { flex-direction:column; align-items:stretch; }
+          .stApp .stRadio [role="radio"] { width:100%; }
+          .eb-feature-story:hover { transform:none; }
+        }
+        @media(prefers-reduced-motion:reduce) {
+          .stApp [data-testid="stImage"] img,.eb-destination-photo,.eb-feature-photo,
+          .eb-feature-story,.eb-rhythm-step:after,.stApp .stRadio [role="radio"] {
+            transition:none!important;animation:none!important;
+          }
+          .stApp [data-testid="stImage"]:hover img,.eb-destination:hover .eb-destination-photo,
+          .eb-feature-story:hover { transform:none!important; }
+        }
+        </style>
         """,
         unsafe_allow_html=True,
     )
