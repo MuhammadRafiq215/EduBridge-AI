@@ -901,108 +901,17 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
     provider_error = st.session_state.pop("ai_provider_configuration_error", None)
     if provider is None:
         if provider_error:
-            st.error(f"AI provider configuration needs attention: {provider_error}")
-        st.info("Study tools are available. Live AI tutoring is not connected yet.")
+            st.caption(f"Provider configuration needs adult review: {provider_error}")
+        st.caption("Offline learning mode · You can still ask questions from the reviewed local learning library.")
         st.markdown("### 📚 Trusted study sources")
-        st.caption("Reviewed examination and qualification records appear here when a close match exists. General learning explanations are available from the local learning library.")
-        offline_question = st.chat_input("Search reviewed exam and qualification information...", max_chars=4000)
-        if offline_question:
-            st.session_state.ai_teacher_messages.append({"role": "user", "content": offline_question})
-            with st.chat_message("user"):
-                st.markdown(offline_question)
-            with st.chat_message("assistant"):
-                with st.spinner("Searching reviewed EduBridge records..."):
-                    try:
-                        offline_query = SpecificationQuery(
-                            question=offline_question,
-                            jurisdiction=context.get("country"),
-                            qualification=context.get("qualification"),
-                            awarding_body=context.get("board"),
-                            subject=context.get("subject"),
-                            exam_year=context.get("exam_year"),
-                            exam_series=context.get("exam_series"),
-                        )
-                        offline_records = retrieve_specifications(offline_query)
-                        offline_catalogue = find_subject_catalogue(
-                            offline_query.subject or "",
-                            jurisdiction=offline_query.jurisdiction,
-                            qualification=offline_query.qualification,
-                        ) if offline_query.subject else []
-                        exam_terms = (
-                            "syllabus", "specification", "exam board", "awarding body",
-                            "grade threshold", "paper 1", "paper 2", "paper 3", "paper 4",
-                            "examination session", "qualification code", "exam year",
-                        )
-                        exam_specific_question = any(term in offline_question.casefold() for term in exam_terms)
-                        if offline_records and exam_specific_question:
-                            reply_lines = [
-                                "**Offline source search results**",
-                                "",
-                                "These are retrieved records, not AI-generated teaching. Check that the jurisdiction, qualification, subject and examination session match your question.",
-                            ]
-                            for record in offline_records:
-                                reply_lines.extend([
-                                    "",
-                                    f"**{record.get('title', 'Official source')}**",
-                                    f"{record.get('publisher', record.get('system', 'Publisher not recorded'))} · {record.get('jurisdiction', 'Jurisdiction not recorded')} · {record.get('qualification', 'Qualification not recorded')}",
-                                    f"Status: `{record.get('status', 'not recorded')}` · Reviewed: {record.get('reviewed_on', 'date not recorded')}",
-                                ])
-                                notes = record.get("matched_notes", record.get("verified_notes", []))
-                                if notes:
-                                    reply_lines.extend(["", "Reviewed notes:"] + [f"- {note}" for note in notes])
-                                reply_lines.extend([
-                                    "",
-                                    f"Limits: {record.get('limits', 'Check the exact official document before relying on this information.')}",
-                                    f"[Open official source]({record.get('source_url', '')})",
-                                ])
-                            answer = "\n".join(reply_lines)
-                        else:
-                            local_lesson = _offline_navigator_engine().answer(
-                                offline_question,
-                                jurisdiction=context.get("country"),
-                                qualification=context.get("qualification"),
-                                subject=context.get("subject"),
-                            )
-                            if local_lesson.get("status") == "answered":
-                                answer = (
-                                    f"**{local_lesson.get('title', 'Learning explanation')}**\n\n"
-                                    f"{local_lesson.get('answer', '')}\n\n"
-                                    "_This is a curated local explanation, not an exam-board ruling or a live generated response._"
-                                )
-                            elif offline_catalogue:
-                                answer = (
-                                    "**A subject catalogue mention was found, but no reviewed specification matched.**\n\n"
-                                    + "\n".join(
-                                        f"- {item.get('system')} · {item.get('qualification')} · {item.get('status')} — {item.get('note')}"
-                                        for item in offline_catalogue
-                                    )
-                                    + "\n\nA catalogue entry is not a full syllabus or proof of current assessment rules."
-                                )
-                            else:
-                                answer = (
-                                    "No matching reviewed exam source or sufficiently close local learning explanation was found. "
-                                    "Try adding a subject or key concept. Exam-specific requirements should always be checked against the awarding body's current official documents."
-                                )
-                        st.markdown(answer)
-                        st.session_state.ai_teacher_messages.append({"role": "assistant", "content": answer})
-                        if persist_history and supabase and user_id:
-                            try:
-                                save_chat_history(supabase, user_id, st.session_state.ai_teacher_messages)
-                            except Exception:
-                                st.warning("The source results were shown, but chat history could not be saved.")
-                    except (RuntimeError, ValueError, OSError, KeyError) as exc:
-                        st.error(f"Offline source search could not be completed: {exc}")
-            # Keep the newly rendered user/assistant turn in place; a second rerun can
-            # jump the viewport and make the answer feel detached from its question.
-        st.caption("Keep passwords, identity numbers and private records out of learning questions. Check important examination requirements against the relevant official source.")
-        return
-
-    is_local = isinstance(provider, LocalModelProvider)
-    st.success(f"AI runtime connected: {getattr(provider, 'provider_name', 'Configured AI provider')} · {provider.model}")
-    if is_local:
-        st.caption("Local mode: prompts are sent to the model server on this same machine. A cloud deployment would need a separately configured hosted runtime.")
+        st.caption("Reviewed examination and qualification records are shown when your question explicitly asks about exam requirements. General learning questions use the local lesson library.")
     else:
-        st.caption("Hosted mode: the latest 12 conversation messages and any enabled screenshot are sent to the configured provider. Review that provider's privacy and retention terms.")
+        is_local = isinstance(provider, LocalModelProvider)
+        st.success(f"AI runtime configured: {getattr(provider, 'provider_name', 'Configured AI provider')} · {provider.model}")
+        if is_local:
+            st.caption("Local mode: prompts are sent to a model server on this same computer.")
+        else:
+            st.caption("Supervised hosted mode: recent conversation text is sent to the configured provider. Review its privacy and retention terms.")
 
     prompt_cols = st.columns(3)
     subject_hint = context.get("subject") or "my subject"
