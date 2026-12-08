@@ -9374,7 +9374,10 @@
       "category": "chemistry",
       "questions": [
         "Explain Le Chateliers principle",
-        "How does pressure affect equilibrium"
+        "How does pressure affect equilibrium",
+        "Explain Le Chatelier principle",
+        "Why does an equilibrium system shift when conditions change?",
+        "How does Le Chatelier's principle predict the effect of changing pressure?"
       ],
       "keywords": [
         "equilibrium",
@@ -9382,7 +9385,10 @@
         "concentration",
         "pressure",
         "temperature",
-        "catalyst"
+        "catalyst",
+        "le chatelier principle",
+        "equilibrium shift",
+        "pressure change"
       ],
       "answer": "At dynamic equilibrium in a closed system, forward and reverse reaction rates are equal and concentrations remain constant. Le Chatelier's principle predicts that a system responds to a change in conditions in a way that opposes that change. Increasing concentration favours the side that uses up the added species. Pressure changes matter for gaseous equilibria when the sides have different total gas moles. Temperature favours the endothermic direction when increased. A catalyst changes the rate of reaching equilibrium, not the equilibrium position."
     },
