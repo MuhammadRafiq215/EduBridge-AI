@@ -1,29 +1,47 @@
+import unittest
+
 from src.offline_navigator import OfflineNavigator
 
 
-def test_offline_navigator_trains_its_local_intent_classifier():
-    engine = OfflineNavigator()
-    metadata = engine.metadata
-    assert metadata["runtime"] == "local_only"
-    assert metadata["knowledge_cards"] >= 20
-    assert metadata["training_examples"] >= 25
-    assert metadata["intent_categories"] >= 5
+class TestOfflineNavigator(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.engine = OfflineNavigator()
+
+    def test_trains_a_broader_local_knowledge_library(self):
+        metadata = self.engine.metadata
+        self.assertEqual(metadata["runtime"], "local_only")
+        self.assertGreaterEqual(metadata["knowledge_cards"], 75)
+        self.assertGreaterEqual(metadata["training_examples"], 250)
+        self.assertGreaterEqual(metadata["intent_categories"], 10)
+        self.assertGreaterEqual(len(metadata["knowledge_categories"]), 12)
+
+    def test_answers_supported_questions_across_subjects(self):
+        cases = [
+            ("Can you explain recursion in simple words?", "computer_science"),
+            ("Explain Newton's laws of motion", "physics"),
+            ("How does photosynthesis work in plants?", "biology"),
+            ("How do I balance a chemical equation?", "chemistry"),
+            ("What is a quadratic equation?", "mathematics"),
+            ("What is overfitting in machine learning?", "data_science"),
+            ("How can I evaluate a reliable source?", "research_skills"),
+        ]
+        for question, category in cases:
+            with self.subTest(question=question):
+                result = self.engine.answer(question)
+                self.assertEqual(result["status"], "answered", result)
+                self.assertEqual(result["category"], category, result)
+                self.assertEqual(result["runtime"], "local_only")
+
+    def test_does_not_invent_answers_for_unknown_questions(self):
+        result = self.engine.answer("What is the capital of a fictional planet called Zorblax?")
+        self.assertEqual(result["status"], "no_match")
+        self.assertIn("won't guess", result["answer"].lower())
+
+    def test_rejects_empty_and_oversized_questions(self):
+        self.assertEqual(self.engine.answer("  ")["status"], "needs_question")
+        self.assertEqual(self.engine.answer("x" * 801)["status"], "too_long")
 
 
-def test_offline_navigator_answers_a_supported_computer_science_question():
-    result = OfflineNavigator().answer("Can you explain recursion in simple words?")
-    assert result["status"] == "answered"
-    assert "base case" in result["answer"].lower()
-    assert result["runtime"] == "local_only"
-
-
-def test_offline_navigator_does_not_invent_answers_for_unknown_questions():
-    result = OfflineNavigator().answer("What is the capital of a fictional planet called Zorblax?")
-    assert result["status"] == "no_match"
-    assert "won't guess" in result["answer"].lower()
-
-
-def test_offline_navigator_rejects_empty_and_oversized_questions():
-    engine = OfflineNavigator()
-    assert engine.answer("  ")["status"] == "needs_question"
-    assert engine.answer("x" * 801)["status"] == "too_long"
+if __name__ == "__main__":
+    unittest.main()

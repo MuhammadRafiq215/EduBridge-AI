@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "dataset_name": "EduBridge Offline Learning Library",
-  "dataset_version": "1.0.0",
-  "description": "A small, curated starter library for learning strategies, study planning, computer-science foundations and career exploration. It is not a complete curriculum or a substitute for official specifications.",
+  "dataset_version": "2.0.0",
+  "description": "Expanded original, curated learning library spanning study skills, mathematics, physics, chemistry, biology, computer science, data science, research, English, digital literacy and career exploration. General explanations are not a substitute for current official specifications or expert advice.",
   "training_examples": [
     [
       "Help me make a realistic study timetable",
@@ -123,6 +123,942 @@
     [
       "How do I choose a small portfolio project",
       "career_exploration"
+    ],
+    [
+      "What is an algebraic expression",
+      "mathematics"
+    ],
+    [
+      "Can you explain an algebraic expression",
+      "mathematics"
+    ],
+    [
+      "Explain variables and constants",
+      "mathematics"
+    ],
+    [
+      "How do I simplify an expression",
+      "mathematics"
+    ],
+    [
+      "Show me how to simplify an expression",
+      "mathematics"
+    ],
+    [
+      "How do I solve a linear equation",
+      "mathematics"
+    ],
+    [
+      "Show me how to solve a linear equation",
+      "mathematics"
+    ],
+    [
+      "Explain inverse operations",
+      "mathematics"
+    ],
+    [
+      "Solve equations with x",
+      "mathematics"
+    ],
+    [
+      "What is a function in maths",
+      "mathematics"
+    ],
+    [
+      "Can you explain a function in maths",
+      "mathematics"
+    ],
+    [
+      "Explain f of x",
+      "mathematics"
+    ],
+    [
+      "What is domain and range",
+      "mathematics"
+    ],
+    [
+      "Can you explain domain and range",
+      "mathematics"
+    ],
+    [
+      "What is a quadratic equation",
+      "mathematics"
+    ],
+    [
+      "Can you explain a quadratic equation",
+      "mathematics"
+    ],
+    [
+      "Explain factorising quadratics",
+      "mathematics"
+    ],
+    [
+      "How do I solve x squared equations",
+      "mathematics"
+    ],
+    [
+      "Show me how to solve x squared equations",
+      "mathematics"
+    ],
+    [
+      "Explain sine cosine tangent",
+      "mathematics"
+    ],
+    [
+      "How do SOH CAH TOA work",
+      "mathematics"
+    ],
+    [
+      "Which trig ratio should I use",
+      "mathematics"
+    ],
+    [
+      "What is probability",
+      "mathematics"
+    ],
+    [
+      "Can you explain probability",
+      "mathematics"
+    ],
+    [
+      "How do I calculate chance",
+      "mathematics"
+    ],
+    [
+      "Show me how to calculate chance",
+      "mathematics"
+    ],
+    [
+      "Explain independent events",
+      "mathematics"
+    ],
+    [
+      "Explain mean median mode",
+      "mathematics"
+    ],
+    [
+      "How do I find the average",
+      "mathematics"
+    ],
+    [
+      "Show me how to find the average",
+      "mathematics"
+    ],
+    [
+      "What is range in statistics",
+      "mathematics"
+    ],
+    [
+      "Can you explain range in statistics",
+      "mathematics"
+    ],
+    [
+      "Difference between speed and velocity",
+      "physics"
+    ],
+    [
+      "What is acceleration",
+      "physics"
+    ],
+    [
+      "Can you explain acceleration",
+      "physics"
+    ],
+    [
+      "Explain distance time graph",
+      "physics"
+    ],
+    [
+      "Explain Newton laws",
+      "physics"
+    ],
+    [
+      "What is resultant force",
+      "physics"
+    ],
+    [
+      "Can you explain resultant force",
+      "physics"
+    ],
+    [
+      "Why does an object accelerate",
+      "physics"
+    ],
+    [
+      "What are energy stores",
+      "physics"
+    ],
+    [
+      "Explain conservation of energy",
+      "physics"
+    ],
+    [
+      "What is efficiency",
+      "physics"
+    ],
+    [
+      "Can you explain efficiency",
+      "physics"
+    ],
+    [
+      "Difference between current and voltage",
+      "physics"
+    ],
+    [
+      "Explain resistance",
+      "physics"
+    ],
+    [
+      "What is Ohms law",
+      "physics"
+    ],
+    [
+      "Can you explain Ohms law",
+      "physics"
+    ],
+    [
+      "Explain wavelength frequency amplitude",
+      "physics"
+    ],
+    [
+      "What is a transverse wave",
+      "physics"
+    ],
+    [
+      "Can you explain a transverse wave",
+      "physics"
+    ],
+    [
+      "Difference between longitudinal and transverse waves",
+      "physics"
+    ],
+    [
+      "Why does circular motion need centripetal force",
+      "physics"
+    ],
+    [
+      "Explain centripetal acceleration",
+      "physics"
+    ],
+    [
+      "What keeps an object moving in a circle",
+      "physics"
+    ],
+    [
+      "Explain protons neutrons electrons",
+      "chemistry"
+    ],
+    [
+      "What is atomic number and mass number",
+      "chemistry"
+    ],
+    [
+      "Can you explain atomic number and mass number",
+      "chemistry"
+    ],
+    [
+      "How do isotopes work",
+      "chemistry"
+    ],
+    [
+      "Explain types of chemical bonding",
+      "chemistry"
+    ],
+    [
+      "Difference between ionic and covalent",
+      "chemistry"
+    ],
+    [
+      "What is metallic bonding",
+      "chemistry"
+    ],
+    [
+      "Can you explain metallic bonding",
+      "chemistry"
+    ],
+    [
+      "How do I balance chemical equations",
+      "chemistry"
+    ],
+    [
+      "Show me how to balance chemical equations",
+      "chemistry"
+    ],
+    [
+      "Why must atoms be conserved",
+      "chemistry"
+    ],
+    [
+      "Explain reactants and products",
+      "chemistry"
+    ],
+    [
+      "What is an acid and a base",
+      "chemistry"
+    ],
+    [
+      "Can you explain an acid and a base",
+      "chemistry"
+    ],
+    [
+      "Explain pH scale",
+      "chemistry"
+    ],
+    [
+      "What is neutralisation",
+      "chemistry"
+    ],
+    [
+      "Can you explain neutralisation",
+      "chemistry"
+    ],
+    [
+      "What is a mole in chemistry",
+      "chemistry"
+    ],
+    [
+      "Can you explain a mole in chemistry",
+      "chemistry"
+    ],
+    [
+      "How do I calculate moles",
+      "chemistry"
+    ],
+    [
+      "Show me how to calculate moles",
+      "chemistry"
+    ],
+    [
+      "Explain molar mass",
+      "chemistry"
+    ],
+    [
+      "Explain cell organelles",
+      "biology"
+    ],
+    [
+      "Difference between plant and animal cells",
+      "biology"
+    ],
+    [
+      "What does mitochondria do",
+      "biology"
+    ],
+    [
+      "What is DNA",
+      "biology"
+    ],
+    [
+      "Can you explain DNA",
+      "biology"
+    ],
+    [
+      "Difference between gene and chromosome",
+      "biology"
+    ],
+    [
+      "How does DNA store information",
+      "biology"
+    ],
+    [
+      "Explain photosynthesis simply",
+      "biology"
+    ],
+    [
+      "What do plants need for photosynthesis",
+      "biology"
+    ],
+    [
+      "Where does photosynthesis happen",
+      "biology"
+    ],
+    [
+      "What is cellular respiration",
+      "biology"
+    ],
+    [
+      "Can you explain cellular respiration",
+      "biology"
+    ],
+    [
+      "Difference between aerobic and anaerobic respiration",
+      "biology"
+    ],
+    [
+      "Why do cells need respiration",
+      "biology"
+    ],
+    [
+      "Explain food chains and food webs",
+      "biology"
+    ],
+    [
+      "What is an ecosystem",
+      "biology"
+    ],
+    [
+      "Can you explain an ecosystem",
+      "biology"
+    ],
+    [
+      "What are producers and consumers",
+      "biology"
+    ],
+    [
+      "How do I write an algorithm",
+      "computer_science"
+    ],
+    [
+      "Show me how to write an algorithm",
+      "computer_science"
+    ],
+    [
+      "Explain pseudocode",
+      "computer_science"
+    ],
+    [
+      "How do I trace code",
+      "computer_science"
+    ],
+    [
+      "Show me how to trace code",
+      "computer_science"
+    ],
+    [
+      "What are data types",
+      "computer_science"
+    ],
+    [
+      "Difference between integer and float",
+      "computer_science"
+    ],
+    [
+      "What is a variable",
+      "computer_science"
+    ],
+    [
+      "Can you explain a variable",
+      "computer_science"
+    ],
+    [
+      "Explain for loops and while loops",
+      "computer_science"
+    ],
+    [
+      "What is iteration in programming",
+      "computer_science"
+    ],
+    [
+      "Can you explain iteration in programming",
+      "computer_science"
+    ],
+    [
+      "When should I use a loop",
+      "computer_science"
+    ],
+    [
+      "What is an array",
+      "computer_science"
+    ],
+    [
+      "Can you explain an array",
+      "computer_science"
+    ],
+    [
+      "Difference between list and array",
+      "computer_science"
+    ],
+    [
+      "How do indexes work",
+      "computer_science"
+    ],
+    [
+      "What is a function in programming",
+      "computer_science"
+    ],
+    [
+      "Can you explain a function in programming",
+      "computer_science"
+    ],
+    [
+      "Explain parameters and return values",
+      "computer_science"
+    ],
+    [
+      "Why use functions",
+      "computer_science"
+    ],
+    [
+      "How do I debug Python code",
+      "computer_science"
+    ],
+    [
+      "Show me how to debug Python code",
+      "computer_science"
+    ],
+    [
+      "Why is my program not working",
+      "computer_science"
+    ],
+    [
+      "Explain syntax runtime logic errors",
+      "computer_science"
+    ],
+    [
+      "What is object oriented programming",
+      "computer_science"
+    ],
+    [
+      "Can you explain object oriented programming",
+      "computer_science"
+    ],
+    [
+      "Explain classes and objects",
+      "computer_science"
+    ],
+    [
+      "What are attributes and methods",
+      "computer_science"
+    ],
+    [
+      "What is a database table",
+      "computer_science"
+    ],
+    [
+      "Can you explain a database table",
+      "computer_science"
+    ],
+    [
+      "Explain primary and foreign keys",
+      "computer_science"
+    ],
+    [
+      "How does SQL work",
+      "computer_science"
+    ],
+    [
+      "What is Big O notation",
+      "computer_science"
+    ],
+    [
+      "Can you explain Big O notation",
+      "computer_science"
+    ],
+    [
+      "Explain time complexity",
+      "computer_science"
+    ],
+    [
+      "Why is nested loop slower",
+      "computer_science"
+    ],
+    [
+      "How do I clean a dataset",
+      "data_science"
+    ],
+    [
+      "Show me how to clean a dataset",
+      "data_science"
+    ],
+    [
+      "What are missing values",
+      "data_science"
+    ],
+    [
+      "How do I remove duplicates",
+      "data_science"
+    ],
+    [
+      "Show me how to remove duplicates",
+      "data_science"
+    ],
+    [
+      "Which chart should I use",
+      "data_science"
+    ],
+    [
+      "How do I visualise data",
+      "data_science"
+    ],
+    [
+      "Show me how to visualise data",
+      "data_science"
+    ],
+    [
+      "Difference between bar and line chart",
+      "data_science"
+    ],
+    [
+      "What is overfitting",
+      "data_science"
+    ],
+    [
+      "Can you explain overfitting",
+      "data_science"
+    ],
+    [
+      "Why does a model perform well on training data but badly on test data",
+      "data_science"
+    ],
+    [
+      "Explain underfitting",
+      "data_science"
+    ],
+    [
+      "Difference between classification and regression",
+      "data_science"
+    ],
+    [
+      "What is a machine learning target",
+      "data_science"
+    ],
+    [
+      "Can you explain a machine learning target",
+      "data_science"
+    ],
+    [
+      "Which ML task predicts categories",
+      "data_science"
+    ],
+    [
+      "How do I write a research question",
+      "research_skills"
+    ],
+    [
+      "Show me how to write a research question",
+      "research_skills"
+    ],
+    [
+      "What makes a good research topic",
+      "research_skills"
+    ],
+    [
+      "Help me narrow my research",
+      "research_skills"
+    ],
+    [
+      "How do I know if a website is reliable",
+      "research_skills"
+    ],
+    [
+      "Show me how to know if a website is reliable",
+      "research_skills"
+    ],
+    [
+      "How do I evaluate sources",
+      "research_skills"
+    ],
+    [
+      "Show me how to evaluate sources",
+      "research_skills"
+    ],
+    [
+      "What makes evidence credible",
+      "research_skills"
+    ],
+    [
+      "How do I write a good paragraph",
+      "english_language"
+    ],
+    [
+      "Show me how to write a good paragraph",
+      "english_language"
+    ],
+    [
+      "Explain topic sentence evidence explanation",
+      "english_language"
+    ],
+    [
+      "How can I improve essay structure",
+      "english_language"
+    ],
+    [
+      "How can I understand a difficult passage",
+      "english_language"
+    ],
+    [
+      "How do I improve reading comprehension",
+      "english_language"
+    ],
+    [
+      "Show me how to improve reading comprehension",
+      "english_language"
+    ],
+    [
+      "What should I do when I do not understand a text",
+      "english_language"
+    ],
+    [
+      "How do I analyse my exam mistakes",
+      "exam_revision"
+    ],
+    [
+      "Show me how to analyse my exam mistakes",
+      "exam_revision"
+    ],
+    [
+      "What should I do after a past paper",
+      "exam_revision"
+    ],
+    [
+      "How can I stop repeating errors",
+      "exam_revision"
+    ],
+    [
+      "How do I stop procrastinating",
+      "study_planning"
+    ],
+    [
+      "Show me how to stop procrastinating",
+      "study_planning"
+    ],
+    [
+      "I cannot start studying",
+      "study_planning"
+    ],
+    [
+      "How can I focus on one task",
+      "study_planning"
+    ],
+    [
+      "How do I test myself while studying",
+      "active_learning"
+    ],
+    [
+      "Show me how to test myself while studying",
+      "active_learning"
+    ],
+    [
+      "What is retrieval practice",
+      "active_learning"
+    ],
+    [
+      "Can you explain retrieval practice",
+      "active_learning"
+    ],
+    [
+      "Should I reread or do questions",
+      "active_learning"
+    ],
+    [
+      "What careers can I explore in computer science",
+      "career_exploration"
+    ],
+    [
+      "Difference between software engineer and data scientist",
+      "career_exploration"
+    ],
+    [
+      "What jobs use AI",
+      "career_exploration"
+    ],
+    [
+      "What project should I build for my portfolio",
+      "career_exploration"
+    ],
+    [
+      "How do I choose a beginner coding project",
+      "career_exploration"
+    ],
+    [
+      "Show me how to choose a beginner coding project",
+      "career_exploration"
+    ],
+    [
+      "How can I show my skills",
+      "career_exploration"
+    ],
+    [
+      "How do I stay safe online",
+      "digital_literacy"
+    ],
+    [
+      "Show me how to stay safe online",
+      "digital_literacy"
+    ],
+    [
+      "What personal information should I not share",
+      "digital_literacy"
+    ],
+    [
+      "Explain strong passwords and privacy",
+      "digital_literacy"
+    ],
+    [
+      "How should students use AI for learning",
+      "digital_literacy"
+    ],
+    [
+      "Can AI make mistakes",
+      "digital_literacy"
+    ],
+    [
+      "How do I check an AI answer",
+      "digital_literacy"
+    ],
+    [
+      "Show me how to check an AI answer",
+      "digital_literacy"
+    ],
+    [
+      "How do I set a learning goal",
+      "study_planning"
+    ],
+    [
+      "Show me how to set a learning goal",
+      "study_planning"
+    ],
+    [
+      "What is a SMART goal for studying",
+      "study_planning"
+    ],
+    [
+      "Can you explain a SMART goal for studying",
+      "study_planning"
+    ],
+    [
+      "How can I track progress",
+      "study_planning"
+    ],
+    [
+      "How do I compare university degrees",
+      "career_exploration"
+    ],
+    [
+      "Show me how to compare university degrees",
+      "career_exploration"
+    ],
+    [
+      "What should I check before choosing a university",
+      "career_exploration"
+    ],
+    [
+      "How do I research a degree programme",
+      "career_exploration"
+    ],
+    [
+      "Show me how to research a degree programme",
+      "career_exploration"
+    ],
+    [
+      "Why are units important in physics",
+      "physics"
+    ],
+    [
+      "How do I convert units",
+      "physics"
+    ],
+    [
+      "Show me how to convert units",
+      "physics"
+    ],
+    [
+      "What is dimensional analysis",
+      "physics"
+    ],
+    [
+      "Can you explain dimensional analysis",
+      "physics"
+    ],
+    [
+      "How is the periodic table organised",
+      "chemistry"
+    ],
+    [
+      "What are groups and periods",
+      "chemistry"
+    ],
+    [
+      "Why do elements in a group behave similarly",
+      "chemistry"
+    ],
+    [
+      "Explain natural selection",
+      "biology"
+    ],
+    [
+      "How does evolution happen",
+      "biology"
+    ],
+    [
+      "What is adaptation",
+      "biology"
+    ],
+    [
+      "Can you explain adaptation",
+      "biology"
+    ],
+    [
+      "How do I find gradient",
+      "mathematics"
+    ],
+    [
+      "Show me how to find gradient",
+      "mathematics"
+    ],
+    [
+      "What does a graph gradient mean",
+      "mathematics"
+    ],
+    [
+      "How do I interpret a graph",
+      "mathematics"
+    ],
+    [
+      "Show me how to interpret a graph",
+      "mathematics"
+    ],
+    [
+      "How do I test my program",
+      "computer_science"
+    ],
+    [
+      "Show me how to test my program",
+      "computer_science"
+    ],
+    [
+      "What are boundary test cases",
+      "computer_science"
+    ],
+    [
+      "Why use unit tests",
+      "computer_science"
+    ],
+    [
+      "What is bias in a dataset",
+      "data_science"
+    ],
+    [
+      "Can you explain bias in a dataset",
+      "data_science"
+    ],
+    [
+      "Why does data privacy matter",
+      "data_science"
+    ],
+    [
+      "Explain ethical data science",
+      "data_science"
+    ],
+    [
+      "How do I make a mind map",
+      "active_learning"
+    ],
+    [
+      "Show me how to make a mind map",
+      "active_learning"
+    ],
+    [
+      "How can I connect topics",
+      "active_learning"
+    ],
+    [
+      "What is concept mapping",
+      "active_learning"
+    ],
+    [
+      "Can you explain concept mapping",
+      "active_learning"
     ]
   ],
   "knowledge_cards": [
@@ -555,6 +1491,1208 @@
         "learn by doing"
       ],
       "answer": "After learning a core idea, use it in a small project that has a clear purpose. Start with a simple version, write down what it should do, and test it with normal and unusual inputs. When you meet a gap in your knowledge, study that specific concept and return to the project. Keep the scope small enough to finish. Explain what works, what does not yet work, and what you would improve next."
+    },
+    {
+      "id": "math-algebra",
+      "title": "Understand algebraic expressions",
+      "category": "mathematics",
+      "questions": [
+        "What is an algebraic expression",
+        "Explain variables and constants",
+        "How do I simplify an expression"
+      ],
+      "keywords": [
+        "algebra",
+        "variables",
+        "constants",
+        "coefficients",
+        "terms"
+      ],
+      "answer": "An algebraic expression combines numbers, variables and operations. In 3x + 5, x is the variable, 3 is its coefficient and 5 is a constant. To simplify an expression, collect like terms: terms with the same variable part and powers. For example, 4x + 2x - 3 becomes 6x - 3. You can add or subtract like terms, but unlike terms such as 3x and 3y cannot be combined. Always apply brackets and operation rules carefully.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "math-equations",
+      "title": "Solve a linear equation step by step",
+      "category": "mathematics",
+      "questions": [
+        "How do I solve a linear equation",
+        "Explain inverse operations",
+        "Solve equations with x"
+      ],
+      "keywords": [
+        "linear equation",
+        "isolate variable",
+        "inverse operations",
+        "balance"
+      ],
+      "answer": "A linear equation says two expressions are equal. The goal is to isolate the unknown while keeping both sides balanced. Use inverse operations in reverse order: undo addition with subtraction, multiplication with division, and so on. For 3x + 5 = 20, subtract 5 from both sides to get 3x = 15, then divide both sides by 3 to get x = 5. Substitute the result into the original equation to check it.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "math-functions",
+      "title": "Understand functions and function notation",
+      "category": "mathematics",
+      "questions": [
+        "What is a function in maths",
+        "Explain f of x",
+        "What is domain and range"
+      ],
+      "keywords": [
+        "functions",
+        "f(x)",
+        "input",
+        "output",
+        "domain",
+        "range"
+      ],
+      "answer": "A function is a rule that assigns exactly one output to each allowed input. The notation f(x) means the output of function f when its input is x. If f(x) = 2x + 1, then f(3) = 7. The domain is the set of allowed inputs; the range is the set of outputs produced. A relation that gives two different outputs for the same input is not a function.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "math-quadratics",
+      "title": "Understand quadratic equations",
+      "category": "mathematics",
+      "questions": [
+        "What is a quadratic equation",
+        "Explain factorising quadratics",
+        "How do I solve x squared equations"
+      ],
+      "keywords": [
+        "quadratic",
+        "parabola",
+        "factorisation",
+        "roots",
+        "discriminant"
+      ],
+      "answer": "A quadratic equation has highest power x squared and can be written ax² + bx + c = 0, where a is not zero. Its graph is a parabola. Depending on the equation, you may solve it by factorising, completing the square or using the quadratic formula. After solving, substitute each root into the original equation. The discriminant b² - 4ac indicates whether there are two distinct real roots, one repeated real root or no real roots.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "math-trigonometry",
+      "title": "Use basic trigonometric ratios",
+      "category": "mathematics",
+      "questions": [
+        "Explain sine cosine tangent",
+        "How do SOH CAH TOA work",
+        "Which trig ratio should I use"
+      ],
+      "keywords": [
+        "trigonometry",
+        "sine",
+        "cosine",
+        "tangent",
+        "right triangle",
+        "SOHCAHTOA"
+      ],
+      "answer": "For a right-angled triangle, choose an angle other than the right angle and identify the opposite, adjacent and hypotenuse sides. The ratios are sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse and tan θ = opposite/adjacent. SOH-CAH-TOA is a memory aid. Sketch and label the triangle first, choose the ratio containing the known and required sides, then rearrange carefully. Check whether your calculator is in degrees or radians as required.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "math-probability",
+      "title": "Understand probability",
+      "category": "mathematics",
+      "questions": [
+        "What is probability",
+        "How do I calculate chance",
+        "Explain independent events"
+      ],
+      "keywords": [
+        "probability",
+        "outcomes",
+        "sample space",
+        "independent",
+        "mutually exclusive"
+      ],
+      "answer": "Probability measures how likely an event is, from 0 (impossible) to 1 (certain). For equally likely outcomes, probability = favourable outcomes divided by total possible outcomes. The complement of an event has probability 1 - P(event). For independent events, the occurrence of one does not change the probability of the other, so the probability of both is the product of their probabilities. Mutually exclusive events cannot happen together, so their probabilities add when finding the chance of either.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "math-statistics",
+      "title": "Understand mean median mode and range",
+      "category": "mathematics",
+      "questions": [
+        "Explain mean median mode",
+        "How do I find the average",
+        "What is range in statistics"
+      ],
+      "keywords": [
+        "mean",
+        "median",
+        "mode",
+        "range",
+        "average",
+        "statistics"
+      ],
+      "answer": "The mean is the sum of all values divided by the number of values. The median is the middle value after sorting the data; with an even number of values, average the two middle values. The mode is the most frequent value. The range is the maximum minus the minimum. The mean is affected by extreme values, while the median is often more representative for skewed data.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "physics-motion",
+      "title": "Understand speed velocity and acceleration",
+      "category": "physics",
+      "questions": [
+        "Difference between speed and velocity",
+        "What is acceleration",
+        "Explain distance time graph"
+      ],
+      "keywords": [
+        "motion",
+        "speed",
+        "velocity",
+        "acceleration",
+        "displacement",
+        "distance time graph"
+      ],
+      "answer": "Speed is distance travelled per unit time and has magnitude only. Velocity is displacement per unit time and includes direction. Acceleration is the rate of change of velocity. On a distance-time graph, the gradient represents speed; on a displacement-time graph, the gradient represents velocity. A steeper gradient means a greater rate. Always use consistent units and distinguish distance from displacement.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "physics-forces",
+      "title": "Understand Newton's laws of motion",
+      "category": "physics",
+      "questions": [
+        "Explain Newton laws",
+        "What is resultant force",
+        "Why does an object accelerate"
+      ],
+      "keywords": [
+        "Newton",
+        "force",
+        "inertia",
+        "resultant",
+        "mass",
+        "acceleration"
+      ],
+      "answer": "Newton's first law says an object remains at rest or moves at constant velocity unless acted on by a resultant external force. The second law links resultant force, mass and acceleration: F = ma for constant mass. The third law says interacting objects exert equal and opposite forces on each other; these forces act on different objects. Draw a free-body diagram and include only forces acting on the object being analysed.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "physics-energy",
+      "title": "Understand energy stores and transfers",
+      "category": "physics",
+      "questions": [
+        "What are energy stores",
+        "Explain conservation of energy",
+        "What is efficiency"
+      ],
+      "keywords": [
+        "energy",
+        "kinetic",
+        "gravitational potential",
+        "thermal",
+        "conservation",
+        "efficiency"
+      ],
+      "answer": "Energy can be stored in chemical, kinetic, gravitational potential, elastic, thermal, magnetic, electrostatic and nuclear stores. Transfers occur mechanically, electrically, by heating or by radiation. Conservation of energy means the total amount is not created or destroyed, although it may spread into less useful stores. Efficiency = useful energy transferred divided by total energy supplied, multiplied by 100 percent. State the system and identify the useful output before calculating.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "physics-electricity",
+      "title": "Understand current voltage and resistance",
+      "category": "physics",
+      "questions": [
+        "Difference between current and voltage",
+        "Explain resistance",
+        "What is Ohms law"
+      ],
+      "keywords": [
+        "current",
+        "voltage",
+        "potential difference",
+        "resistance",
+        "Ohm's law",
+        "circuit"
+      ],
+      "answer": "Current is the rate of flow of electric charge, measured in amperes. Potential difference is energy transferred per unit charge, measured in volts. Resistance describes how strongly a component opposes current, measured in ohms. For an ohmic conductor at constant temperature, V = IR. In a series circuit, current is the same through each component and potential differences add. In parallel branches, potential difference is the same across each branch.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "physics-waves",
+      "title": "Understand wave properties",
+      "category": "physics",
+      "questions": [
+        "Explain wavelength frequency amplitude",
+        "What is a transverse wave",
+        "Difference between longitudinal and transverse waves"
+      ],
+      "keywords": [
+        "waves",
+        "wavelength",
+        "frequency",
+        "amplitude",
+        "transverse",
+        "longitudinal"
+      ],
+      "answer": "A wave transfers energy without a net transfer of matter. Wavelength is the distance between corresponding points on adjacent cycles; frequency is the number of cycles per second; amplitude is the maximum displacement from equilibrium. Wave speed = frequency × wavelength. In transverse waves, oscillations are perpendicular to travel direction; in longitudinal waves, oscillations are parallel to it. Use the correct units: hertz, metres and metres per second.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "physics-circular",
+      "title": "Understand circular motion",
+      "category": "physics",
+      "questions": [
+        "Why does circular motion need centripetal force",
+        "Explain centripetal acceleration",
+        "What keeps an object moving in a circle"
+      ],
+      "keywords": [
+        "circular motion",
+        "centripetal",
+        "radial",
+        "velocity",
+        "acceleration"
+      ],
+      "answer": "An object moving in a circle is continually changing direction, so its velocity changes even if its speed is constant. It therefore has an acceleration directed towards the centre, called centripetal acceleration. A resultant inward force provides this acceleration. The force is not a new type of force; it may be supplied by tension, friction, gravity or a normal contact force. The direction of velocity is tangential to the circular path.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "chem-atoms",
+      "title": "Understand atomic structure",
+      "category": "chemistry",
+      "questions": [
+        "Explain protons neutrons electrons",
+        "What is atomic number and mass number",
+        "How do isotopes work"
+      ],
+      "keywords": [
+        "atom",
+        "proton",
+        "neutron",
+        "electron",
+        "isotope",
+        "atomic number"
+      ],
+      "answer": "An atom contains protons and neutrons in a tiny nucleus, with electrons occupying regions around it. Protons have a positive charge, electrons a negative charge and neutrons no charge. Atomic number is the number of protons; mass number is protons plus neutrons. Isotopes are atoms of the same element with the same proton number but different neutron numbers. In a neutral atom, proton and electron numbers are equal.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "chem-bonding",
+      "title": "Compare ionic covalent and metallic bonding",
+      "category": "chemistry",
+      "questions": [
+        "Explain types of chemical bonding",
+        "Difference between ionic and covalent",
+        "What is metallic bonding"
+      ],
+      "keywords": [
+        "ionic",
+        "covalent",
+        "metallic",
+        "electron transfer",
+        "shared pair",
+        "lattice"
+      ],
+      "answer": "Ionic bonding involves electrostatic attraction between oppositely charged ions, usually after electron transfer. Covalent bonding involves shared pairs of electrons between atoms. Metallic bonding is the attraction between positive metal ions and delocalised electrons. Structure explains properties: giant ionic lattices often have high melting points; simple molecular substances often have lower melting points; metals conduct because delocalised electrons can move. Do not confuse a bond within a molecule with forces between molecules.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "chem-reactions",
+      "title": "Understand chemical equations and balancing",
+      "category": "chemistry",
+      "questions": [
+        "How do I balance chemical equations",
+        "Why must atoms be conserved",
+        "Explain reactants and products"
+      ],
+      "keywords": [
+        "chemical equation",
+        "balance",
+        "reactants",
+        "products",
+        "conservation of atoms"
+      ],
+      "answer": "A chemical equation represents reactants changing into products. It must be balanced because atoms are rearranged, not created or destroyed. Count each type of atom on both sides, then adjust coefficients in front of formulae until the counts match. Never change the small numbers inside a chemical formula when balancing, because that changes the substance. Finally check every element again and use the simplest whole-number coefficients.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "chem-acids",
+      "title": "Understand acids bases and pH",
+      "category": "chemistry",
+      "questions": [
+        "What is an acid and a base",
+        "Explain pH scale",
+        "What is neutralisation"
+      ],
+      "keywords": [
+        "acid",
+        "base",
+        "alkali",
+        "pH",
+        "neutralisation",
+        "hydrogen ions"
+      ],
+      "answer": "An acid produces hydrogen ions in aqueous solution. An alkali is a soluble base that produces hydroxide ions in water. The pH scale indicates acidity or alkalinity: lower values are more acidic, pH 7 is neutral at standard reference conditions, and higher values are alkaline. Neutralisation occurs when an acid reacts with a base; acid plus alkali commonly forms salt and water. Use indicators or a pH probe to estimate pH.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "chem-moles",
+      "title": "Understand the mole concept",
+      "category": "chemistry",
+      "questions": [
+        "What is a mole in chemistry",
+        "How do I calculate moles",
+        "Explain molar mass"
+      ],
+      "keywords": [
+        "mole",
+        "amount of substance",
+        "molar mass",
+        "Avogadro constant",
+        "stoichiometry"
+      ],
+      "answer": "The mole is the unit for amount of substance. One mole contains the Avogadro constant number of specified particles. For a pure substance, amount in moles = mass in grams divided by molar mass in grams per mole. In a balanced equation, coefficients give the mole ratio between substances. Write the balanced equation first, convert known quantities to moles, use the ratio, then convert to the requested unit.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "bio-cells",
+      "title": "Understand cell structure and organelles",
+      "category": "biology",
+      "questions": [
+        "Explain cell organelles",
+        "Difference between plant and animal cells",
+        "What does mitochondria do"
+      ],
+      "keywords": [
+        "cell",
+        "nucleus",
+        "mitochondria",
+        "ribosome",
+        "cell membrane",
+        "chloroplast"
+      ],
+      "answer": "Cells are the basic structural and functional units of living organisms. The cell membrane controls movement of substances; the cytoplasm is where many reactions occur; the nucleus contains genetic material and helps control cell activities; ribosomes make proteins; mitochondria are the site of aerobic respiration. Plant cells also have a cellulose cell wall, a large permanent vacuole and chloroplasts in photosynthetic tissues. Not every plant cell contains chloroplasts.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "bio-dna",
+      "title": "Understand DNA genes and chromosomes",
+      "category": "biology",
+      "questions": [
+        "What is DNA",
+        "Difference between gene and chromosome",
+        "How does DNA store information"
+      ],
+      "keywords": [
+        "DNA",
+        "gene",
+        "chromosome",
+        "base pairs",
+        "genetic information",
+        "nucleotide"
+      ],
+      "answer": "DNA is a molecule that stores hereditary information. It consists of two strands forming a double helix, with complementary base pairs: adenine pairs with thymine and cytosine pairs with guanine. A gene is a section of DNA associated with a functional product, often a protein. DNA is packaged with proteins into chromosomes. Genes influence characteristics, but environment and interactions among genes can also matter.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "bio-photosynthesis",
+      "title": "Understand photosynthesis",
+      "category": "biology",
+      "questions": [
+        "Explain photosynthesis simply",
+        "What do plants need for photosynthesis",
+        "Where does photosynthesis happen"
+      ],
+      "keywords": [
+        "photosynthesis",
+        "chlorophyll",
+        "carbon dioxide",
+        "glucose",
+        "light energy"
+      ],
+      "answer": "Photosynthesis transfers light energy into chemical energy stored in organic molecules. In the overall process, carbon dioxide and water are used to make glucose and oxygen, with light absorbed by chlorophyll. In plants, photosynthesis takes place in chloroplasts. Light intensity, carbon dioxide concentration and temperature can limit the rate. A limiting factor is the factor in shortest supply relative to the plant's needs.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "bio-respiration",
+      "title": "Understand aerobic and anaerobic respiration",
+      "category": "biology",
+      "questions": [
+        "What is cellular respiration",
+        "Difference between aerobic and anaerobic respiration",
+        "Why do cells need respiration"
+      ],
+      "keywords": [
+        "respiration",
+        "ATP",
+        "glucose",
+        "oxygen",
+        "anaerobic",
+        "aerobic"
+      ],
+      "answer": "Cellular respiration releases energy from organic molecules to make ATP, which cells use for activities. Aerobic respiration uses oxygen and releases more energy from each glucose molecule than anaerobic pathways. Anaerobic respiration occurs without oxygen and is less efficient; its products differ among organisms. Respiration is not the same as breathing: breathing moves air, while cellular respiration is a set of chemical reactions inside cells.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "bio-ecosystems",
+      "title": "Understand food chains and ecosystems",
+      "category": "biology",
+      "questions": [
+        "Explain food chains and food webs",
+        "What is an ecosystem",
+        "What are producers and consumers"
+      ],
+      "keywords": [
+        "ecosystem",
+        "producer",
+        "consumer",
+        "decomposer",
+        "food chain",
+        "trophic level"
+      ],
+      "answer": "An ecosystem includes organisms and the non-living environment interacting in an area. Producers, such as plants and algae, convert energy into biomass. Consumers obtain energy by feeding on other organisms, while decomposers break down dead material and recycle nutrients. A food chain shows one feeding pathway; a food web links many pathways. Energy is transferred between trophic levels, but some is dissipated, so less energy is usually available higher in the chain.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "cs-algorithms",
+      "title": "Design and trace algorithms",
+      "category": "computer_science",
+      "questions": [
+        "How do I write an algorithm",
+        "Explain pseudocode",
+        "How do I trace code"
+      ],
+      "keywords": [
+        "algorithm",
+        "pseudocode",
+        "trace table",
+        "sequence",
+        "selection",
+        "iteration"
+      ],
+      "answer": "An algorithm is a finite, ordered set of steps for solving a problem. Pseudocode describes those steps without depending on a particular programming language. The three basic control structures are sequence (steps in order), selection (choosing a branch) and iteration (repeating steps). To trace an algorithm, record variable values after each statement in a trace table. Test normal, boundary and unusual inputs, and check that the algorithm terminates.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "cs-data-types",
+      "title": "Understand data types and variables",
+      "category": "computer_science",
+      "questions": [
+        "What are data types",
+        "Difference between integer and float",
+        "What is a variable"
+      ],
+      "keywords": [
+        "variable",
+        "integer",
+        "float",
+        "string",
+        "boolean",
+        "data type"
+      ],
+      "answer": "A variable is a named place in a program whose value can be read or updated. A data type describes the kind of value and the operations that make sense for it. Common types include integers, floating-point numbers, strings and booleans. Choose types that represent the data accurately, validate external input and convert values deliberately. A string containing digits is still text until it is parsed into a numeric type.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "cs-loops",
+      "title": "Understand loops and iteration",
+      "category": "computer_science",
+      "questions": [
+        "Explain for loops and while loops",
+        "What is iteration in programming",
+        "When should I use a loop"
+      ],
+      "keywords": [
+        "loop",
+        "iteration",
+        "for",
+        "while",
+        "condition",
+        "counter"
+      ],
+      "answer": "A loop repeats a block of instructions. A for loop is often used when iterating over a known sequence or range. A while loop repeats while a condition remains true. Make sure the loop makes progress towards stopping; otherwise it may run forever. Check initial values, the loop condition and the update step. Test zero iterations, one iteration and several iterations.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "cs-arrays",
+      "title": "Understand arrays and lists",
+      "category": "computer_science",
+      "questions": [
+        "What is an array",
+        "Difference between list and array",
+        "How do indexes work"
+      ],
+      "keywords": [
+        "array",
+        "list",
+        "index",
+        "element",
+        "zero based"
+      ],
+      "answer": "An array or list stores an ordered collection of values that can be accessed by position. Each stored value is an element, and its position is an index. Many programming languages use zero-based indexing, so the first element is at index 0. Check the collection length before accessing an index, because an invalid index can cause an error. Use iteration to process every element efficiently.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "cs-functions",
+      "title": "Understand functions and parameters",
+      "category": "computer_science",
+      "questions": [
+        "What is a function in programming",
+        "Explain parameters and return values",
+        "Why use functions"
+      ],
+      "keywords": [
+        "function",
+        "parameter",
+        "argument",
+        "return",
+        "modularity",
+        "scope"
+      ],
+      "answer": "A function is a named block of reusable code that performs a defined task. Parameters are the inputs listed in its definition; arguments are the values supplied when it is called. A return value sends a result back to the caller. Functions improve organisation, reuse and testing. Keep each function focused, give it a clear name, and understand the difference between local variables and values available in a wider scope.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "cs-debugging",
+      "title": "Debug programs systematically",
+      "category": "computer_science",
+      "questions": [
+        "How do I debug Python code",
+        "Why is my program not working",
+        "Explain syntax runtime logic errors"
+      ],
+      "keywords": [
+        "debugging",
+        "syntax error",
+        "runtime error",
+        "logic error",
+        "test case"
+      ],
+      "answer": "Debugging is the process of finding and correcting faults. Syntax errors break the language rules, runtime errors occur while a program runs, and logic errors produce an incorrect result without necessarily crashing. Reproduce the problem with a small input, read the full error message, inspect relevant variable values and isolate the smallest failing section. Change one thing at a time, then rerun tests including cases that previously worked.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "cs-oop",
+      "title": "Understand object oriented programming",
+      "category": "computer_science",
+      "questions": [
+        "What is object oriented programming",
+        "Explain classes and objects",
+        "What are attributes and methods"
+      ],
+      "keywords": [
+        "OOP",
+        "class",
+        "object",
+        "attribute",
+        "method",
+        "encapsulation"
+      ],
+      "answer": "Object-oriented programming organises code around objects created from classes. A class defines a structure and behaviour; an object is an instance of that class. Attributes store data and methods define operations. Encapsulation groups related state and behaviour while controlling access to internal details. Inheritance can reuse or extend behaviour, but composition is often simpler when objects merely need to work together.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "cs-databases",
+      "title": "Understand relational databases and SQL",
+      "category": "computer_science",
+      "questions": [
+        "What is a database table",
+        "Explain primary and foreign keys",
+        "How does SQL work"
+      ],
+      "keywords": [
+        "database",
+        "table",
+        "row",
+        "column",
+        "primary key",
+        "foreign key",
+        "SQL"
+      ],
+      "answer": "A relational database stores data in tables made of rows and columns. A primary key uniquely identifies each row. A foreign key references a key in another table to represent a relationship. SQL is used to define, query and modify relational data. Use SELECT to retrieve rows, WHERE to filter, JOIN to combine related tables and ORDER BY to sort. Design tables to reduce unnecessary duplication and protect data integrity.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "cs-complexity",
+      "title": "Understand algorithm time complexity",
+      "category": "computer_science",
+      "questions": [
+        "What is Big O notation",
+        "Explain time complexity",
+        "Why is nested loop slower"
+      ],
+      "keywords": [
+        "Big O",
+        "complexity",
+        "linear",
+        "quadratic",
+        "logarithmic",
+        "efficiency"
+      ],
+      "answer": "Time complexity describes how an algorithm's work grows as input size increases. Big O notation expresses an upper-bound growth category while ignoring constants and lower-order terms. A single pass through n items is typically O(n); two nested passes over n items are often O(n²); repeatedly halving a search space is O(log n). Analyse how many operations are performed as n grows, not just how quickly one small example runs.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "data-cleaning",
+      "title": "Prepare and clean a dataset",
+      "category": "data_science",
+      "questions": [
+        "How do I clean a dataset",
+        "What are missing values",
+        "How do I remove duplicates"
+      ],
+      "keywords": [
+        "data cleaning",
+        "missing values",
+        "duplicates",
+        "outliers",
+        "data quality"
+      ],
+      "answer": "Begin by understanding each column, its meaning, type, units and expected range. Check missing values, duplicate rows, inconsistent labels, impossible values and unusual observations. Decide how to handle missing data based on why it is missing; do not automatically replace everything with zero. Keep a record of every transformation and compare row counts and summary statistics before and after cleaning. Avoid removing outliers unless there is a defensible reason.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "data-visualisation",
+      "title": "Choose a suitable data visualisation",
+      "category": "data_science",
+      "questions": [
+        "Which chart should I use",
+        "How do I visualise data",
+        "Difference between bar and line chart"
+      ],
+      "keywords": [
+        "visualisation",
+        "bar chart",
+        "line chart",
+        "scatter plot",
+        "histogram",
+        "distribution"
+      ],
+      "answer": "Choose a chart based on the question and data type. Bar charts compare categories; line charts show change across an ordered sequence such as time; histograms show the distribution of a numerical variable; scatter plots show the relationship between two numerical variables. Label axes with units, use readable scales, avoid unnecessary decoration and include a title that states the question. A chart shows patterns but does not by itself prove causation.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "data-overfitting",
+      "title": "Understand overfitting in machine learning",
+      "category": "data_science",
+      "questions": [
+        "What is overfitting",
+        "Why does a model perform well on training data but badly on test data",
+        "Explain underfitting"
+      ],
+      "keywords": [
+        "machine learning",
+        "overfitting",
+        "underfitting",
+        "generalisation",
+        "training set",
+        "test set"
+      ],
+      "answer": "Overfitting occurs when a model learns details or noise specific to its training data and performs poorly on new examples. Underfitting occurs when a model is too simple to capture important patterns. Separate data into training and evaluation sets before fitting, and keep the final test set untouched during model selection. Use cross-validation on training data, simpler models, regularisation or more representative data to improve generalisation.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "data-classification",
+      "title": "Understand classification and regression",
+      "category": "data_science",
+      "questions": [
+        "Difference between classification and regression",
+        "What is a machine learning target",
+        "Which ML task predicts categories"
+      ],
+      "keywords": [
+        "classification",
+        "regression",
+        "target variable",
+        "label",
+        "prediction"
+      ],
+      "answer": "Classification predicts a category, such as whether an email is spam. Regression predicts a numerical quantity, such as a house price. The target variable determines the task type. Choose evaluation metrics that fit the task: accuracy, precision, recall and F1 can help with classification; MAE, MSE and RMSE are common for regression. Always compare model performance with a simple baseline and consider the consequences of different errors.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "research-questions",
+      "title": "Create a focused research question",
+      "category": "research_skills",
+      "questions": [
+        "How do I write a research question",
+        "What makes a good research topic",
+        "Help me narrow my research"
+      ],
+      "keywords": [
+        "research question",
+        "scope",
+        "variables",
+        "evidence",
+        "feasible"
+      ],
+      "answer": "A useful research question is clear, focused, answerable with available evidence and appropriately scoped for the time and resources available. Start with a broad area, identify a specific population, setting or relationship, then define what you will investigate. Avoid questions that are so broad they cannot be answered or so narrow that no credible evidence exists. Check whether you can access suitable sources and explain the limits of your conclusion.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "source-evaluation",
+      "title": "Evaluate the reliability of a source",
+      "category": "research_skills",
+      "questions": [
+        "How do I know if a website is reliable",
+        "How do I evaluate sources",
+        "What makes evidence credible"
+      ],
+      "keywords": [
+        "source evaluation",
+        "author",
+        "publisher",
+        "date",
+        "evidence",
+        "bias"
+      ],
+      "answer": "Evaluate who created the information, their expertise, the publisher, the publication date, the evidence provided and the purpose of the material. Check whether claims link to original data or documents, whether methods are explained and whether independent reliable sources agree. A professional-looking page is not proof of accuracy. For current rules, policies or exam requirements, prioritise the relevant official organisation and verify that the document applies to the correct year and context.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "english-paragraphs",
+      "title": "Write a clear academic paragraph",
+      "category": "english_language",
+      "questions": [
+        "How do I write a good paragraph",
+        "Explain topic sentence evidence explanation",
+        "How can I improve essay structure"
+      ],
+      "keywords": [
+        "paragraph",
+        "topic sentence",
+        "evidence",
+        "analysis",
+        "linking sentence"
+      ],
+      "answer": "A clear academic paragraph usually develops one main point. Begin with a topic sentence, provide relevant evidence or an example, explain how it supports the point, and connect the idea to the question or next paragraph. Avoid inserting quotations without analysis. Use linking words only when they express a real relationship, such as contrast, cause or sequence. After drafting, check that every sentence contributes to the paragraph's purpose.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "english-reading",
+      "title": "Improve reading comprehension",
+      "category": "english_language",
+      "questions": [
+        "How can I understand a difficult passage",
+        "How do I improve reading comprehension",
+        "What should I do when I do not understand a text"
+      ],
+      "keywords": [
+        "reading comprehension",
+        "context clues",
+        "main idea",
+        "inference",
+        "summarise"
+      ],
+      "answer": "Read once to identify the overall topic, then reread to locate the main idea, supporting details and unfamiliar terms. Use nearby sentences to infer a word's meaning, but verify important definitions. Distinguish what the text states directly from what you infer. After reading, summarise the passage in your own words and identify the evidence that supports your summary.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "study-exam-errors",
+      "title": "Learn from practice-question mistakes",
+      "category": "exam_revision",
+      "questions": [
+        "How do I analyse my exam mistakes",
+        "What should I do after a past paper",
+        "How can I stop repeating errors"
+      ],
+      "keywords": [
+        "error log",
+        "mistakes",
+        "mark scheme",
+        "exam practice",
+        "reflection"
+      ],
+      "answer": "After a practice question, classify each lost mark: knowledge gap, misunderstood command word, wrong method, calculation slip, missing explanation or time management. Write the correct reasoning in your own words and create a small follow-up task. Reattempt a similar question later without looking at the solution. Use mark schemes to understand the expected evidence, but do not memorise isolated phrases without understanding the idea.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "study-procrastination",
+      "title": "Start studying when motivation is low",
+      "category": "study_planning",
+      "questions": [
+        "How do I stop procrastinating",
+        "I cannot start studying",
+        "How can I focus on one task"
+      ],
+      "keywords": [
+        "procrastination",
+        "focus",
+        "start",
+        "distraction",
+        "small task"
+      ],
+      "answer": "Make the first action small enough to begin: open the right page, write one question or work for five minutes on a defined task. Remove one obvious distraction and decide what finished means before starting. If you still feel stuck, identify the barrier: unclear instructions, a task that is too large, fatigue or missing knowledge. Adjust the task rather than blaming yourself. Short breaks and realistic expectations help make routines sustainable.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "study-self-testing",
+      "title": "Use practice testing effectively",
+      "category": "active_learning",
+      "questions": [
+        "How do I test myself while studying",
+        "What is retrieval practice",
+        "Should I reread or do questions"
+      ],
+      "keywords": [
+        "practice testing",
+        "retrieval practice",
+        "self test",
+        "quiz",
+        "recall"
+      ],
+      "answer": "Practice testing means trying to retrieve information without looking at the answer. After studying a section, close the material and answer questions, explain the idea aloud or recreate a diagram. Check your response, correct errors and repeat later. Use a mix of factual recall and application questions. Self-testing is most useful when feedback is accurate and you revisit weak areas rather than simply counting how many questions you attempted.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "career-cs",
+      "title": "Explore computer science career areas",
+      "category": "career_exploration",
+      "questions": [
+        "What careers can I explore in computer science",
+        "Difference between software engineer and data scientist",
+        "What jobs use AI"
+      ],
+      "keywords": [
+        "computer science careers",
+        "software engineering",
+        "data science",
+        "AI",
+        "cybersecurity"
+      ],
+      "answer": "Computer science connects to many areas: software engineering builds and maintains applications; data science analyses data to answer questions; machine learning develops systems that learn patterns from examples; cybersecurity helps protect systems and information; human-computer interaction studies how people use technology. Job titles vary between organisations. Explore a field by reading course outlines, trying a small project and speaking with people who study or work in it.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "career-projects",
+      "title": "Choose a manageable portfolio project",
+      "category": "career_exploration",
+      "questions": [
+        "What project should I build for my portfolio",
+        "How do I choose a beginner coding project",
+        "How can I show my skills"
+      ],
+      "keywords": [
+        "portfolio",
+        "project scope",
+        "README",
+        "demo",
+        "evaluation"
+      ],
+      "answer": "Choose a project that solves one understandable problem for a real audience and can be completed with your current skills. Define the user, input, output and success criteria before coding. Build a small working version, test it with representative examples, document setup and limitations, and include screenshots or a demo where appropriate. Explain your own contribution, design choices and what you would improve next. A clear, finished project is more useful than an unfinished collection of features.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "digital-privacy",
+      "title": "Protect personal information online",
+      "category": "digital_literacy",
+      "questions": [
+        "How do I stay safe online",
+        "What personal information should I not share",
+        "Explain strong passwords and privacy"
+      ],
+      "keywords": [
+        "privacy",
+        "personal information",
+        "password",
+        "two factor authentication",
+        "phishing"
+      ],
+      "answer": "Share the minimum personal information needed for a service. Use unique passwords, enable multi-factor authentication where available, keep devices and software updated, and check the destination before opening links or attachments. Be cautious of urgent messages asking for credentials or verification codes. Review privacy settings and ask a trusted adult or school staff member before sharing sensitive documents with an unfamiliar service.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "digital-ai-literacy",
+      "title": "Use AI tools critically and responsibly",
+      "category": "digital_literacy",
+      "questions": [
+        "How should students use AI for learning",
+        "Can AI make mistakes",
+        "How do I check an AI answer"
+      ],
+      "keywords": [
+        "AI literacy",
+        "hallucination",
+        "verification",
+        "academic integrity",
+        "AI tools"
+      ],
+      "answer": "AI tools can help explain concepts, generate practice ideas and organise drafts, but they can produce incorrect or invented information. Treat outputs as suggestions, verify important claims with textbooks or authoritative sources, and show your own reasoning. Follow your school or teacher's rules about permitted use, acknowledge assistance when required and never submit generated work as your own if that breaks the rules. Do not enter passwords, identity numbers or private records.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "learning-goals",
+      "title": "Set useful learning goals",
+      "category": "study_planning",
+      "questions": [
+        "How do I set a learning goal",
+        "What is a SMART goal for studying",
+        "How can I track progress"
+      ],
+      "keywords": [
+        "goal setting",
+        "SMART",
+        "measurable",
+        "learning outcome",
+        "progress"
+      ],
+      "answer": "A useful learning goal describes a skill or outcome you can demonstrate, not just time spent. Make it specific and measurable, such as explaining a concept without notes or solving a defined set of problems with a checked method. Choose a realistic deadline and a way to review progress. Break the goal into sessions, then adjust it when new information shows that the plan is too easy or too demanding.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "university-research",
+      "title": "Compare university programmes carefully",
+      "category": "career_exploration",
+      "questions": [
+        "How do I compare university degrees",
+        "What should I check before choosing a university",
+        "How do I research a degree programme"
+      ],
+      "keywords": [
+        "university",
+        "degree programme",
+        "curriculum",
+        "accreditation",
+        "admission requirements"
+      ],
+      "answer": "Compare programmes using the official university pages. Check the exact degree title, course modules, teaching language, campus, duration, accreditation where relevant, admission requirements, deadlines and costs. Distinguish general university reputation from the content of a specific programme. Save the date you checked each requirement because policies can change. Do not rely on social media posts when an official admissions page or prospectus is available.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "physics-units",
+      "title": "Use SI units and dimensional checks",
+      "category": "physics",
+      "questions": [
+        "Why are units important in physics",
+        "How do I convert units",
+        "What is dimensional analysis"
+      ],
+      "keywords": [
+        "SI units",
+        "unit conversion",
+        "dimensions",
+        "prefixes",
+        "significant figures"
+      ],
+      "answer": "Write the unit beside every measured or calculated quantity. Convert values to compatible units before substituting into an equation; for example, convert kilometres per hour to metres per second when required. Check that the dimensions on both sides of an equation agree. Use prefixes carefully, such as milli for one-thousandth and kilo for one thousand. Round only at the end unless the question specifies otherwise.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "chem-periodic",
+      "title": "Understand the periodic table",
+      "category": "chemistry",
+      "questions": [
+        "How is the periodic table organised",
+        "What are groups and periods",
+        "Why do elements in a group behave similarly"
+      ],
+      "keywords": [
+        "periodic table",
+        "group",
+        "period",
+        "atomic number",
+        "periodic trends"
+      ],
+      "answer": "The modern periodic table is arranged by increasing atomic number. Rows are periods and columns are groups. Elements in the same group often have similar chemical properties because they have related outer-electron arrangements. Across a period, properties change as nuclear charge and electron arrangement change; down a group, additional electron shells affect atomic size and attraction. Use the specific trend taught in your course and explain it using atomic structure.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "bio-evolution",
+      "title": "Understand natural selection",
+      "category": "biology",
+      "questions": [
+        "Explain natural selection",
+        "How does evolution happen",
+        "What is adaptation"
+      ],
+      "keywords": [
+        "evolution",
+        "natural selection",
+        "variation",
+        "inheritance",
+        "selection pressure"
+      ],
+      "answer": "Natural selection occurs when individuals in a population vary, some variation is heritable, and individuals with traits better suited to the environment tend to survive and reproduce more successfully. Over generations, alleles associated with those traits can become more common. Individuals do not evolve because they need to; populations change across generations. Adaptation describes an inherited feature that improves reproductive success in a particular environment.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "math-graphs",
+      "title": "Interpret graphs and gradients",
+      "category": "mathematics",
+      "questions": [
+        "How do I find gradient",
+        "What does a graph gradient mean",
+        "How do I interpret a graph"
+      ],
+      "keywords": [
+        "graph",
+        "gradient",
+        "slope",
+        "intercept",
+        "coordinates"
+      ],
+      "answer": "The gradient measures how much the vertical coordinate changes for a change in the horizontal coordinate. For two points, gradient = change in y divided by change in x. A positive gradient rises from left to right; a negative gradient falls. The y-intercept is where a graph crosses the vertical axis. Read axis labels and scales carefully, and include units when the quantities have units.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "programming-testing",
+      "title": "Write useful software tests",
+      "category": "computer_science",
+      "questions": [
+        "How do I test my program",
+        "What are boundary test cases",
+        "Why use unit tests"
+      ],
+      "keywords": [
+        "testing",
+        "unit test",
+        "boundary value",
+        "normal test",
+        "invalid input"
+      ],
+      "answer": "Testing checks whether software behaves as expected. Test normal inputs, boundary values, invalid inputs and empty cases. A unit test checks a small function or component in isolation; integration tests check how components work together. Write expected outcomes before running the test and include cases for past bugs. Passing tests increase confidence but do not prove that a program has no defects.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "data-ethics",
+      "title": "Understand data ethics and bias",
+      "category": "data_science",
+      "questions": [
+        "What is bias in a dataset",
+        "Why does data privacy matter",
+        "Explain ethical data science"
+      ],
+      "keywords": [
+        "data ethics",
+        "bias",
+        "fairness",
+        "privacy",
+        "consent",
+        "representation"
+      ],
+      "answer": "Data ethics includes privacy, consent, fairness, transparency, security and responsible use. A dataset may under-represent some groups or reflect historical decisions, which can lead to uneven model performance. Ask where data came from, whether its use is permitted, who may be missing and how errors affect people. Collect only what is necessary, protect access and explain limitations. A model's overall accuracy can hide poor results for particular groups.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": "learning-mindmaps",
+      "title": "Use concept maps to connect ideas",
+      "category": "active_learning",
+      "questions": [
+        "How do I make a mind map",
+        "How can I connect topics",
+        "What is concept mapping"
+      ],
+      "keywords": [
+        "mind map",
+        "concept map",
+        "relationships",
+        "organise ideas",
+        "visual notes"
+      ],
+      "answer": "A concept map represents ideas as nodes and meaningful relationships as labelled connections. Start with one central question, add key concepts and connect them using phrases that explain how they relate. Keep each node concise and use arrows when direction matters. After making the map, cover your notes and explain the connections from memory. A useful map reveals relationships; it is not simply a colourful page of copied headings.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
     }
   ]
 }
