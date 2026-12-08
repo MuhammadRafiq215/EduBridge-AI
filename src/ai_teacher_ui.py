@@ -219,7 +219,7 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
         and getattr(navigator_provider, "moderation_enabled", False) is True
     )
     if navigator_generation_ready:
-        st.caption("Generative tutor connected · reviewed input and output moderation enabled.")
+        st.caption("Generative tutor configured · input and output moderation are checked for each response.")
     else:
         st.caption("Curated local explanations are available now. Generative tutoring stays paused until an authorised adult configures an eligible provider with tested safety screening.")
 
@@ -632,7 +632,7 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
         st.caption("Reviewed examination and qualification records are shown when your question explicitly asks about exam requirements. General learning questions use the local lesson library.")
     else:
         is_local = isinstance(provider, LocalModelProvider)
-        st.success(f"AI runtime connected: {getattr(provider, 'provider_name', 'Configured AI provider')} · {provider.model}")
+        st.success(f"AI runtime configured: {getattr(provider, 'provider_name', 'Configured AI provider')} · {provider.model}")
         if is_local:
             st.caption("Local mode: prompts are sent to a model server on this same computer.")
         else:
