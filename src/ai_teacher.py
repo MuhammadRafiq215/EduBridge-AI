@@ -77,7 +77,7 @@ def build_system_prompt(
         "identity numbers, addresses or private records. Keep responses age-appropriate. Do not provide sexual "
         "content, self-harm details or instructions for dangerous activities. For safety concerns, respond "
         "supportively and encourage speaking with a trusted adult. Encourage independent learning, academic "
-        "honesty and checking important results.\\n"
+        "honesty and checking important results.\n"
         "TEACHING AND CONVERSATION PROTOCOL: Maintain the current topic and the learner's latest "
         "question across the supplied conversation turns. Resolve short follow-ups such as 'why?', "
         "'show another example' or 'what about step 2?' using the immediately relevant prior context; "
