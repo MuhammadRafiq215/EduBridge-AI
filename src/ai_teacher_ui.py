@@ -881,6 +881,11 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                 st.markdown(message.get("content", ""))
 
     provider = _configured_provider()
+    if provider is not None and getattr(provider, "moderation_enabled", False) is not True:
+        st.session_state["ai_provider_configuration_error"] = (
+            "Student-facing generation is paused for this provider until tested input and output safety screening is available."
+        )
+        provider = None
     provider_error = st.session_state.pop("ai_provider_configuration_error", None)
     if provider is None:
         if provider_error:
