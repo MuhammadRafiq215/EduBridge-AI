@@ -186,6 +186,7 @@ class OfflineNavigator:
             "should", "can", "may", "might", "the", "and", "for", "from", "with",
             "that", "this", "these", "those", "into", "about", "called", "name",
             "tell", "explain", "describe", "define", "please", "give", "show",
+            "capital", "planet", "fictional", "imaginary", "made",
         }
         query_terms = {
             token.casefold() for token in re.findall(r"[a-zA-Z]{3,}", retrieval_query)
