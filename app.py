@@ -335,6 +335,25 @@ with st.sidebar:
         label_visibility="collapsed",
         key="workspace",
     )
+    workspace_visuals = {
+        "Welcome": ("A welcoming place to begin", "photo-1509062522246-3755977927d7", "✨"),
+        "Dashboard": ("Your learning at a glance", "photo-1498050108023-c5249f4df085", "⌂"),
+        "AI Teacher": ("Understand ideas step by step", "photo-1516321318423-f06f85e504b3", "✦"),
+        "Student Navigator": ("Find your next learning step", "photo-1434030216411-0b793f4b4173", "↗"),
+        "My learning profile": ("Your subjects and goals", "photo-1521737711867-e3b97375f902", "◎"),
+        "Career pathways": ("Explore what comes next", "photo-1521737711867-e3b97375f902", "↗"),
+        "Study planner": ("Make time for learning", "photo-1498050108023-c5249f4df085", "▦"),
+        "Research insights": ("Explore data and evidence", "photo-1551288049-bebda4e38f71", "⌁"),
+        "Student feedback": ("Help shape the experience", "photo-1523240795612-9a054b0db644", "♡"),
+        "Account & privacy": ("Keep your account in control", "photo-1516321318423-f06f85e504b3", "⌑"),
+        "About EduBridge": ("Learn about the platform", "photo-1507842217343-583bb7270b66", "✦"),
+    }
+    visual_title, visual_photo, visual_mark = workspace_visuals[page]
+    st.markdown(
+        f'<div class="eb-sidebar-workspace" style="background-image:linear-gradient(0deg,rgba(12,22,45,.86),rgba(12,22,45,.12)),url(https://images.unsplash.com/{visual_photo}?auto=format&fit=crop&w=900&q=82)">'
+        f'<span>{visual_mark}</span><strong>{page}</strong><small>{visual_title}</small></div>',
+        unsafe_allow_html=True,
+    )
     st.divider()
     st.markdown('<div class="eb-sidebar-section">EXPLORE THE WORLD</div>', unsafe_allow_html=True)
     st.page_link("pages/1_Global_Knowledge_Hub.py", label="Global Knowledge Hub", icon="🌍")
@@ -701,18 +720,16 @@ if page == "Welcome":
       <div class="eb-rhythm-step"><span>08 / ACADEMIC TOOLS</span><strong>Explore subjects and your profile</strong><p>Use the Analyzer and Subject Catalogue to organise what you know and discover what to learn next.</p></div>
     </div>
 
-    <div class="eb-section-heading"><div><h2>About the AI Teacher and Cloudflare</h2><p>Here is the honest status of the model connection, so you know what is ready and what still needs work.</p></div></div>
-    <div class="eb-ai-status">
-      <div class="eb-ai-status-icon">🛡️</div>
-      <div>
-        <h3>Cloudflare Workers AI is an integration option—not yet an enabled student-facing service.</h3>
-        <p>The codebase includes a Cloudflare Workers AI provider adapter, but it deliberately blocks student-facing requests until a separate input-and-output safety-screening layer has been implemented and tested. The AI Teacher interface and offline learning workflows can still be explored; do not assume live Cloudflare-generated answers are active. Any future credentials belong in the deployment's private secrets settings, never in source code, screenshots or GitHub. The provider's terms, privacy, age suitability and adult-supervised configuration must be reviewed before activation.</p>
+    <div class="eb-section-heading"><div><h2>Meet your AI Teacher</h2><p>A focused learning space for understanding difficult ideas, practising questions and building stronger explanations.</p></div></div>
+    <article class="eb-ai-story">
+      <div class="eb-ai-story-photo" role="img" aria-label="A student learning with a laptop"></div>
+      <div class="eb-ai-story-copy">
+        <span>GUIDED LEARNING · STEP BY STEP</span>
+        <h3>Make difficult topics feel approachable.</h3>
+        <p>Use AI Teacher to explore a concept, request a worked example, practise a question and reflect on your method. When a live model is not connected, EduBridge keeps its available source-search and guided-learning tools clearly labelled rather than pretending a generated answer is available.</p>
+        <ul><li>Ask focused questions with your subject and topic</li><li>Request examples and explanations at your learning level</li><li>Check important facts against textbooks and official sources</li></ul>
       </div>
-    </div>
-    <div class="eb-info-band">
-      <strong>What should a student do inside AI Teacher?</strong>
-      <p>Start with one clear learning question. Mention the subject and topic, say whether you want a simple explanation or a worked example, then check the reasoning against trusted course materials. Avoid entering passwords, identity numbers or private documents. If the model is unavailable, use your textbook, teacher and the offline guided-practice tools instead.</p>
-    </div>
+    </article>
 
     <div class="eb-section-heading"><div><h2>A simple rhythm. Meaningful progress.</h2><p>Move between the workspaces as your learning needs change.</p></div></div>
     <div class="eb-rhythm">
@@ -735,6 +752,15 @@ elif page == "Dashboard":
     if user and profile_ready():
         snapshot = build_learning_snapshot(profile)
         hero("Your next move starts here.", "A clear, practical home for your learning — see what you've explored and choose one useful next step.", "YOUR LEARNING HQ")
+        st.markdown(
+            """
+            <section class="eb-dashboard-photo-strip">
+              <div class="eb-dashboard-photo-main"><span>YOUR LEARNING SPACE</span><strong>Progress is built one thoughtful step at a time.</strong></div>
+              <div class="eb-dashboard-photo-side"><span>PLAN · PRACTISE · EXPLORE</span></div>
+            </section>
+            """,
+            unsafe_allow_html=True,
+        )
         st.markdown(
             """
             <section class="eb-dashboard-stage">
