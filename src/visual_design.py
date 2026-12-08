@@ -847,6 +847,41 @@ def apply_visual_identity() -> None:
           .eb-dashboard-photo-main,.eb-dashboard-photo-side { min-height:135px; }
         }
 
+
+        /* Clearer, more responsive workspace navigation states. */
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label {
+          position:relative; overflow:hidden; cursor:pointer !important;
+          border:1px solid transparent !important;
+          transition:transform .18s ease,background .18s ease,border-color .18s ease,box-shadow .18s ease !important;
+        }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label:hover {
+          transform:translateX(3px);
+          background:rgba(255,255,255,.105) !important;
+          border-color:rgba(255,255,255,.13) !important;
+        }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label:focus-within {
+          outline:2px solid #a9e9df !important; outline-offset:2px;
+        }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked):after {
+          content:"";position:absolute;left:0;top:20%;bottom:20%;width:3px;border-radius:0 4px 4px 0;
+          background:#e1ff9b;
+        }
+        .eb-sidebar-workspace {
+          transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease !important;
+          border-color:rgba(255,255,255,.20) !important;
+        }
+        .eb-sidebar-workspace:hover {
+          transform:translateY(-2px);
+          box-shadow:0 16px 32px rgba(0,0,0,.25) !important;
+          border-color:rgba(225,255,155,.48) !important;
+        }
+        @media(prefers-reduced-motion:reduce) {
+          section[data-testid="stSidebar"] [data-testid="stRadio"] label,
+          .eb-sidebar-workspace { transition:none !important; }
+          section[data-testid="stSidebar"] [data-testid="stRadio"] label:hover,
+          .eb-sidebar-workspace:hover { transform:none !important; }
+        }
+
 </style>
         """,
         unsafe_allow_html=True,
