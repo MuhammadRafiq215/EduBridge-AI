@@ -78,6 +78,36 @@ div[data-testid="stAlert"] {border-radius:14px;}
 @media (max-width:520px) {.hero-art {display:none;}}
 
 /* Phase 3: career studio + weekly planner */
+
+/* Study Planner: calm, photo-led focus studio. */
+.planner-visual-hero {
+  position:relative; isolation:isolate; overflow:hidden; min-height:270px;
+  display:flex; align-items:center; padding:34px 38px; margin:4px 0 26px;
+  border-radius:25px; color:#fff;
+  background:linear-gradient(90deg,rgba(13,24,49,.96) 0%,rgba(23,39,75,.88) 48%,rgba(30,72,104,.30) 100%),
+    url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1800&q=85") center 48%/cover no-repeat;
+  box-shadow:0 20px 48px rgba(22,39,75,.16);
+}
+.planner-visual-copy {max-width:690px;position:relative;z-index:1;}
+.planner-kicker {display:inline-flex;padding:7px 11px;border-radius:999px;background:rgba(215,243,106,.13);border:1px solid rgba(215,243,106,.28);color:#e0f58b;font-size:10px;font-weight:850;letter-spacing:1.7px;}
+.planner-visual-hero h2 {color:#fff!important;font-size:clamp(25px,3.4vw,39px)!important;line-height:1.1;margin:15px 0 10px;}
+.planner-visual-hero p {color:#e5ecff;max-width:610px;font-size:14px;line-height:1.7;margin:0;}
+.planner-visual-tags {display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;}
+.planner-visual-tags span {padding:7px 10px;border:1px solid rgba(255,255,255,.23);border-radius:999px;background:rgba(255,255,255,.10);font-size:11px;font-weight:650;color:#f5f7ff;}
+.planner-principle {display:flex;align-items:flex-start;gap:12px;padding:14px 0;border-bottom:1px solid #e9ebf5;}
+.planner-principle:last-child {border-bottom:0;}
+.planner-principle>span {display:grid;place-items:center;flex:0 0 32px;height:32px;border-radius:10px;background:#efefff;color:#6255e9;font-size:11px;font-weight:850;}
+.planner-principle strong {display:block;color:#202247;font-size:13px;margin:1px 0 4px;}
+.planner-principle p {margin:0;color:#707792;font-size:12px;line-height:1.5;}
+@media(max-width:700px) {
+  .planner-visual-hero {min-height:240px;padding:24px 21px;border-radius:20px;background-position:58% center;}
+  .planner-visual-hero p {font-size:13px;}
+  .planner-visual-tags {gap:6px;}
+}
+@media(prefers-reduced-motion:reduce) {
+  .planner-visual-hero,.planner-principle {scroll-behavior:auto!important;transition:none!important;}
+}
+
 .pathway-banner {position:relative;overflow:hidden;border-radius:24px;padding:28px 30px;color:#fff;background:linear-gradient(115deg,#1b1d3d 0%,#4d43b8 58%,#1e9ca8 100%);box-shadow:0 18px 42px rgba(47,47,115,.15);margin:12px 0 22px;}
 .pathway-banner:after {content:"";position:absolute;width:220px;height:220px;right:-45px;top:-115px;border:1px solid rgba(255,255,255,.25);border-radius:50%;box-shadow:0 0 0 22px rgba(255,255,255,.05),0 0 0 48px rgba(255,255,255,.035);}
 .pathway-icon {font-size:42px;line-height:1;margin-bottom:14px;}
@@ -984,7 +1014,20 @@ elif page == "Career pathways":
     st.caption("University entry requirements vary by country, institution and programme. Always verify them on the official university website.")
 
 elif page == "Study planner":
-    hero("Make your week work for you.", "A flexible study planner built from your own subject-confidence ratings and weekly time budget — not generic productivity pressure.", "YOUR WEEKLY RESET")
+    hero("Make your week work for you.", "A flexible study studio that turns your goals into manageable focus sessions — with room for rest, responsibilities and real life.", "YOUR WEEKLY RESET")
+    st.markdown(
+        """
+        <section class="planner-visual-hero">
+          <div class="planner-visual-copy">
+            <span class="planner-kicker">PLAN · LEARN · REFLECT</span>
+            <h2>A calmer way to make progress.</h2>
+            <p>Build a week that fits your life. Start small, adjust as you go, and treat this plan as a helpful guide — never a rulebook.</p>
+            <div class="planner-visual-tags"><span>Flexible sessions</span><span>Clear priorities</span><span>Room to recharge</span></div>
+          </div>
+        </section>
+        """,
+        unsafe_allow_html=True,
+    )
     if not profile_ready():
         st.markdown('<div class="dash-band"><strong>Your planner starts with your learning profile.</strong><br><span class="small-muted">Add subjects, reflect on confidence and choose a realistic weekly study budget. EduBridge will then build a suggested allocation.</span></div>', unsafe_allow_html=True)
         if st.button("Create my learning profile", type="primary", use_container_width=True):
@@ -993,32 +1036,47 @@ elif page == "Study planner":
     else:
         plan = build_weekly_plan(profile)
         total = sum(int(row["hours"]) for row in plan)
-        st.markdown("### Your plan at a glance")
+        weekly_budget = int(profile.get("weekly_hours", 0))
+        st.markdown("### Your week, at a glance")
         k1, k2, k3 = st.columns(3)
-        k1.metric("Planned focus time", f"{total} hrs", help="Based on the weekly hours you entered in your profile.")
-        k2.metric("Focus subjects", len(plan))
-        k3.metric("Weekly budget", f"{int(profile.get('weekly_hours', 0))} hrs")
-        st.caption("This is a suggested allocation, not a requirement. Adjust it to your timetable, rest and other responsibilities.")
-        st.markdown("### Time allocation")
-        plan_frame = pd.DataFrame(plan).rename(columns={"subject": "Subject", "hours": "Hours", "activity": "Suggested activity"})
-        plan_chart = px.bar(
-            plan_frame, x="Hours", y="Subject", orientation="h", text="Hours",
-            color="Subject", color_discrete_sequence=["#6757f5", "#27c9d2", "#ff8d75"],
-        )
-        plan_chart.update_traces(textposition="outside", cliponaxis=False, marker_line_width=0)
-        plan_chart.update_layout(
-            height=max(250, 76 * len(plan)), margin=dict(l=8, r=30, t=18, b=12),
-            showlegend=False, xaxis_title="Suggested hours this week", yaxis_title="",
-            xaxis=dict(dtick=1, gridcolor="#eef0f8", zeroline=False),
-            plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
-            font=dict(family="DM Sans", color="#525a78"),
-        )
-        st.plotly_chart(plan_chart, use_container_width=True, config={"displayModeBar": False})
+        k1.metric("Suggested focus time", f"{total} hrs", help="A suggested allocation based on your own weekly budget.")
+        k2.metric("Subjects in focus", len(plan))
+        k3.metric("Your weekly budget", f"{weekly_budget} hrs")
+        st.caption("Your schedule is a starting point. You can change it whenever your timetable, energy or responsibilities change.")
+
+        overview_left, overview_right = st.columns([1.2, 1], gap="large")
+        with overview_left:
+            st.markdown("#### Where your time could go")
+            plan_frame = pd.DataFrame(plan).rename(columns={"subject": "Subject", "hours": "Hours", "activity": "Suggested activity"})
+            plan_chart = px.bar(
+                plan_frame, x="Hours", y="Subject", orientation="h", text="Hours",
+                color="Subject", color_discrete_sequence=["#6757f5", "#27c9d2", "#ff8d75"],
+            )
+            plan_chart.update_traces(textposition="outside", cliponaxis=False, marker_line_width=0)
+            plan_chart.update_layout(
+                height=max(240, 68 * len(plan)), margin=dict(l=8, r=28, t=12, b=8),
+                showlegend=False, xaxis_title="Suggested hours this week", yaxis_title="",
+                xaxis=dict(dtick=1, gridcolor="#eef0f8", zeroline=False),
+                plot_bgcolor="rgba(0,0,0,0)", paper_bgcolor="rgba(0,0,0,0)",
+                font=dict(family="DM Sans", color="#525a78"),
+            )
+            st.plotly_chart(plan_chart, use_container_width=True, config={"displayModeBar": False})
+        with overview_right:
+            st.markdown("#### Your planning principles")
+            st.markdown(
+                '<div class="planner-principle"><span>01</span><div><strong>Start with the important</strong><p>Give extra attention to topics you want to strengthen.</p></div></div>'
+                '<div class="planner-principle"><span>02</span><div><strong>Keep sessions manageable</strong><p>Short, focused blocks can be easier to begin and repeat.</p></div></div>'
+                '<div class="planner-principle"><span>03</span><div><strong>Leave breathing room</strong><p>Breaks and open time are part of a sustainable plan.</p></div></div>',
+                unsafe_allow_html=True,
+            )
+
         st.markdown("### Your seven-day focus board")
-        week_start = st.date_input("Choose the first day of your planning week", value=date.today(), key="planner_week_start")
+        st.caption("Choose a date in the week you want to plan. The board uses your selected study days from your learning profile.")
+        week_start = st.date_input("Choose a date in your planning week", value=date.today(), key="planner_week_start")
         day_names = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
         monday = week_start - timedelta(days=week_start.weekday())
-        available_days = [day for day in day_names if day in profile.get("study_days", day_names)]
+        selected_days = profile.get("study_days", day_names)
+        available_days = [day for day in day_names if day in selected_days] or day_names
         session_minutes = max(15, min(120, int(profile.get("session_minutes", 60))))
         blocks = []
         for row in plan:
@@ -1030,6 +1088,7 @@ elif page == "Study planner":
         calendar = {day: [] for day in day_names}
         for index, block in enumerate(blocks):
             calendar[available_days[index % len(available_days)]].append(block)
+
         completed = 0
         for row_index in range(0, 7, 2):
             day_cols = st.columns(2, gap="medium")
@@ -1037,10 +1096,12 @@ elif page == "Study planner":
                 with day_cols[offset]:
                     day_date = monday + timedelta(days=day_names.index(day))
                     entries = calendar[day]
+                    is_selected = day in available_days
+                    day_status = "Planned focus" if entries else ("Available for rest or catch-up" if is_selected else "Your selected day off")
                     st.markdown(
                         f'<div class="week-day"><div class="day-label">{day} · {day_date.strftime("%d %b")}</div>'
-                        f'<div class="day-count">{len(entries)} <span style="font-size:12px;font-weight:600">study session(s)</span></div>'
-                        f'<div class="day-empty">{"Your suggested focus blocks are listed below." if entries else "Open space — keep it flexible."}</div></div>',
+                        f'<div class="day-count">{len(entries)} <span style="font-size:12px;font-weight:600">focus block(s)</span></div>'
+                        f'<div class="day-empty">{day_status}</div></div>',
                         unsafe_allow_html=True,
                     )
                     if entries:
@@ -1052,17 +1113,19 @@ elif page == "Study planner":
                                 help=block["activity"],
                             )
                             completed += int(bool(st.session_state.get(key, False)))
-        st.markdown('<div class="planner-progress"><strong>Your session checklist</strong><br><span class="small-muted">Checked blocks: the count below reflects this browser session only. It is not saved study history.</span></div>', unsafe_allow_html=True)
+        st.markdown('<div class="planner-progress"><strong>Progress, without pressure</strong><br><span class="small-muted">Ticks are a temporary checklist for this browser session, not a grade or a measure of your ability.</span></div>', unsafe_allow_html=True)
         progress_cols = st.columns(2)
-        progress_cols[0].metric("Blocks checked", f"{completed} / {len(blocks)}")
-        progress_cols[1].metric("Checklist completion", f"{(completed / len(blocks) * 100):.0f}%" if blocks else "0%")
+        progress_cols[0].metric("Sessions checked", f"{completed} / {len(blocks)}")
+        progress_cols[1].metric("Checklist progress", f"{(completed / len(blocks) * 100):.0f}%" if blocks else "0%")
         st.progress(completed / len(blocks) if blocks else 0.0)
-        st.markdown("### Your focus routine")
+
+        st.markdown("### Ideas for each subject")
         for row in plan:
             with st.expander(f"{row['subject']} · {row['hours']} suggested hour(s)"):
                 st.write(row["activity"])
-                st.caption("Try a short review, a practice activity and a quick reflection. Take breaks and adapt the plan when needed.")
-        st.caption("Your plan is generated from your saved learning profile. Checklist ticks are temporary and clear when the browser session ends.")
+                st.caption("A useful session can include a quick recall exercise, a few practice questions and a short note about what to revisit. Take breaks whenever you need them.")
+        st.info("Missed a session? No problem. Move it, shorten it or leave it out. Your plan should support your learning — not compete with your wellbeing.")
+        st.caption("The allocation is generated from your saved learning profile. Checklist ticks are temporary and clear when the browser session ends.")
 
 elif page == "Research insights":
     render_research_lab(hero, profile=profile)
