@@ -36,7 +36,7 @@ def render_page_sidebar(active_page: str) -> None:
     from src.account_store import clear_auth_session, get_supabase_client, restore_auth_session
 
     with st.sidebar:
-    st.markdown("""
+        st.markdown("""
         <div class="eb-sidebar-brand">
           <div class="eb-sidebar-cover" role="img" aria-label="Students learning together"></div>
           <div class="eb-sidebar-brand-row">
