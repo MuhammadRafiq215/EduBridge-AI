@@ -575,8 +575,8 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
                 with st.expander("Official source context for this practice set"):
                     for record in active["records"]:
                         st.markdown(
-                            f"**[{record.get('source_id', 'Source')}] {record.get('title', 'Official source')}**  \\n"
-                            f"{record.get('system', '')} · {record.get('status', '')}  \\n"
+                            f"**[{record.get('source_id', 'Source')}] {record.get('title', 'Official source')}**  \n"
+                            f"{record.get('system', '')} · {record.get('status', '')}  \n"
                             f"[Open official source]({record.get('source_url', '')})"
                         )
         else:
@@ -704,7 +704,7 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
                                 source_url = str(record.get("source_url", ""))
                                 if source_url.startswith("https://"):
                                     reply_lines.extend(["", f"[Open official source]({source_url})"])
-                            answer = "\\n".join(reply_lines)
+                            answer = "\n".join(reply_lines)
                         else:
                             local_lesson = _offline_navigator_engine().answer(
                                 question,
@@ -714,18 +714,18 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
                             )
                             if local_lesson.get("status") == "answered":
                                 answer = (
-                                    f"### {local_lesson.get('title', 'Learning explanation')}\\n\\n"
-                                    f"{local_lesson.get('answer', '')}\\n\\n"
+                                    f"### {local_lesson.get('title', 'Learning explanation')}\n\n"
+                                    f"{local_lesson.get('answer', '')}\n\n"
                                     "_This is a curated local explanation, not a live generated response._"
                                 )
                             elif catalogue:
                                 answer = (
-                                    "**A subject catalogue reference was found, but no reviewed lesson matched.**\\n\\n"
-                                    + "\\n".join(
+                                    "**A subject catalogue reference was found, but no reviewed lesson matched.**\n\n"
+                                    + "\n".join(
                                         f"- {item.get('system')} · {item.get('qualification')} · {item.get('status')} — {item.get('note')}"
                                         for item in catalogue
                                     )
-                                    + "\\n\\nA catalogue entry is not a full syllabus or proof of current assessment rules."
+                                    + "\n\nA catalogue entry is not a full syllabus or proof of current assessment rules."
                                 )
                             else:
                                 answer = (
@@ -750,9 +750,9 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
                                     source_url = str(record.get("source_url", ""))
                                     if source_url.startswith("https://"):
                                         st.markdown(
-                                            f"**[{record.get('source_id', 'Source')}] {record.get('title', 'Official source')}**  \\n"
+                                            f"**[{record.get('source_id', 'Source')}] {record.get('title', 'Official source')}**  \n"
                                             f"{record.get('system', '')} · {record.get('status', '')} · "
-                                            f"Reviewed {record.get('reviewed_on', 'date not recorded')}  \\n"
+                                            f"Reviewed {record.get('reviewed_on', 'date not recorded')}  \n"
                                             f"[Open official source]({source_url})"
                                         )
                     st.session_state.ai_teacher_messages.append({"role": "assistant", "content": answer})
