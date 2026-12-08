@@ -610,7 +610,7 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
         practice_topic = st.text_input("Topic to practise", placeholder="e.g. Recursion, differentiation, cell structure")
         left, right = st.columns(2)
         difficulty = left.selectbox("Difficulty", ["Foundations", "Developing", "Challenge"])
-        practice_format = right.selectbox("Practice style", ["Mixed practice", "Recall and explain", "Apply a method", "Find and fix an error"])
+        practice_format = right.selectbox("Practice style", ["Mixed practice", "Recall and explain", "Apply a method", "Find and fix an error", "Multiple choice", "Coding exercise", "Step-by-step worked practice"])
         create_set = st.form_submit_button("Create my practice session", type="primary", use_container_width=True)
 
     if create_set:
@@ -623,10 +623,23 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
                     request["topic"],
                     subject=request["subject"],
                     level=(profile or {}).get("level") or (profile or {}).get("qualification"),
+                    confidence=next((
+                        item.get("confidence") for item in reversed((profile or {}).get("topic_progress", []))
+                        if isinstance(item, dict)
+                        and str(item.get("subject", "")).casefold() == request["subject"].casefold()
+                        and str(item.get("topic", "")).casefold() == request["topic"].casefold()
+                        and item.get("confidence") not in (None, "")
+                    ), None),
                     top_k=4,
                 )
                 question = build_practice_generation_prompt(request)
                 learning_context = ""
+                recommended = learning_retrieval.get("recommended_difficulty")
+                if recommended:
+                    st.caption(
+                        f"Learning-level suggestion from your latest self-check: {recommended}. "
+                        f"You selected {request['difficulty']}; your choice is kept."
+                    )
                 if learning_retrieval.get("status") == "grounded":
                     question = learning_engine.build_practice_prompt(
                         learning_retrieval,
