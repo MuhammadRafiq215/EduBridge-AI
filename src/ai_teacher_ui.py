@@ -70,15 +70,28 @@ def _render_learning_map(result: dict) -> None:
         .eb-li-node h4{font-size:14px;line-height:1.35;margin:0 0 10px;color:#172044}
         .eb-li-tags{display:flex;flex-wrap:wrap;gap:5px}
         .eb-li-tag{font-size:10px;padding:4px 7px;border-radius:999px;background:#edf1ff;color:#394b83}
+        .eb-li-connection{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:9px;padding:9px 11px;
+          border:1px dashed rgba(89,103,167,.28);border-radius:11px;font-size:11px;color:#34436f}
+        .eb-li-connection span{color:#0f8b83;font-weight:900}.eb-li-connection small{width:100%;color:#65739a}
         @keyframes ebLiRise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
         @media(prefers-reduced-motion:reduce){.eb-li-node{animation:none}}
         </style>
         """,
         unsafe_allow_html=True,
     )
+    connection_rows = []
+    for link in result.get("concept_links", [])[:3]:
+        left = html.escape(str(link.get("from", "")))
+        right = html.escape(str(link.get("to", "")))
+        shared = ", ".join(html.escape(str(item)) for item in link.get("shared_concepts", [])[:3])
+        connection_rows.append(
+            f'<div class="eb-li-connection"><strong>{left}</strong> <span>↔</span> '
+            f'<strong>{right}</strong><small>Shared concepts: {shared or "related library content"}</small></div>'
+        )
+    connections_html = "".join(connection_rows)
     st.markdown(
         '<section class="eb-li-map"><div class="eb-li-heading">Learning connections · Local knowledge library</div>'
-        f'<div class="eb-li-grid">{"".join(cards)}</div></section>',
+        f'<div class="eb-li-grid">{"".join(cards)}</div>{connections_html}</section>',
         unsafe_allow_html=True,
     )
     prerequisites = result.get("explicit_prerequisites", [])
@@ -624,7 +637,7 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
                     subject=request["subject"],
                     level=(profile or {}).get("level") or (profile or {}).get("qualification"),
                     confidence=next((
-                        item.get("confidence") for item in reversed((profile or {}).get("topic_progress", []))
+                        item.get("confidence") for item in reversed((profile or {}).get("topic_progress") or [])
                         if isinstance(item, dict)
                         and str(item.get("subject", "")).casefold() == request["subject"].casefold()
                         and str(item.get("topic", "")).casefold() == request["topic"].casefold()
