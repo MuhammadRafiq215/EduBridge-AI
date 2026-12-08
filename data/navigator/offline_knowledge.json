@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "dataset_name": "EduBridge Offline Learning Library",
-  "dataset_version": "3.2.0",
-  "description": "Expanded learning library with 721 knowledge cards across core academic subjects and supporting learning categories. This release adds 100 original cards across 20 focused topics, each with a core concept, worked example, misconception check, real-world application and practice prompt. New content is pending editorial review. This is general educational support, not a complete curriculum or substitute for official qualification specifications.",
+  "dataset_version": "4.0.0",
+  "description": "Expanded learning library with 931 knowledge cards across core academic subjects and supporting learning categories. Version 4.0 adds 210 original cards across 40 focused Mathematics, Physics, Chemistry, Biology and Computer Science topics. Each topic has a core concept, worked example, misconception check, real-world application and practice prompt. New content is pending editorial review. General educational support only; not a complete curriculum or substitute for official qualification specifications.",
   "training_examples": [
     [
       "Help me make a realistic study timetable",
@@ -6078,6 +6078,342 @@
     ],
     [
       "Give me an example of cybersecurity fundamentals",
+      "computer_science"
+    ],
+    [
+      "Explain simultaneous equations in simple words",
+      "mathematics"
+    ],
+    [
+      "Give me a worked example of simultaneous equations",
+      "mathematics"
+    ],
+    [
+      "Explain inequalities in simple words",
+      "mathematics"
+    ],
+    [
+      "Give me a worked example of inequalities",
+      "mathematics"
+    ],
+    [
+      "Explain coordinate geometry in simple words",
+      "mathematics"
+    ],
+    [
+      "Give me a worked example of coordinate geometry",
+      "mathematics"
+    ],
+    [
+      "Explain circle theorems in simple words",
+      "mathematics"
+    ],
+    [
+      "Give me a worked example of circle theorems",
+      "mathematics"
+    ],
+    [
+      "Explain trigonometric ratios in simple words",
+      "mathematics"
+    ],
+    [
+      "Give me a worked example of trigonometric ratios",
+      "mathematics"
+    ],
+    [
+      "Explain binomial probability in simple words",
+      "mathematics"
+    ],
+    [
+      "Give me a worked example of binomial probability",
+      "mathematics"
+    ],
+    [
+      "Explain standard deviation in simple words",
+      "mathematics"
+    ],
+    [
+      "Give me a worked example of standard deviation",
+      "mathematics"
+    ],
+    [
+      "Explain proof by contradiction in simple words",
+      "mathematics"
+    ],
+    [
+      "Give me a worked example of proof by contradiction",
+      "mathematics"
+    ],
+    [
+      "Explain projectile motion in simple words",
+      "physics"
+    ],
+    [
+      "Give me a worked example of projectile motion",
+      "physics"
+    ],
+    [
+      "Explain impulse in simple words",
+      "physics"
+    ],
+    [
+      "Give me a worked example of impulse",
+      "physics"
+    ],
+    [
+      "Explain pressure in fluids in simple words",
+      "physics"
+    ],
+    [
+      "Give me a worked example of pressure in fluids",
+      "physics"
+    ],
+    [
+      "Explain specific heat capacity in simple words",
+      "physics"
+    ],
+    [
+      "Give me a worked example of specific heat capacity",
+      "physics"
+    ],
+    [
+      "Explain electromagnetic induction in simple words",
+      "physics"
+    ],
+    [
+      "Give me a worked example of electromagnetic induction",
+      "physics"
+    ],
+    [
+      "Explain resistance and resistivity in simple words",
+      "physics"
+    ],
+    [
+      "Give me a worked example of resistance and resistivity",
+      "physics"
+    ],
+    [
+      "Explain capacitors in simple words",
+      "physics"
+    ],
+    [
+      "Give me a worked example of capacitors",
+      "physics"
+    ],
+    [
+      "Explain simple harmonic motion in simple words",
+      "physics"
+    ],
+    [
+      "Give me a worked example of simple harmonic motion",
+      "physics"
+    ],
+    [
+      "Explain nuclear radiation in simple words",
+      "physics"
+    ],
+    [
+      "Give me a worked example of nuclear radiation",
+      "physics"
+    ],
+    [
+      "Explain chemical equilibrium in simple words",
+      "chemistry"
+    ],
+    [
+      "Give me a worked example of chemical equilibrium",
+      "chemistry"
+    ],
+    [
+      "Explain Le Chatelier principle in simple words",
+      "chemistry"
+    ],
+    [
+      "Give me a worked example of Le Chatelier principle",
+      "chemistry"
+    ],
+    [
+      "Explain electrolysis in simple words",
+      "chemistry"
+    ],
+    [
+      "Give me a worked example of electrolysis",
+      "chemistry"
+    ],
+    [
+      "Explain organic functional groups in simple words",
+      "chemistry"
+    ],
+    [
+      "Give me a worked example of organic functional groups",
+      "chemistry"
+    ],
+    [
+      "Explain isomerism in simple words",
+      "chemistry"
+    ],
+    [
+      "Give me a worked example of isomerism",
+      "chemistry"
+    ],
+    [
+      "Explain enthalpy profiles in simple words",
+      "chemistry"
+    ],
+    [
+      "Give me a worked example of enthalpy profiles",
+      "chemistry"
+    ],
+    [
+      "Explain titration calculations in simple words",
+      "chemistry"
+    ],
+    [
+      "Give me a worked example of titration calculations",
+      "chemistry"
+    ],
+    [
+      "Explain intermolecular forces in simple words",
+      "chemistry"
+    ],
+    [
+      "Give me a worked example of intermolecular forces",
+      "chemistry"
+    ],
+    [
+      "Explain isotopes and relative atomic mass in simple words",
+      "chemistry"
+    ],
+    [
+      "Give me a worked example of isotopes and relative atomic mass",
+      "chemistry"
+    ],
+    [
+      "Explain photosynthesis in simple words",
+      "biology"
+    ],
+    [
+      "Give me a worked example of photosynthesis",
+      "biology"
+    ],
+    [
+      "Explain cellular respiration in simple words",
+      "biology"
+    ],
+    [
+      "Give me a worked example of cellular respiration",
+      "biology"
+    ],
+    [
+      "Explain homeostasis in simple words",
+      "biology"
+    ],
+    [
+      "Give me a worked example of homeostasis",
+      "biology"
+    ],
+    [
+      "Explain natural selection in simple words",
+      "biology"
+    ],
+    [
+      "Give me a worked example of natural selection",
+      "biology"
+    ],
+    [
+      "Explain DNA replication in simple words",
+      "biology"
+    ],
+    [
+      "Give me a worked example of DNA replication",
+      "biology"
+    ],
+    [
+      "Explain protein structure in simple words",
+      "biology"
+    ],
+    [
+      "Give me a worked example of protein structure",
+      "biology"
+    ],
+    [
+      "Explain ecological sampling in simple words",
+      "biology"
+    ],
+    [
+      "Give me a worked example of ecological sampling",
+      "biology"
+    ],
+    [
+      "Explain immune system in simple words",
+      "biology"
+    ],
+    [
+      "Give me a worked example of immune system",
+      "biology"
+    ],
+    [
+      "Explain binary arithmetic in simple words",
+      "computer_science"
+    ],
+    [
+      "Give me a worked example of binary arithmetic",
+      "computer_science"
+    ],
+    [
+      "Explain logic gates in simple words",
+      "computer_science"
+    ],
+    [
+      "Give me a worked example of logic gates",
+      "computer_science"
+    ],
+    [
+      "Explain stack and queue in simple words",
+      "computer_science"
+    ],
+    [
+      "Give me a worked example of stack and queue",
+      "computer_science"
+    ],
+    [
+      "Explain recursion in simple words",
+      "computer_science"
+    ],
+    [
+      "Give me a worked example of recursion",
+      "computer_science"
+    ],
+    [
+      "Explain sorting algorithms in simple words",
+      "computer_science"
+    ],
+    [
+      "Give me a worked example of sorting algorithms",
+      "computer_science"
+    ],
+    [
+      "Explain search algorithms in simple words",
+      "computer_science"
+    ],
+    [
+      "Give me a worked example of search algorithms",
+      "computer_science"
+    ],
+    [
+      "Explain SQL aggregation in simple words",
+      "computer_science"
+    ],
+    [
+      "Give me a worked example of SQL aggregation",
+      "computer_science"
+    ],
+    [
+      "Explain software testing in simple words",
+      "computer_science"
+    ],
+    [
+      "Give me a worked example of software testing",
       "computer_science"
     ]
   ],
@@ -23729,6 +24065,5481 @@
         "computer_science"
       ],
       "answer": "Give one practical control that supports each of confidentiality, integrity and availability in a school portal.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-simultaneous-equations-concept",
+      "title": "Simultaneous Equations: Core concept",
+      "category": "mathematics",
+      "questions": [
+        "Explain simultaneous equations in simple words.",
+        "How does simultaneous equations work?",
+        "Can you give me a simultaneous equations example?"
+      ],
+      "keywords": [
+        "simultaneous equations",
+        "simultaneous",
+        "equations",
+        "core concept",
+        "mathematics"
+      ],
+      "concepts": [
+        "simultaneous equations",
+        "mathematics"
+      ],
+      "answer": "A pair of simultaneous equations must be satisfied by the same values of the unknowns. Graphically, a solution is the intersection of the two lines.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-simultaneous-equations-worked",
+      "title": "Simultaneous Equations: Worked example",
+      "category": "mathematics",
+      "questions": [
+        "Explain simultaneous equations in simple words.",
+        "How does simultaneous equations work?",
+        "Can you give me a simultaneous equations example?"
+      ],
+      "keywords": [
+        "simultaneous equations",
+        "simultaneous",
+        "equations",
+        "worked example",
+        "mathematics"
+      ],
+      "concepts": [
+        "simultaneous equations",
+        "mathematics"
+      ],
+      "answer": "For x+y=7 and x−y=1, adding gives 2x=8, so x=4; then y=3. Both equations are satisfied.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-simultaneous-equations-misconception",
+      "title": "Simultaneous Equations: Common misconception",
+      "category": "mathematics",
+      "questions": [
+        "Explain simultaneous equations in simple words.",
+        "How does simultaneous equations work?",
+        "Can you give me a simultaneous equations example?"
+      ],
+      "keywords": [
+        "simultaneous equations",
+        "simultaneous",
+        "equations",
+        "common misconception",
+        "mathematics"
+      ],
+      "concepts": [
+        "simultaneous equations",
+        "mathematics"
+      ],
+      "answer": "Do not solve each equation independently and combine unrelated values. Check the same ordered pair in both equations.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-simultaneous-equations-application",
+      "title": "Simultaneous Equations: Real-world application",
+      "category": "mathematics",
+      "questions": [
+        "Explain simultaneous equations in simple words.",
+        "How does simultaneous equations work?",
+        "Can you give me a simultaneous equations example?"
+      ],
+      "keywords": [
+        "simultaneous equations",
+        "simultaneous",
+        "equations",
+        "real-world application",
+        "mathematics"
+      ],
+      "concepts": [
+        "simultaneous equations",
+        "mathematics"
+      ],
+      "answer": "Simultaneous equations can model two unknown quantities when two independent relationships are known, such as ticket prices and ticket counts.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-simultaneous-equations-practice",
+      "title": "Simultaneous Equations: Practice question",
+      "category": "mathematics",
+      "questions": [
+        "Explain simultaneous equations in simple words.",
+        "How does simultaneous equations work?",
+        "Can you give me a simultaneous equations example?"
+      ],
+      "keywords": [
+        "simultaneous equations",
+        "simultaneous",
+        "equations",
+        "practice question",
+        "mathematics"
+      ],
+      "concepts": [
+        "simultaneous equations",
+        "mathematics"
+      ],
+      "answer": "Solve 2x+y=11 and x−y=1. Find x and y, then substitute your pair into both original equations.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-inequalities-concept",
+      "title": "Inequalities: Core concept",
+      "category": "mathematics",
+      "questions": [
+        "Explain inequalities in simple words.",
+        "How does inequalities work?",
+        "Can you give me a inequalities example?"
+      ],
+      "keywords": [
+        "inequalities",
+        "inequalities",
+        "core concept",
+        "mathematics"
+      ],
+      "concepts": [
+        "inequalities",
+        "mathematics"
+      ],
+      "answer": "An inequality compares quantities using symbols such as <, >, ≤ and ≥. Adding or subtracting the same value preserves its direction; multiplying or dividing by a negative reverses it.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-inequalities-worked",
+      "title": "Inequalities: Worked example",
+      "category": "mathematics",
+      "questions": [
+        "Explain inequalities in simple words.",
+        "How does inequalities work?",
+        "Can you give me a inequalities example?"
+      ],
+      "keywords": [
+        "inequalities",
+        "inequalities",
+        "worked example",
+        "mathematics"
+      ],
+      "concepts": [
+        "inequalities",
+        "mathematics"
+      ],
+      "answer": "Solve −2x<6. Dividing both sides by −2 reverses the sign, giving x>−3.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-inequalities-misconception",
+      "title": "Inequalities: Common misconception",
+      "category": "mathematics",
+      "questions": [
+        "Explain inequalities in simple words.",
+        "How does inequalities work?",
+        "Can you give me a inequalities example?"
+      ],
+      "keywords": [
+        "inequalities",
+        "inequalities",
+        "common misconception",
+        "mathematics"
+      ],
+      "concepts": [
+        "inequalities",
+        "mathematics"
+      ],
+      "answer": "The inequality sign must reverse when both sides are multiplied or divided by a negative number.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-inequalities-application",
+      "title": "Inequalities: Real-world application",
+      "category": "mathematics",
+      "questions": [
+        "Explain inequalities in simple words.",
+        "How does inequalities work?",
+        "Can you give me a inequalities example?"
+      ],
+      "keywords": [
+        "inequalities",
+        "inequalities",
+        "real-world application",
+        "mathematics"
+      ],
+      "concepts": [
+        "inequalities",
+        "mathematics"
+      ],
+      "answer": "Inequalities describe ranges of acceptable values, such as capacity limits, budgets and engineering tolerances.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-inequalities-practice",
+      "title": "Inequalities: Practice question",
+      "category": "mathematics",
+      "questions": [
+        "Explain inequalities in simple words.",
+        "How does inequalities work?",
+        "Can you give me a inequalities example?"
+      ],
+      "keywords": [
+        "inequalities",
+        "inequalities",
+        "practice question",
+        "mathematics"
+      ],
+      "concepts": [
+        "inequalities",
+        "mathematics"
+      ],
+      "answer": "Solve 3−2x≤9. Show why the inequality direction changes when you divide by −2.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-coordinate-geometry-concept",
+      "title": "Coordinate Geometry: Core concept",
+      "category": "mathematics",
+      "questions": [
+        "Explain coordinate geometry in simple words.",
+        "How does coordinate geometry work?",
+        "Can you give me a coordinate geometry example?"
+      ],
+      "keywords": [
+        "coordinate geometry",
+        "coordinate",
+        "geometry",
+        "core concept",
+        "mathematics"
+      ],
+      "concepts": [
+        "coordinate geometry",
+        "mathematics"
+      ],
+      "answer": "Coordinate geometry uses algebra to describe points, lines and shapes on a coordinate plane. The gradient between two points is the change in y divided by the change in x.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-coordinate-geometry-worked",
+      "title": "Coordinate Geometry: Worked example",
+      "category": "mathematics",
+      "questions": [
+        "Explain coordinate geometry in simple words.",
+        "How does coordinate geometry work?",
+        "Can you give me a coordinate geometry example?"
+      ],
+      "keywords": [
+        "coordinate geometry",
+        "coordinate",
+        "geometry",
+        "worked example",
+        "mathematics"
+      ],
+      "concepts": [
+        "coordinate geometry",
+        "mathematics"
+      ],
+      "answer": "Between (1,2) and (5,10), gradient=(10−2)/(5−1)=2.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-coordinate-geometry-misconception",
+      "title": "Coordinate Geometry: Common misconception",
+      "category": "mathematics",
+      "questions": [
+        "Explain coordinate geometry in simple words.",
+        "How does coordinate geometry work?",
+        "Can you give me a coordinate geometry example?"
+      ],
+      "keywords": [
+        "coordinate geometry",
+        "coordinate",
+        "geometry",
+        "common misconception",
+        "mathematics"
+      ],
+      "concepts": [
+        "coordinate geometry",
+        "mathematics"
+      ],
+      "answer": "A line's gradient is not simply its vertical change; it is vertical change divided by horizontal change.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-coordinate-geometry-application",
+      "title": "Coordinate Geometry: Real-world application",
+      "category": "mathematics",
+      "questions": [
+        "Explain coordinate geometry in simple words.",
+        "How does coordinate geometry work?",
+        "Can you give me a coordinate geometry example?"
+      ],
+      "keywords": [
+        "coordinate geometry",
+        "coordinate",
+        "geometry",
+        "real-world application",
+        "mathematics"
+      ],
+      "concepts": [
+        "coordinate geometry",
+        "mathematics"
+      ],
+      "answer": "Maps, computer graphics and engineering drawings use coordinates to represent position and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-coordinate-geometry-practice",
+      "title": "Coordinate Geometry: Practice question",
+      "category": "mathematics",
+      "questions": [
+        "Explain coordinate geometry in simple words.",
+        "How does coordinate geometry work?",
+        "Can you give me a coordinate geometry example?"
+      ],
+      "keywords": [
+        "coordinate geometry",
+        "coordinate",
+        "geometry",
+        "practice question",
+        "mathematics"
+      ],
+      "concepts": [
+        "coordinate geometry",
+        "mathematics"
+      ],
+      "answer": "Find the gradient of the line through (−2,3) and (4,−9). Include the sign.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-circle-theorems-concept",
+      "title": "Circle Theorems: Core concept",
+      "category": "mathematics",
+      "questions": [
+        "Explain circle theorems in simple words.",
+        "How does circle theorems work?",
+        "Can you give me a circle theorems example?"
+      ],
+      "keywords": [
+        "circle theorems",
+        "circle",
+        "theorems",
+        "core concept",
+        "mathematics"
+      ],
+      "concepts": [
+        "circle theorems",
+        "mathematics"
+      ],
+      "answer": "Circle theorems describe angle and length relationships for points, chords, tangents and arcs on a circle. The angle at the centre is twice the angle at the circumference standing on the same arc.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-circle-theorems-worked",
+      "title": "Circle Theorems: Worked example",
+      "category": "mathematics",
+      "questions": [
+        "Explain circle theorems in simple words.",
+        "How does circle theorems work?",
+        "Can you give me a circle theorems example?"
+      ],
+      "keywords": [
+        "circle theorems",
+        "circle",
+        "theorems",
+        "worked example",
+        "mathematics"
+      ],
+      "concepts": [
+        "circle theorems",
+        "mathematics"
+      ],
+      "answer": "If an angle at the circumference subtending an arc is 35°, the angle at the centre subtending that same arc is 70°.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-circle-theorems-misconception",
+      "title": "Circle Theorems: Common misconception",
+      "category": "mathematics",
+      "questions": [
+        "Explain circle theorems in simple words.",
+        "How does circle theorems work?",
+        "Can you give me a circle theorems example?"
+      ],
+      "keywords": [
+        "circle theorems",
+        "circle",
+        "theorems",
+        "common misconception",
+        "mathematics"
+      ],
+      "concepts": [
+        "circle theorems",
+        "mathematics"
+      ],
+      "answer": "The doubled-angle rule applies to angles standing on the same arc; do not apply it to unrelated angles.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-circle-theorems-application",
+      "title": "Circle Theorems: Real-world application",
+      "category": "mathematics",
+      "questions": [
+        "Explain circle theorems in simple words.",
+        "How does circle theorems work?",
+        "Can you give me a circle theorems example?"
+      ],
+      "keywords": [
+        "circle theorems",
+        "circle",
+        "theorems",
+        "real-world application",
+        "mathematics"
+      ],
+      "concepts": [
+        "circle theorems",
+        "mathematics"
+      ],
+      "answer": "Circle theorems help solve geometric design problems involving wheels, arcs, circular structures and tangential contact.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-circle-theorems-practice",
+      "title": "Circle Theorems: Practice question",
+      "category": "mathematics",
+      "questions": [
+        "Explain circle theorems in simple words.",
+        "How does circle theorems work?",
+        "Can you give me a circle theorems example?"
+      ],
+      "keywords": [
+        "circle theorems",
+        "circle",
+        "theorems",
+        "practice question",
+        "mathematics"
+      ],
+      "concepts": [
+        "circle theorems",
+        "mathematics"
+      ],
+      "answer": "An angle at the circumference subtending a particular arc is 42°. Find the angle at the centre subtending the same arc.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-trigonometric-ratios-concept",
+      "title": "Trigonometric Ratios: Core concept",
+      "category": "mathematics",
+      "questions": [
+        "Explain trigonometric ratios in simple words.",
+        "How does trigonometric ratios work?",
+        "Can you give me a trigonometric ratios example?"
+      ],
+      "keywords": [
+        "trigonometric ratios",
+        "trigonometric",
+        "ratios",
+        "core concept",
+        "mathematics"
+      ],
+      "concepts": [
+        "trigonometric ratios",
+        "mathematics"
+      ],
+      "answer": "For an acute angle in a right triangle, sinθ=opposite/hypotenuse, cosθ=adjacent/hypotenuse and tanθ=opposite/adjacent.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-trigonometric-ratios-worked",
+      "title": "Trigonometric Ratios: Worked example",
+      "category": "mathematics",
+      "questions": [
+        "Explain trigonometric ratios in simple words.",
+        "How does trigonometric ratios work?",
+        "Can you give me a trigonometric ratios example?"
+      ],
+      "keywords": [
+        "trigonometric ratios",
+        "trigonometric",
+        "ratios",
+        "worked example",
+        "mathematics"
+      ],
+      "concepts": [
+        "trigonometric ratios",
+        "mathematics"
+      ],
+      "answer": "If the opposite side is 3 and hypotenuse is 5, sinθ=3/5=0.6.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-trigonometric-ratios-misconception",
+      "title": "Trigonometric Ratios: Common misconception",
+      "category": "mathematics",
+      "questions": [
+        "Explain trigonometric ratios in simple words.",
+        "How does trigonometric ratios work?",
+        "Can you give me a trigonometric ratios example?"
+      ],
+      "keywords": [
+        "trigonometric ratios",
+        "trigonometric",
+        "ratios",
+        "common misconception",
+        "mathematics"
+      ],
+      "concepts": [
+        "trigonometric ratios",
+        "mathematics"
+      ],
+      "answer": "Do not swap opposite and adjacent: identify sides relative to the angle being used, not the page orientation.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-trigonometric-ratios-application",
+      "title": "Trigonometric Ratios: Real-world application",
+      "category": "mathematics",
+      "questions": [
+        "Explain trigonometric ratios in simple words.",
+        "How does trigonometric ratios work?",
+        "Can you give me a trigonometric ratios example?"
+      ],
+      "keywords": [
+        "trigonometric ratios",
+        "trigonometric",
+        "ratios",
+        "real-world application",
+        "mathematics"
+      ],
+      "concepts": [
+        "trigonometric ratios",
+        "mathematics"
+      ],
+      "answer": "Surveying and construction use trigonometry to estimate heights, distances and slopes that are difficult to measure directly.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-trigonometric-ratios-practice",
+      "title": "Trigonometric Ratios: Practice question",
+      "category": "mathematics",
+      "questions": [
+        "Explain trigonometric ratios in simple words.",
+        "How does trigonometric ratios work?",
+        "Can you give me a trigonometric ratios example?"
+      ],
+      "keywords": [
+        "trigonometric ratios",
+        "trigonometric",
+        "ratios",
+        "practice question",
+        "mathematics"
+      ],
+      "concepts": [
+        "trigonometric ratios",
+        "mathematics"
+      ],
+      "answer": "A right triangle has adjacent side 8 cm and hypotenuse 10 cm. Find cosθ for the angle between those sides.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-binomial-probability-concept",
+      "title": "Binomial Probability: Core concept",
+      "category": "mathematics",
+      "questions": [
+        "Explain binomial probability in simple words.",
+        "How does binomial probability work?",
+        "Can you give me a binomial probability example?"
+      ],
+      "keywords": [
+        "binomial probability",
+        "binomial",
+        "probability",
+        "core concept",
+        "mathematics"
+      ],
+      "concepts": [
+        "binomial probability",
+        "mathematics"
+      ],
+      "answer": "A binomial model applies when there is a fixed number of independent trials, each with two outcomes, and a constant probability p of success. The probability of exactly r successes in n trials is nCr pʳ(1−p)ⁿ⁻ʳ.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-binomial-probability-worked",
+      "title": "Binomial Probability: Worked example",
+      "category": "mathematics",
+      "questions": [
+        "Explain binomial probability in simple words.",
+        "How does binomial probability work?",
+        "Can you give me a binomial probability example?"
+      ],
+      "keywords": [
+        "binomial probability",
+        "binomial",
+        "probability",
+        "worked example",
+        "mathematics"
+      ],
+      "concepts": [
+        "binomial probability",
+        "mathematics"
+      ],
+      "answer": "For n=3, p=0.5, the probability of exactly two successes is 3C2(0.5)²(0.5)=0.375.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-binomial-probability-misconception",
+      "title": "Binomial Probability: Common misconception",
+      "category": "mathematics",
+      "questions": [
+        "Explain binomial probability in simple words.",
+        "How does binomial probability work?",
+        "Can you give me a binomial probability example?"
+      ],
+      "keywords": [
+        "binomial probability",
+        "binomial",
+        "probability",
+        "common misconception",
+        "mathematics"
+      ],
+      "concepts": [
+        "binomial probability",
+        "mathematics"
+      ],
+      "answer": "A binomial model is not suitable if trials are dependent or the success probability changes between trials.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-binomial-probability-application",
+      "title": "Binomial Probability: Real-world application",
+      "category": "mathematics",
+      "questions": [
+        "Explain binomial probability in simple words.",
+        "How does binomial probability work?",
+        "Can you give me a binomial probability example?"
+      ],
+      "keywords": [
+        "binomial probability",
+        "binomial",
+        "probability",
+        "real-world application",
+        "mathematics"
+      ],
+      "concepts": [
+        "binomial probability",
+        "mathematics"
+      ],
+      "answer": "Quality-control sampling can use binomial models when each inspected item has the same independent probability of being defective.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-binomial-probability-practice",
+      "title": "Binomial Probability: Practice question",
+      "category": "mathematics",
+      "questions": [
+        "Explain binomial probability in simple words.",
+        "How does binomial probability work?",
+        "Can you give me a binomial probability example?"
+      ],
+      "keywords": [
+        "binomial probability",
+        "binomial",
+        "probability",
+        "practice question",
+        "mathematics"
+      ],
+      "concepts": [
+        "binomial probability",
+        "mathematics"
+      ],
+      "answer": "A fair coin is tossed four times. Write the probability of exactly three heads using the binomial formula.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-standard-deviation-concept",
+      "title": "Standard Deviation: Core concept",
+      "category": "mathematics",
+      "questions": [
+        "Explain standard deviation in simple words.",
+        "How does standard deviation work?",
+        "Can you give me a standard deviation example?"
+      ],
+      "keywords": [
+        "standard deviation",
+        "standard",
+        "deviation",
+        "core concept",
+        "mathematics"
+      ],
+      "concepts": [
+        "standard deviation",
+        "mathematics"
+      ],
+      "answer": "Standard deviation measures the spread of data around its mean, in the same units as the original observations. A larger standard deviation indicates greater dispersion around the mean.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-standard-deviation-worked",
+      "title": "Standard Deviation: Worked example",
+      "category": "mathematics",
+      "questions": [
+        "Explain standard deviation in simple words.",
+        "How does standard deviation work?",
+        "Can you give me a standard deviation example?"
+      ],
+      "keywords": [
+        "standard deviation",
+        "standard",
+        "deviation",
+        "worked example",
+        "mathematics"
+      ],
+      "concepts": [
+        "standard deviation",
+        "mathematics"
+      ],
+      "answer": "For data 2, 4, 6, the mean is 4. The population variance is [(2−4)²+(4−4)²+(6−4)²]/3=8/3, so standard deviation is √(8/3).",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-standard-deviation-misconception",
+      "title": "Standard Deviation: Common misconception",
+      "category": "mathematics",
+      "questions": [
+        "Explain standard deviation in simple words.",
+        "How does standard deviation work?",
+        "Can you give me a standard deviation example?"
+      ],
+      "keywords": [
+        "standard deviation",
+        "standard",
+        "deviation",
+        "common misconception",
+        "mathematics"
+      ],
+      "concepts": [
+        "standard deviation",
+        "mathematics"
+      ],
+      "answer": "Standard deviation is not the same as the range. It uses the deviations of all observations from the mean.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-standard-deviation-application",
+      "title": "Standard Deviation: Real-world application",
+      "category": "mathematics",
+      "questions": [
+        "Explain standard deviation in simple words.",
+        "How does standard deviation work?",
+        "Can you give me a standard deviation example?"
+      ],
+      "keywords": [
+        "standard deviation",
+        "standard",
+        "deviation",
+        "real-world application",
+        "mathematics"
+      ],
+      "concepts": [
+        "standard deviation",
+        "mathematics"
+      ],
+      "answer": "Analysts use standard deviation to describe variation in measurements, test scores or production processes; context matters when comparing groups.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-standard-deviation-practice",
+      "title": "Standard Deviation: Practice question",
+      "category": "mathematics",
+      "questions": [
+        "Explain standard deviation in simple words.",
+        "How does standard deviation work?",
+        "Can you give me a standard deviation example?"
+      ],
+      "keywords": [
+        "standard deviation",
+        "standard",
+        "deviation",
+        "practice question",
+        "mathematics"
+      ],
+      "concepts": [
+        "standard deviation",
+        "mathematics"
+      ],
+      "answer": "Explain what a standard deviation of zero tells you about a dataset.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-proof-by-contradiction-concept",
+      "title": "Proof By Contradiction: Core concept",
+      "category": "mathematics",
+      "questions": [
+        "Explain proof by contradiction in simple words.",
+        "How does proof by contradiction work?",
+        "Can you give me a proof by contradiction example?"
+      ],
+      "keywords": [
+        "proof by contradiction",
+        "proof",
+        "by",
+        "contradiction",
+        "core concept",
+        "mathematics"
+      ],
+      "concepts": [
+        "proof by contradiction",
+        "mathematics"
+      ],
+      "answer": "A proof by contradiction assumes the opposite of the statement to be proved, derives a logical impossibility, and concludes that the original statement must hold.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-proof-by-contradiction-worked",
+      "title": "Proof By Contradiction: Worked example",
+      "category": "mathematics",
+      "questions": [
+        "Explain proof by contradiction in simple words.",
+        "How does proof by contradiction work?",
+        "Can you give me a proof by contradiction example?"
+      ],
+      "keywords": [
+        "proof by contradiction",
+        "proof",
+        "by",
+        "contradiction",
+        "worked example",
+        "mathematics"
+      ],
+      "concepts": [
+        "proof by contradiction",
+        "mathematics"
+      ],
+      "answer": "To show there is no greatest integer, assume a greatest integer n exists. Then n+1 is an integer greater than n, a contradiction.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-proof-by-contradiction-misconception",
+      "title": "Proof By Contradiction: Common misconception",
+      "category": "mathematics",
+      "questions": [
+        "Explain proof by contradiction in simple words.",
+        "How does proof by contradiction work?",
+        "Can you give me a proof by contradiction example?"
+      ],
+      "keywords": [
+        "proof by contradiction",
+        "proof",
+        "by",
+        "contradiction",
+        "common misconception",
+        "mathematics"
+      ],
+      "concepts": [
+        "proof by contradiction",
+        "mathematics"
+      ],
+      "answer": "A contradiction must follow logically from the assumption and accepted facts; merely stating that an assumption feels impossible is not a proof.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-proof-by-contradiction-application",
+      "title": "Proof By Contradiction: Real-world application",
+      "category": "mathematics",
+      "questions": [
+        "Explain proof by contradiction in simple words.",
+        "How does proof by contradiction work?",
+        "Can you give me a proof by contradiction example?"
+      ],
+      "keywords": [
+        "proof by contradiction",
+        "proof",
+        "by",
+        "contradiction",
+        "real-world application",
+        "mathematics"
+      ],
+      "concepts": [
+        "proof by contradiction",
+        "mathematics"
+      ],
+      "answer": "Contradiction is useful in number theory and in proving that certain mathematical objects cannot exist.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-mathematics-proof-by-contradiction-practice",
+      "title": "Proof By Contradiction: Practice question",
+      "category": "mathematics",
+      "questions": [
+        "Explain proof by contradiction in simple words.",
+        "How does proof by contradiction work?",
+        "Can you give me a proof by contradiction example?"
+      ],
+      "keywords": [
+        "proof by contradiction",
+        "proof",
+        "by",
+        "contradiction",
+        "practice question",
+        "mathematics"
+      ],
+      "concepts": [
+        "proof by contradiction",
+        "mathematics"
+      ],
+      "answer": "Outline a contradiction proof that the sum of an even integer and an odd integer is odd, by assuming the sum is even and examining parity.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-projectile-motion-concept",
+      "title": "Projectile Motion: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain projectile motion in simple words.",
+        "How does projectile motion work?",
+        "Can you give me a projectile motion example?"
+      ],
+      "keywords": [
+        "projectile motion",
+        "projectile",
+        "motion",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "projectile motion",
+        "physics"
+      ],
+      "answer": "Ideal projectile motion near Earth's surface can be analysed by treating horizontal and vertical motion separately. Ignoring air resistance, horizontal acceleration is zero and vertical acceleration is approximately g downward.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-projectile-motion-worked",
+      "title": "Projectile Motion: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain projectile motion in simple words.",
+        "How does projectile motion work?",
+        "Can you give me a projectile motion example?"
+      ],
+      "keywords": [
+        "projectile motion",
+        "projectile",
+        "motion",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "projectile motion",
+        "physics"
+      ],
+      "answer": "A ball launched horizontally at 4 m s⁻¹ keeps that horizontal velocity in the ideal model while its vertical velocity changes due to gravity.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-projectile-motion-misconception",
+      "title": "Projectile Motion: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain projectile motion in simple words.",
+        "How does projectile motion work?",
+        "Can you give me a projectile motion example?"
+      ],
+      "keywords": [
+        "projectile motion",
+        "projectile",
+        "motion",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "projectile motion",
+        "physics"
+      ],
+      "answer": "Do not treat the projectile's velocity as constant in both directions: gravity changes the vertical component.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-projectile-motion-application",
+      "title": "Projectile Motion: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain projectile motion in simple words.",
+        "How does projectile motion work?",
+        "Can you give me a projectile motion example?"
+      ],
+      "keywords": [
+        "projectile motion",
+        "projectile",
+        "motion",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "projectile motion",
+        "physics"
+      ],
+      "answer": "Projectile models help estimate the path of sports balls, fountains and objects in engineering simulations, while real air resistance may matter.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-projectile-motion-practice",
+      "title": "Projectile Motion: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain projectile motion in simple words.",
+        "How does projectile motion work?",
+        "Can you give me a projectile motion example?"
+      ],
+      "keywords": [
+        "projectile motion",
+        "projectile",
+        "motion",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "projectile motion",
+        "physics"
+      ],
+      "answer": "A projectile has horizontal velocity 6 m s⁻¹. In the absence of air resistance, what happens to this component during flight?",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-impulse-concept",
+      "title": "Impulse: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain impulse in simple words.",
+        "How does impulse work?",
+        "Can you give me a impulse example?"
+      ],
+      "keywords": [
+        "impulse",
+        "impulse",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "impulse",
+        "physics"
+      ],
+      "answer": "Impulse is the change in momentum and equals resultant force multiplied by the time interval when the force is constant: J=FΔt=Δp.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-impulse-worked",
+      "title": "Impulse: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain impulse in simple words.",
+        "How does impulse work?",
+        "Can you give me a impulse example?"
+      ],
+      "keywords": [
+        "impulse",
+        "impulse",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "impulse",
+        "physics"
+      ],
+      "answer": "A constant resultant force of 10 N acts for 0.2 s. The impulse is 2 N s, so momentum changes by 2 kg m s⁻¹.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-impulse-misconception",
+      "title": "Impulse: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain impulse in simple words.",
+        "How does impulse work?",
+        "Can you give me a impulse example?"
+      ],
+      "keywords": [
+        "impulse",
+        "impulse",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "impulse",
+        "physics"
+      ],
+      "answer": "Impulse is not force alone. A smaller force acting for longer can produce the same impulse as a larger force acting briefly.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-impulse-application",
+      "title": "Impulse: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain impulse in simple words.",
+        "How does impulse work?",
+        "Can you give me a impulse example?"
+      ],
+      "keywords": [
+        "impulse",
+        "impulse",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "impulse",
+        "physics"
+      ],
+      "answer": "Safety equipment can increase collision time, reducing average force for a given momentum change.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-impulse-practice",
+      "title": "Impulse: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain impulse in simple words.",
+        "How does impulse work?",
+        "Can you give me a impulse example?"
+      ],
+      "keywords": [
+        "impulse",
+        "impulse",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "impulse",
+        "physics"
+      ],
+      "answer": "A 5 N resultant force acts for 3 s. Calculate the impulse and state its unit.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-pressure-in-fluids-concept",
+      "title": "Pressure In Fluids: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain pressure in fluids in simple words.",
+        "How does pressure in fluids work?",
+        "Can you give me a pressure in fluids example?"
+      ],
+      "keywords": [
+        "pressure in fluids",
+        "pressure",
+        "in",
+        "fluids",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "pressure in fluids",
+        "physics"
+      ],
+      "answer": "Pressure is force per unit area. In a stationary liquid of density ρ, the pressure difference with depth h is Δp=ρgh, assuming uniform density and gravitational field.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-pressure-in-fluids-worked",
+      "title": "Pressure In Fluids: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain pressure in fluids in simple words.",
+        "How does pressure in fluids work?",
+        "Can you give me a pressure in fluids example?"
+      ],
+      "keywords": [
+        "pressure in fluids",
+        "pressure",
+        "in",
+        "fluids",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "pressure in fluids",
+        "physics"
+      ],
+      "answer": "For water of density 1000 kg m⁻³ at depth 2 m, the gauge pressure is approximately 1000×9.8×2=19,600 Pa.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-pressure-in-fluids-misconception",
+      "title": "Pressure In Fluids: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain pressure in fluids in simple words.",
+        "How does pressure in fluids work?",
+        "Can you give me a pressure in fluids example?"
+      ],
+      "keywords": [
+        "pressure in fluids",
+        "pressure",
+        "in",
+        "fluids",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "pressure in fluids",
+        "physics"
+      ],
+      "answer": "Fluid pressure at a given depth is not determined by the container's shape; it depends on depth, density and gravitational field strength.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-pressure-in-fluids-application",
+      "title": "Pressure In Fluids: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain pressure in fluids in simple words.",
+        "How does pressure in fluids work?",
+        "Can you give me a pressure in fluids example?"
+      ],
+      "keywords": [
+        "pressure in fluids",
+        "pressure",
+        "in",
+        "fluids",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "pressure in fluids",
+        "physics"
+      ],
+      "answer": "Dams and underwater equipment are designed with increasing liquid pressure at greater depths in mind.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-pressure-in-fluids-practice",
+      "title": "Pressure In Fluids: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain pressure in fluids in simple words.",
+        "How does pressure in fluids work?",
+        "Can you give me a pressure in fluids example?"
+      ],
+      "keywords": [
+        "pressure in fluids",
+        "pressure",
+        "in",
+        "fluids",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "pressure in fluids",
+        "physics"
+      ],
+      "answer": "Calculate the gauge pressure 3 m below the surface of a liquid of density 800 kg m⁻³, taking g=9.8 m s⁻².",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-specific-heat-capacity-concept",
+      "title": "Specific Heat Capacity: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain specific heat capacity in simple words.",
+        "How does specific heat capacity work?",
+        "Can you give me a specific heat capacity example?"
+      ],
+      "keywords": [
+        "specific heat capacity",
+        "specific",
+        "heat",
+        "capacity",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "specific heat capacity",
+        "physics"
+      ],
+      "answer": "Specific heat capacity c is the energy required to raise the temperature of 1 kg of a substance by 1 K without a change of state. The relationship is E=mcΔT.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-specific-heat-capacity-worked",
+      "title": "Specific Heat Capacity: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain specific heat capacity in simple words.",
+        "How does specific heat capacity work?",
+        "Can you give me a specific heat capacity example?"
+      ],
+      "keywords": [
+        "specific heat capacity",
+        "specific",
+        "heat",
+        "capacity",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "specific heat capacity",
+        "physics"
+      ],
+      "answer": "Heating 2 kg of a material with c=500 J kg⁻¹ K⁻¹ by 10 K requires E=2×500×10=10,000 J.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-specific-heat-capacity-misconception",
+      "title": "Specific Heat Capacity: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain specific heat capacity in simple words.",
+        "How does specific heat capacity work?",
+        "Can you give me a specific heat capacity example?"
+      ],
+      "keywords": [
+        "specific heat capacity",
+        "specific",
+        "heat",
+        "capacity",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "specific heat capacity",
+        "physics"
+      ],
+      "answer": "Do not use the temperature change in degrees Celsius as though it were an absolute temperature; a change of 1°C equals a change of 1 K.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-specific-heat-capacity-application",
+      "title": "Specific Heat Capacity: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain specific heat capacity in simple words.",
+        "How does specific heat capacity work?",
+        "Can you give me a specific heat capacity example?"
+      ],
+      "keywords": [
+        "specific heat capacity",
+        "specific",
+        "heat",
+        "capacity",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "specific heat capacity",
+        "physics"
+      ],
+      "answer": "Thermal storage and material selection use specific heat capacity to predict how much energy is needed to warm or cool objects.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-specific-heat-capacity-practice",
+      "title": "Specific Heat Capacity: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain specific heat capacity in simple words.",
+        "How does specific heat capacity work?",
+        "Can you give me a specific heat capacity example?"
+      ],
+      "keywords": [
+        "specific heat capacity",
+        "specific",
+        "heat",
+        "capacity",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "specific heat capacity",
+        "physics"
+      ],
+      "answer": "A 0.5 kg sample with c=400 J kg⁻¹ K⁻¹ warms by 15 K. Calculate the energy transferred.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-electromagnetic-induction-concept",
+      "title": "Electromagnetic Induction: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain electromagnetic induction in simple words.",
+        "How does electromagnetic induction work?",
+        "Can you give me a electromagnetic induction example?"
+      ],
+      "keywords": [
+        "electromagnetic induction",
+        "electromagnetic",
+        "induction",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "electromagnetic induction",
+        "physics"
+      ],
+      "answer": "Electromagnetic induction occurs when magnetic flux linkage through a circuit changes, producing an induced electromotive force. The induced effect opposes the change that produces it, as described by Lenz's law.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-electromagnetic-induction-worked",
+      "title": "Electromagnetic Induction: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain electromagnetic induction in simple words.",
+        "How does electromagnetic induction work?",
+        "Can you give me a electromagnetic induction example?"
+      ],
+      "keywords": [
+        "electromagnetic induction",
+        "electromagnetic",
+        "induction",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "electromagnetic induction",
+        "physics"
+      ],
+      "answer": "Moving a magnet into a coil changes the magnetic flux through the coil and can induce a voltage; moving it faster generally increases the rate of change.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-electromagnetic-induction-misconception",
+      "title": "Electromagnetic Induction: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain electromagnetic induction in simple words.",
+        "How does electromagnetic induction work?",
+        "Can you give me a electromagnetic induction example?"
+      ],
+      "keywords": [
+        "electromagnetic induction",
+        "electromagnetic",
+        "induction",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "electromagnetic induction",
+        "physics"
+      ],
+      "answer": "A magnetic field being present is not enough by itself: induction requires a change in magnetic flux linkage.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-electromagnetic-induction-application",
+      "title": "Electromagnetic Induction: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain electromagnetic induction in simple words.",
+        "How does electromagnetic induction work?",
+        "Can you give me a electromagnetic induction example?"
+      ],
+      "keywords": [
+        "electromagnetic induction",
+        "electromagnetic",
+        "induction",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "electromagnetic induction",
+        "physics"
+      ],
+      "answer": "Generators and transformers rely on electromagnetic induction to transfer energy electrically.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-electromagnetic-induction-practice",
+      "title": "Electromagnetic Induction: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain electromagnetic induction in simple words.",
+        "How does electromagnetic induction work?",
+        "Can you give me a electromagnetic induction example?"
+      ],
+      "keywords": [
+        "electromagnetic induction",
+        "electromagnetic",
+        "induction",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "electromagnetic induction",
+        "physics"
+      ],
+      "answer": "State two ways to increase the magnitude of induced emf in a coil when moving a magnet relative to it.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-resistance-and-resistivity-concept",
+      "title": "Resistance And Resistivity: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain resistance and resistivity in simple words.",
+        "How does resistance and resistivity work?",
+        "Can you give me a resistance and resistivity example?"
+      ],
+      "keywords": [
+        "resistance and resistivity",
+        "resistance",
+        "and",
+        "resistivity",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "resistance and resistivity",
+        "physics"
+      ],
+      "answer": "Resistance R is the ratio of potential difference to current for an ohmic component. For a uniform wire, R=ρL/A, where ρ is resistivity, L is length and A is cross-sectional area.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-resistance-and-resistivity-worked",
+      "title": "Resistance And Resistivity: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain resistance and resistivity in simple words.",
+        "How does resistance and resistivity work?",
+        "Can you give me a resistance and resistivity example?"
+      ],
+      "keywords": [
+        "resistance and resistivity",
+        "resistance",
+        "and",
+        "resistivity",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "resistance and resistivity",
+        "physics"
+      ],
+      "answer": "If a wire's length doubles while material and cross-sectional area remain constant, its resistance doubles.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-resistance-and-resistivity-misconception",
+      "title": "Resistance And Resistivity: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain resistance and resistivity in simple words.",
+        "How does resistance and resistivity work?",
+        "Can you give me a resistance and resistivity example?"
+      ],
+      "keywords": [
+        "resistance and resistivity",
+        "resistance",
+        "and",
+        "resistivity",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "resistance and resistivity",
+        "physics"
+      ],
+      "answer": "Resistance and resistivity are not interchangeable: resistivity is a material property, while resistance also depends on dimensions.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-resistance-and-resistivity-application",
+      "title": "Resistance And Resistivity: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain resistance and resistivity in simple words.",
+        "How does resistance and resistivity work?",
+        "Can you give me a resistance and resistivity example?"
+      ],
+      "keywords": [
+        "resistance and resistivity",
+        "resistance",
+        "and",
+        "resistivity",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "resistance and resistivity",
+        "physics"
+      ],
+      "answer": "Engineers choose wire materials and dimensions to balance electrical losses, heating and mechanical requirements.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-resistance-and-resistivity-practice",
+      "title": "Resistance And Resistivity: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain resistance and resistivity in simple words.",
+        "How does resistance and resistivity work?",
+        "Can you give me a resistance and resistivity example?"
+      ],
+      "keywords": [
+        "resistance and resistivity",
+        "resistance",
+        "and",
+        "resistivity",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "resistance and resistivity",
+        "physics"
+      ],
+      "answer": "A wire's length doubles and its cross-sectional area halves. By what factor does its resistance change if material and temperature remain constant?",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-capacitors-concept",
+      "title": "Capacitors: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain capacitors in simple words.",
+        "How does capacitors work?",
+        "Can you give me a capacitors example?"
+      ],
+      "keywords": [
+        "capacitors",
+        "capacitors",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "capacitors",
+        "physics"
+      ],
+      "answer": "A capacitor stores separated electric charge and energy in an electric field. Capacitance C is charge stored per unit potential difference: C=Q/V.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-capacitors-worked",
+      "title": "Capacitors: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain capacitors in simple words.",
+        "How does capacitors work?",
+        "Can you give me a capacitors example?"
+      ],
+      "keywords": [
+        "capacitors",
+        "capacitors",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "capacitors",
+        "physics"
+      ],
+      "answer": "A 100 μF capacitor at 12 V stores Q=CV=1200 μC, or 1.2 mC.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-capacitors-misconception",
+      "title": "Capacitors: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain capacitors in simple words.",
+        "How does capacitors work?",
+        "Can you give me a capacitors example?"
+      ],
+      "keywords": [
+        "capacitors",
+        "capacitors",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "capacitors",
+        "physics"
+      ],
+      "answer": "A capacitor does not create charge; it stores separated charge on its plates, with equal magnitude and opposite sign.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-capacitors-application",
+      "title": "Capacitors: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain capacitors in simple words.",
+        "How does capacitors work?",
+        "Can you give me a capacitors example?"
+      ],
+      "keywords": [
+        "capacitors",
+        "capacitors",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "capacitors",
+        "physics"
+      ],
+      "answer": "Capacitors are used in timing circuits, filtering, energy storage and smoothing voltage variations.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-capacitors-practice",
+      "title": "Capacitors: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain capacitors in simple words.",
+        "How does capacitors work?",
+        "Can you give me a capacitors example?"
+      ],
+      "keywords": [
+        "capacitors",
+        "capacitors",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "capacitors",
+        "physics"
+      ],
+      "answer": "A 20 μF capacitor is charged to 5 V. Calculate the charge stored.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-simple-harmonic-motion-concept",
+      "title": "Simple Harmonic Motion: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain simple harmonic motion in simple words.",
+        "How does simple harmonic motion work?",
+        "Can you give me a simple harmonic motion example?"
+      ],
+      "keywords": [
+        "simple harmonic motion",
+        "simple",
+        "harmonic",
+        "motion",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "simple harmonic motion",
+        "physics"
+      ],
+      "answer": "Simple harmonic motion occurs when acceleration is proportional to displacement from equilibrium and directed towards equilibrium: a=−ω²x.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-simple-harmonic-motion-worked",
+      "title": "Simple Harmonic Motion: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain simple harmonic motion in simple words.",
+        "How does simple harmonic motion work?",
+        "Can you give me a simple harmonic motion example?"
+      ],
+      "keywords": [
+        "simple harmonic motion",
+        "simple",
+        "harmonic",
+        "motion",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "simple harmonic motion",
+        "physics"
+      ],
+      "answer": "For x=0.02 m and ω=5 rad s⁻¹, acceleration is −25×0.02=−0.5 m s⁻², directed towards equilibrium.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-simple-harmonic-motion-misconception",
+      "title": "Simple Harmonic Motion: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain simple harmonic motion in simple words.",
+        "How does simple harmonic motion work?",
+        "Can you give me a simple harmonic motion example?"
+      ],
+      "keywords": [
+        "simple harmonic motion",
+        "simple",
+        "harmonic",
+        "motion",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "simple harmonic motion",
+        "physics"
+      ],
+      "answer": "In SHM, acceleration is not constant; its magnitude changes with displacement and is zero at equilibrium.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-simple-harmonic-motion-application",
+      "title": "Simple Harmonic Motion: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain simple harmonic motion in simple words.",
+        "How does simple harmonic motion work?",
+        "Can you give me a simple harmonic motion example?"
+      ],
+      "keywords": [
+        "simple harmonic motion",
+        "simple",
+        "harmonic",
+        "motion",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "simple harmonic motion",
+        "physics"
+      ],
+      "answer": "Oscillating springs and small-angle pendulums can approximate SHM, allowing their periods and energy changes to be modelled.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-simple-harmonic-motion-practice",
+      "title": "Simple Harmonic Motion: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain simple harmonic motion in simple words.",
+        "How does simple harmonic motion work?",
+        "Can you give me a simple harmonic motion example?"
+      ],
+      "keywords": [
+        "simple harmonic motion",
+        "simple",
+        "harmonic",
+        "motion",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "simple harmonic motion",
+        "physics"
+      ],
+      "answer": "An oscillator has angular frequency 4 rad s⁻¹ and displacement +0.1 m. Find its acceleration.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-nuclear-radiation-concept",
+      "title": "Nuclear Radiation: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain nuclear radiation in simple words.",
+        "How does nuclear radiation work?",
+        "Can you give me a nuclear radiation example?"
+      ],
+      "keywords": [
+        "nuclear radiation",
+        "nuclear",
+        "radiation",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "nuclear radiation",
+        "physics"
+      ],
+      "answer": "Alpha, beta and gamma radiation differ in nature, ionising ability and penetrating power. Alpha is a helium nucleus, beta is a fast electron or positron, and gamma is electromagnetic radiation.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-nuclear-radiation-worked",
+      "title": "Nuclear Radiation: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain nuclear radiation in simple words.",
+        "How does nuclear radiation work?",
+        "Can you give me a nuclear radiation example?"
+      ],
+      "keywords": [
+        "nuclear radiation",
+        "nuclear",
+        "radiation",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "nuclear radiation",
+        "physics"
+      ],
+      "answer": "A source emitting gamma radiation produces highly penetrating electromagnetic waves; suitable shielding and distance are selected according to the radiation and context.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-nuclear-radiation-misconception",
+      "title": "Nuclear Radiation: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain nuclear radiation in simple words.",
+        "How does nuclear radiation work?",
+        "Can you give me a nuclear radiation example?"
+      ],
+      "keywords": [
+        "nuclear radiation",
+        "nuclear",
+        "radiation",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "nuclear radiation",
+        "physics"
+      ],
+      "answer": "Gamma radiation is not a stream of massive charged particles; it is electromagnetic radiation with no electric charge.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-nuclear-radiation-application",
+      "title": "Nuclear Radiation: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain nuclear radiation in simple words.",
+        "How does nuclear radiation work?",
+        "Can you give me a nuclear radiation example?"
+      ],
+      "keywords": [
+        "nuclear radiation",
+        "nuclear",
+        "radiation",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "nuclear radiation",
+        "physics"
+      ],
+      "answer": "Medical imaging, treatment and industrial inspection use radiation under controlled procedures with exposure minimisation.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-physics-nuclear-radiation-practice",
+      "title": "Nuclear Radiation: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain nuclear radiation in simple words.",
+        "How does nuclear radiation work?",
+        "Can you give me a nuclear radiation example?"
+      ],
+      "keywords": [
+        "nuclear radiation",
+        "nuclear",
+        "radiation",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "nuclear radiation",
+        "physics"
+      ],
+      "answer": "Compare alpha and gamma radiation in terms of charge and relative penetrating ability.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-chemical-equilibrium-concept",
+      "title": "Chemical Equilibrium: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain chemical equilibrium in simple words.",
+        "How does chemical equilibrium work?",
+        "Can you give me a chemical equilibrium example?"
+      ],
+      "keywords": [
+        "chemical equilibrium",
+        "chemical",
+        "equilibrium",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "chemical equilibrium",
+        "chemistry"
+      ],
+      "answer": "Dynamic equilibrium in a closed system occurs when forward and reverse reaction rates are equal. Concentrations remain constant, though reactions continue.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-chemical-equilibrium-worked",
+      "title": "Chemical Equilibrium: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain chemical equilibrium in simple words.",
+        "How does chemical equilibrium work?",
+        "Can you give me a chemical equilibrium example?"
+      ],
+      "keywords": [
+        "chemical equilibrium",
+        "chemical",
+        "equilibrium",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "chemical equilibrium",
+        "chemistry"
+      ],
+      "answer": "For N₂+3H₂⇌2NH₃, at equilibrium ammonia continues to form and decompose at equal rates.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-chemical-equilibrium-misconception",
+      "title": "Chemical Equilibrium: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain chemical equilibrium in simple words.",
+        "How does chemical equilibrium work?",
+        "Can you give me a chemical equilibrium example?"
+      ],
+      "keywords": [
+        "chemical equilibrium",
+        "chemical",
+        "equilibrium",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "chemical equilibrium",
+        "chemistry"
+      ],
+      "answer": "Equilibrium does not mean equal concentrations or that reactions have stopped; it means equal forward and reverse rates.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-chemical-equilibrium-application",
+      "title": "Chemical Equilibrium: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain chemical equilibrium in simple words.",
+        "How does chemical equilibrium work?",
+        "Can you give me a chemical equilibrium example?"
+      ],
+      "keywords": [
+        "chemical equilibrium",
+        "chemical",
+        "equilibrium",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "chemical equilibrium",
+        "chemistry"
+      ],
+      "answer": "Industrial processes use equilibrium principles to choose conditions that improve product yield while considering cost and rate.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-chemical-equilibrium-practice",
+      "title": "Chemical Equilibrium: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain chemical equilibrium in simple words.",
+        "How does chemical equilibrium work?",
+        "Can you give me a chemical equilibrium example?"
+      ],
+      "keywords": [
+        "chemical equilibrium",
+        "chemical",
+        "equilibrium",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "chemical equilibrium",
+        "chemistry"
+      ],
+      "answer": "At dynamic equilibrium, what is equal: forward and reverse concentrations, or forward and reverse reaction rates?",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry--e-hatelier-principle-concept",
+      "title": "Le Chatelier Principle: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain Le Chatelier principle in simple words.",
+        "How does Le Chatelier principle work?",
+        "Can you give me a Le Chatelier principle example?"
+      ],
+      "keywords": [
+        "Le Chatelier principle",
+        "Le",
+        "Chatelier",
+        "principle",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "Le Chatelier principle",
+        "chemistry"
+      ],
+      "answer": "When an equilibrium system is disturbed, its position shifts in the direction that partially opposes the disturbance. Changes in concentration, pressure or temperature can affect equilibrium position.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry--e-hatelier-principle-worked",
+      "title": "Le Chatelier Principle: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain Le Chatelier principle in simple words.",
+        "How does Le Chatelier principle work?",
+        "Can you give me a Le Chatelier principle example?"
+      ],
+      "keywords": [
+        "Le Chatelier principle",
+        "Le",
+        "Chatelier",
+        "principle",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "Le Chatelier principle",
+        "chemistry"
+      ],
+      "answer": "For a gaseous equilibrium with fewer gas moles on the product side, increasing pressure favours the product side, provided temperature is unchanged.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry--e-hatelier-principle-misconception",
+      "title": "Le Chatelier Principle: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain Le Chatelier principle in simple words.",
+        "How does Le Chatelier principle work?",
+        "Can you give me a Le Chatelier principle example?"
+      ],
+      "keywords": [
+        "Le Chatelier principle",
+        "Le",
+        "Chatelier",
+        "principle",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "Le Chatelier principle",
+        "chemistry"
+      ],
+      "answer": "A catalyst does not shift equilibrium position or change the equilibrium constant; it speeds up both directions so equilibrium is reached sooner.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry--e-hatelier-principle-application",
+      "title": "Le Chatelier Principle: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain Le Chatelier principle in simple words.",
+        "How does Le Chatelier principle work?",
+        "Can you give me a Le Chatelier principle example?"
+      ],
+      "keywords": [
+        "Le Chatelier principle",
+        "Le",
+        "Chatelier",
+        "principle",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "Le Chatelier principle",
+        "chemistry"
+      ],
+      "answer": "Chemical manufacturers adjust conditions to balance equilibrium yield, reaction speed, energy use and equipment cost.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry--e-hatelier-principle-practice",
+      "title": "Le Chatelier Principle: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain Le Chatelier principle in simple words.",
+        "How does Le Chatelier principle work?",
+        "Can you give me a Le Chatelier principle example?"
+      ],
+      "keywords": [
+        "Le Chatelier principle",
+        "Le",
+        "Chatelier",
+        "principle",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "Le Chatelier principle",
+        "chemistry"
+      ],
+      "answer": "For N₂+3H₂⇌2NH₃, predict the direction favoured by increasing pressure at constant temperature and explain using gas moles.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-electrolysis-concept",
+      "title": "Electrolysis: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain electrolysis in simple words.",
+        "How does electrolysis work?",
+        "Can you give me a electrolysis example?"
+      ],
+      "keywords": [
+        "electrolysis",
+        "electrolysis",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "electrolysis",
+        "chemistry"
+      ],
+      "answer": "Electrolysis uses electrical energy to drive a non-spontaneous chemical change in an electrolyte. Positive ions move towards the cathode and negative ions towards the anode.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-electrolysis-worked",
+      "title": "Electrolysis: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain electrolysis in simple words.",
+        "How does electrolysis work?",
+        "Can you give me a electrolysis example?"
+      ],
+      "keywords": [
+        "electrolysis",
+        "electrolysis",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "electrolysis",
+        "chemistry"
+      ],
+      "answer": "During electrolysis of molten lead bromide, Pb²⁺ ions gain electrons at the cathode to form lead, while bromide ions lose electrons at the anode to form bromine.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-electrolysis-misconception",
+      "title": "Electrolysis: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain electrolysis in simple words.",
+        "How does electrolysis work?",
+        "Can you give me a electrolysis example?"
+      ],
+      "keywords": [
+        "electrolysis",
+        "electrolysis",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "electrolysis",
+        "chemistry"
+      ],
+      "answer": "The cathode is the electrode where reduction occurs; its sign depends on the type of electrochemical cell, so do not define it only by a fixed charge.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-electrolysis-application",
+      "title": "Electrolysis: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain electrolysis in simple words.",
+        "How does electrolysis work?",
+        "Can you give me a electrolysis example?"
+      ],
+      "keywords": [
+        "electrolysis",
+        "electrolysis",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "electrolysis",
+        "chemistry"
+      ],
+      "answer": "Electrolysis is used in metal extraction, electroplating and industrial chemical production.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-electrolysis-practice",
+      "title": "Electrolysis: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain electrolysis in simple words.",
+        "How does electrolysis work?",
+        "Can you give me a electrolysis example?"
+      ],
+      "keywords": [
+        "electrolysis",
+        "electrolysis",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "electrolysis",
+        "chemistry"
+      ],
+      "answer": "In an electrolytic cell, which electrode attracts positive ions, and what happens to those ions there?",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-organic-functional-groups-concept",
+      "title": "Organic Functional Groups: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain organic functional groups in simple words.",
+        "How does organic functional groups work?",
+        "Can you give me a organic functional groups example?"
+      ],
+      "keywords": [
+        "organic functional groups",
+        "organic",
+        "functional",
+        "groups",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "organic functional groups",
+        "chemistry"
+      ],
+      "answer": "A functional group is an atom or group of atoms responsible for characteristic reactions of an organic compound. Examples include hydroxyl, carboxyl and carbonyl groups.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-organic-functional-groups-worked",
+      "title": "Organic Functional Groups: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain organic functional groups in simple words.",
+        "How does organic functional groups work?",
+        "Can you give me a organic functional groups example?"
+      ],
+      "keywords": [
+        "organic functional groups",
+        "organic",
+        "functional",
+        "groups",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "organic functional groups",
+        "chemistry"
+      ],
+      "answer": "Ethanol contains a hydroxyl group (−OH), while ethanoic acid contains a carboxyl group (−COOH).",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-organic-functional-groups-misconception",
+      "title": "Organic Functional Groups: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain organic functional groups in simple words.",
+        "How does organic functional groups work?",
+        "Can you give me a organic functional groups example?"
+      ],
+      "keywords": [
+        "organic functional groups",
+        "organic",
+        "functional",
+        "groups",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "organic functional groups",
+        "chemistry"
+      ],
+      "answer": "Compounds with the same number of carbon atoms can have different properties because their functional groups differ.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-organic-functional-groups-application",
+      "title": "Organic Functional Groups: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain organic functional groups in simple words.",
+        "How does organic functional groups work?",
+        "Can you give me a organic functional groups example?"
+      ],
+      "keywords": [
+        "organic functional groups",
+        "organic",
+        "functional",
+        "groups",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "organic functional groups",
+        "chemistry"
+      ],
+      "answer": "Functional groups help chemists classify organic compounds and predict reaction patterns in medicines, materials and fuels.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-organic-functional-groups-practice",
+      "title": "Organic Functional Groups: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain organic functional groups in simple words.",
+        "How does organic functional groups work?",
+        "Can you give me a organic functional groups example?"
+      ],
+      "keywords": [
+        "organic functional groups",
+        "organic",
+        "functional",
+        "groups",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "organic functional groups",
+        "chemistry"
+      ],
+      "answer": "Identify the functional group in propanoic acid and name the family to which it belongs.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-isomerism-concept",
+      "title": "Isomerism: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain isomerism in simple words.",
+        "How does isomerism work?",
+        "Can you give me a isomerism example?"
+      ],
+      "keywords": [
+        "isomerism",
+        "isomerism",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "isomerism",
+        "chemistry"
+      ],
+      "answer": "Structural isomers have the same molecular formula but different structural arrangements of atoms. They can have different physical and chemical properties.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-isomerism-worked",
+      "title": "Isomerism: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain isomerism in simple words.",
+        "How does isomerism work?",
+        "Can you give me a isomerism example?"
+      ],
+      "keywords": [
+        "isomerism",
+        "isomerism",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "isomerism",
+        "chemistry"
+      ],
+      "answer": "Ethanol and dimethyl ether both have molecular formula C₂H₆O but different atom connectivity and functional groups.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-isomerism-misconception",
+      "title": "Isomerism: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain isomerism in simple words.",
+        "How does isomerism work?",
+        "Can you give me a isomerism example?"
+      ],
+      "keywords": [
+        "isomerism",
+        "isomerism",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "isomerism",
+        "chemistry"
+      ],
+      "answer": "Having the same molecular formula does not mean two compounds have the same structure or properties.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-isomerism-application",
+      "title": "Isomerism: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain isomerism in simple words.",
+        "How does isomerism work?",
+        "Can you give me a isomerism example?"
+      ],
+      "keywords": [
+        "isomerism",
+        "isomerism",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "isomerism",
+        "chemistry"
+      ],
+      "answer": "Isomerism matters in pharmaceuticals and materials because different structures can interact differently with other substances.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-isomerism-practice",
+      "title": "Isomerism: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain isomerism in simple words.",
+        "How does isomerism work?",
+        "Can you give me a isomerism example?"
+      ],
+      "keywords": [
+        "isomerism",
+        "isomerism",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "isomerism",
+        "chemistry"
+      ],
+      "answer": "Give one reason two structural isomers with the same molecular formula may have different boiling points.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-enthalpy-profiles-concept",
+      "title": "Enthalpy Profiles: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain enthalpy profiles in simple words.",
+        "How does enthalpy profiles work?",
+        "Can you give me a enthalpy profiles example?"
+      ],
+      "keywords": [
+        "enthalpy profiles",
+        "enthalpy",
+        "profiles",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "enthalpy profiles",
+        "chemistry"
+      ],
+      "answer": "An enthalpy profile shows the relative enthalpy of reactants and products and the activation energy barrier. For an exothermic reaction, products have lower enthalpy than reactants and ΔH is negative.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-enthalpy-profiles-worked",
+      "title": "Enthalpy Profiles: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain enthalpy profiles in simple words.",
+        "How does enthalpy profiles work?",
+        "Can you give me a enthalpy profiles example?"
+      ],
+      "keywords": [
+        "enthalpy profiles",
+        "enthalpy",
+        "profiles",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "enthalpy profiles",
+        "chemistry"
+      ],
+      "answer": "If reactants are at 80 kJ mol⁻¹ and products at 30 kJ mol⁻¹, ΔH=30−80=−50 kJ mol⁻¹.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-enthalpy-profiles-misconception",
+      "title": "Enthalpy Profiles: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain enthalpy profiles in simple words.",
+        "How does enthalpy profiles work?",
+        "Can you give me a enthalpy profiles example?"
+      ],
+      "keywords": [
+        "enthalpy profiles",
+        "enthalpy",
+        "profiles",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "enthalpy profiles",
+        "chemistry"
+      ],
+      "answer": "Activation energy is not the same as enthalpy change: activation energy is the barrier, while ΔH compares products with reactants.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-enthalpy-profiles-application",
+      "title": "Enthalpy Profiles: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain enthalpy profiles in simple words.",
+        "How does enthalpy profiles work?",
+        "Can you give me a enthalpy profiles example?"
+      ],
+      "keywords": [
+        "enthalpy profiles",
+        "enthalpy",
+        "profiles",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "enthalpy profiles",
+        "chemistry"
+      ],
+      "answer": "Energy profiles help compare reaction pathways and explain how catalysts lower activation energy without changing ΔH.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-enthalpy-profiles-practice",
+      "title": "Enthalpy Profiles: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain enthalpy profiles in simple words.",
+        "How does enthalpy profiles work?",
+        "Can you give me a enthalpy profiles example?"
+      ],
+      "keywords": [
+        "enthalpy profiles",
+        "enthalpy",
+        "profiles",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "enthalpy profiles",
+        "chemistry"
+      ],
+      "answer": "A reaction's products are 25 kJ mol⁻¹ above its reactants. State the sign of ΔH and whether the reaction is endothermic or exothermic.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-titration-calculations-concept",
+      "title": "Titration Calculations: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain titration calculations in simple words.",
+        "How does titration calculations work?",
+        "Can you give me a titration calculations example?"
+      ],
+      "keywords": [
+        "titration calculations",
+        "titration",
+        "calculations",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "titration calculations",
+        "chemistry"
+      ],
+      "answer": "Titration uses a measured volume of one solution to determine the concentration or amount of another through a known reaction equation. Calculations must use the mole ratio from the balanced equation.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-titration-calculations-worked",
+      "title": "Titration Calculations: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain titration calculations in simple words.",
+        "How does titration calculations work?",
+        "Can you give me a titration calculations example?"
+      ],
+      "keywords": [
+        "titration calculations",
+        "titration",
+        "calculations",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "titration calculations",
+        "chemistry"
+      ],
+      "answer": "If 25.0 cm³ of 0.100 mol dm⁻³ acid reacts 1:1 with a base, moles of acid are 0.100×0.0250=0.00250 mol; the same moles of base react.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-titration-calculations-misconception",
+      "title": "Titration Calculations: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain titration calculations in simple words.",
+        "How does titration calculations work?",
+        "Can you give me a titration calculations example?"
+      ],
+      "keywords": [
+        "titration calculations",
+        "titration",
+        "calculations",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "titration calculations",
+        "chemistry"
+      ],
+      "answer": "Do not assume a 1:1 mole ratio unless the balanced chemical equation supports it. Convert cm³ to dm³ before using concentration in mol dm⁻³.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-titration-calculations-application",
+      "title": "Titration Calculations: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain titration calculations in simple words.",
+        "How does titration calculations work?",
+        "Can you give me a titration calculations example?"
+      ],
+      "keywords": [
+        "titration calculations",
+        "titration",
+        "calculations",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "titration calculations",
+        "chemistry"
+      ],
+      "answer": "Titration is used to determine concentrations in water analysis, food chemistry and quality control.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-titration-calculations-practice",
+      "title": "Titration Calculations: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain titration calculations in simple words.",
+        "How does titration calculations work?",
+        "Can you give me a titration calculations example?"
+      ],
+      "keywords": [
+        "titration calculations",
+        "titration",
+        "calculations",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "titration calculations",
+        "chemistry"
+      ],
+      "answer": "A 20.0 cm³ sample contains 0.0040 mol solute. Calculate its concentration in mol dm⁻³.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-intermolecular-forces-concept",
+      "title": "Intermolecular Forces: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain intermolecular forces in simple words.",
+        "How does intermolecular forces work?",
+        "Can you give me a intermolecular forces example?"
+      ],
+      "keywords": [
+        "intermolecular forces",
+        "intermolecular",
+        "forces",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "intermolecular forces",
+        "chemistry"
+      ],
+      "answer": "Intermolecular forces are attractions between molecules, including London dispersion forces, permanent dipole-dipole attractions and hydrogen bonding. They influence physical properties such as boiling point.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-intermolecular-forces-worked",
+      "title": "Intermolecular Forces: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain intermolecular forces in simple words.",
+        "How does intermolecular forces work?",
+        "Can you give me a intermolecular forces example?"
+      ],
+      "keywords": [
+        "intermolecular forces",
+        "intermolecular",
+        "forces",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "intermolecular forces",
+        "chemistry"
+      ],
+      "answer": "Water molecules form hydrogen bonds because hydrogen bonded to oxygen is attracted to lone pairs on neighbouring oxygen atoms.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-intermolecular-forces-misconception",
+      "title": "Intermolecular Forces: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain intermolecular forces in simple words.",
+        "How does intermolecular forces work?",
+        "Can you give me a intermolecular forces example?"
+      ],
+      "keywords": [
+        "intermolecular forces",
+        "intermolecular",
+        "forces",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "intermolecular forces",
+        "chemistry"
+      ],
+      "answer": "Intermolecular forces are not the same as covalent bonds within a molecule; boiling usually overcomes intermolecular attractions, not the covalent bonds.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-intermolecular-forces-application",
+      "title": "Intermolecular Forces: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain intermolecular forces in simple words.",
+        "How does intermolecular forces work?",
+        "Can you give me a intermolecular forces example?"
+      ],
+      "keywords": [
+        "intermolecular forces",
+        "intermolecular",
+        "forces",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "intermolecular forces",
+        "chemistry"
+      ],
+      "answer": "Intermolecular attractions help explain why substances with similar-sized molecules can have different boiling points and viscosities.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-intermolecular-forces-practice",
+      "title": "Intermolecular Forces: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain intermolecular forces in simple words.",
+        "How does intermolecular forces work?",
+        "Can you give me a intermolecular forces example?"
+      ],
+      "keywords": [
+        "intermolecular forces",
+        "intermolecular",
+        "forces",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "intermolecular forces",
+        "chemistry"
+      ],
+      "answer": "Which type of intermolecular attraction is especially important between water molecules, and what structural feature allows it?",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-isotopes-and-relative-atomic-mass-concept",
+      "title": "Isotopes And Relative Atomic Mass: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain isotopes and relative atomic mass in simple words.",
+        "How does isotopes and relative atomic mass work?",
+        "Can you give me a isotopes and relative atomic mass example?"
+      ],
+      "keywords": [
+        "isotopes and relative atomic mass",
+        "isotopes",
+        "and",
+        "relative",
+        "atomic",
+        "mass",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "isotopes and relative atomic mass",
+        "chemistry"
+      ],
+      "answer": "Isotopes are atoms of the same element with the same proton number but different neutron numbers. Relative atomic mass is a weighted mean based on isotope abundances.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-isotopes-and-relative-atomic-mass-worked",
+      "title": "Isotopes And Relative Atomic Mass: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain isotopes and relative atomic mass in simple words.",
+        "How does isotopes and relative atomic mass work?",
+        "Can you give me a isotopes and relative atomic mass example?"
+      ],
+      "keywords": [
+        "isotopes and relative atomic mass",
+        "isotopes",
+        "and",
+        "relative",
+        "atomic",
+        "mass",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "isotopes and relative atomic mass",
+        "chemistry"
+      ],
+      "answer": "If an element has isotopes of masses 10 and 11 with abundances 20% and 80%, its relative atomic mass is 10(0.2)+11(0.8)=10.8.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-isotopes-and-relative-atomic-mass-misconception",
+      "title": "Isotopes And Relative Atomic Mass: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain isotopes and relative atomic mass in simple words.",
+        "How does isotopes and relative atomic mass work?",
+        "Can you give me a isotopes and relative atomic mass example?"
+      ],
+      "keywords": [
+        "isotopes and relative atomic mass",
+        "isotopes",
+        "and",
+        "relative",
+        "atomic",
+        "mass",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "isotopes and relative atomic mass",
+        "chemistry"
+      ],
+      "answer": "Relative atomic mass is not always a whole number because it is a weighted average of naturally occurring isotopes.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-isotopes-and-relative-atomic-mass-application",
+      "title": "Isotopes And Relative Atomic Mass: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain isotopes and relative atomic mass in simple words.",
+        "How does isotopes and relative atomic mass work?",
+        "Can you give me a isotopes and relative atomic mass example?"
+      ],
+      "keywords": [
+        "isotopes and relative atomic mass",
+        "isotopes",
+        "and",
+        "relative",
+        "atomic",
+        "mass",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "isotopes and relative atomic mass",
+        "chemistry"
+      ],
+      "answer": "Mass spectrometry and isotope data help identify substances, trace processes and determine average atomic masses.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-chemistry-isotopes-and-relative-atomic-mass-practice",
+      "title": "Isotopes And Relative Atomic Mass: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain isotopes and relative atomic mass in simple words.",
+        "How does isotopes and relative atomic mass work?",
+        "Can you give me a isotopes and relative atomic mass example?"
+      ],
+      "keywords": [
+        "isotopes and relative atomic mass",
+        "isotopes",
+        "and",
+        "relative",
+        "atomic",
+        "mass",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "isotopes and relative atomic mass",
+        "chemistry"
+      ],
+      "answer": "An element has isotopes of mass 24 (75%) and mass 26 (25%). Calculate its relative atomic mass.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-photosynthesis-concept",
+      "title": "Photosynthesis: Core concept",
+      "category": "biology",
+      "questions": [
+        "Explain photosynthesis in simple words.",
+        "How does photosynthesis work?",
+        "Can you give me a photosynthesis example?"
+      ],
+      "keywords": [
+        "photosynthesis",
+        "photosynthesis",
+        "core concept",
+        "biology"
+      ],
+      "concepts": [
+        "photosynthesis",
+        "biology"
+      ],
+      "answer": "Photosynthesis converts light energy into chemical energy stored in organic molecules. In plants, chlorophyll absorbs light, and carbon dioxide and water are used to produce carbohydrate, with oxygen released in the overall process.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-photosynthesis-worked",
+      "title": "Photosynthesis: Worked example",
+      "category": "biology",
+      "questions": [
+        "Explain photosynthesis in simple words.",
+        "How does photosynthesis work?",
+        "Can you give me a photosynthesis example?"
+      ],
+      "keywords": [
+        "photosynthesis",
+        "photosynthesis",
+        "worked example",
+        "biology"
+      ],
+      "concepts": [
+        "photosynthesis",
+        "biology"
+      ],
+      "answer": "The simplified word equation is carbon dioxide + water → glucose + oxygen, in the presence of light and chlorophyll.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-photosynthesis-misconception",
+      "title": "Photosynthesis: Common misconception",
+      "category": "biology",
+      "questions": [
+        "Explain photosynthesis in simple words.",
+        "How does photosynthesis work?",
+        "Can you give me a photosynthesis example?"
+      ],
+      "keywords": [
+        "photosynthesis",
+        "photosynthesis",
+        "common misconception",
+        "biology"
+      ],
+      "concepts": [
+        "photosynthesis",
+        "biology"
+      ],
+      "answer": "Plants do not obtain the carbon in glucose from soil; the carbon atoms are fixed from carbon dioxide.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-photosynthesis-application",
+      "title": "Photosynthesis: Real-world application",
+      "category": "biology",
+      "questions": [
+        "Explain photosynthesis in simple words.",
+        "How does photosynthesis work?",
+        "Can you give me a photosynthesis example?"
+      ],
+      "keywords": [
+        "photosynthesis",
+        "photosynthesis",
+        "real-world application",
+        "biology"
+      ],
+      "concepts": [
+        "photosynthesis",
+        "biology"
+      ],
+      "answer": "Photosynthesis supports food webs and influences atmospheric carbon dioxide, crop productivity and ecosystem energy flow.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-photosynthesis-practice",
+      "title": "Photosynthesis: Practice question",
+      "category": "biology",
+      "questions": [
+        "Explain photosynthesis in simple words.",
+        "How does photosynthesis work?",
+        "Can you give me a photosynthesis example?"
+      ],
+      "keywords": [
+        "photosynthesis",
+        "photosynthesis",
+        "practice question",
+        "biology"
+      ],
+      "concepts": [
+        "photosynthesis",
+        "biology"
+      ],
+      "answer": "Name the carbon-containing raw material used in photosynthesis and explain where plants obtain it.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-cellular-respiration-concept",
+      "title": "Cellular Respiration: Core concept",
+      "category": "biology",
+      "questions": [
+        "Explain cellular respiration in simple words.",
+        "How does cellular respiration work?",
+        "Can you give me a cellular respiration example?"
+      ],
+      "keywords": [
+        "cellular respiration",
+        "cellular",
+        "respiration",
+        "core concept",
+        "biology"
+      ],
+      "concepts": [
+        "cellular respiration",
+        "biology"
+      ],
+      "answer": "Cellular respiration releases energy from organic molecules to make ATP. Aerobic respiration uses oxygen and typically produces carbon dioxide and water; pathways vary across organisms and cell types.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-cellular-respiration-worked",
+      "title": "Cellular Respiration: Worked example",
+      "category": "biology",
+      "questions": [
+        "Explain cellular respiration in simple words.",
+        "How does cellular respiration work?",
+        "Can you give me a cellular respiration example?"
+      ],
+      "keywords": [
+        "cellular respiration",
+        "cellular",
+        "respiration",
+        "worked example",
+        "biology"
+      ],
+      "concepts": [
+        "cellular respiration",
+        "biology"
+      ],
+      "answer": "The simplified aerobic equation for glucose is glucose + oxygen → carbon dioxide + water, releasing energy captured in ATP.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-cellular-respiration-misconception",
+      "title": "Cellular Respiration: Common misconception",
+      "category": "biology",
+      "questions": [
+        "Explain cellular respiration in simple words.",
+        "How does cellular respiration work?",
+        "Can you give me a cellular respiration example?"
+      ],
+      "keywords": [
+        "cellular respiration",
+        "cellular",
+        "respiration",
+        "common misconception",
+        "biology"
+      ],
+      "concepts": [
+        "cellular respiration",
+        "biology"
+      ],
+      "answer": "Respiration is not the same as breathing. Breathing exchanges gases, while cellular respiration is a set of biochemical reactions in cells.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-cellular-respiration-application",
+      "title": "Cellular Respiration: Real-world application",
+      "category": "biology",
+      "questions": [
+        "Explain cellular respiration in simple words.",
+        "How does cellular respiration work?",
+        "Can you give me a cellular respiration example?"
+      ],
+      "keywords": [
+        "cellular respiration",
+        "cellular",
+        "respiration",
+        "real-world application",
+        "biology"
+      ],
+      "concepts": [
+        "cellular respiration",
+        "biology"
+      ],
+      "answer": "Respiration supplies ATP for active transport, movement, biosynthesis and maintaining cell functions.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-cellular-respiration-practice",
+      "title": "Cellular Respiration: Practice question",
+      "category": "biology",
+      "questions": [
+        "Explain cellular respiration in simple words.",
+        "How does cellular respiration work?",
+        "Can you give me a cellular respiration example?"
+      ],
+      "keywords": [
+        "cellular respiration",
+        "cellular",
+        "respiration",
+        "practice question",
+        "biology"
+      ],
+      "concepts": [
+        "cellular respiration",
+        "biology"
+      ],
+      "answer": "Explain one difference between breathing and cellular respiration.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-homeostasis-concept",
+      "title": "Homeostasis: Core concept",
+      "category": "biology",
+      "questions": [
+        "Explain homeostasis in simple words.",
+        "How does homeostasis work?",
+        "Can you give me a homeostasis example?"
+      ],
+      "keywords": [
+        "homeostasis",
+        "homeostasis",
+        "core concept",
+        "biology"
+      ],
+      "concepts": [
+        "homeostasis",
+        "biology"
+      ],
+      "answer": "Homeostasis maintains a relatively stable internal environment despite external changes. It commonly involves receptors, coordination centres and effectors, with negative feedback reversing deviations from a set range.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-homeostasis-worked",
+      "title": "Homeostasis: Worked example",
+      "category": "biology",
+      "questions": [
+        "Explain homeostasis in simple words.",
+        "How does homeostasis work?",
+        "Can you give me a homeostasis example?"
+      ],
+      "keywords": [
+        "homeostasis",
+        "homeostasis",
+        "worked example",
+        "biology"
+      ],
+      "concepts": [
+        "homeostasis",
+        "biology"
+      ],
+      "answer": "When body temperature rises, sweating and increased skin blood flow help increase heat loss, tending to bring temperature back towards its normal range.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-homeostasis-misconception",
+      "title": "Homeostasis: Common misconception",
+      "category": "biology",
+      "questions": [
+        "Explain homeostasis in simple words.",
+        "How does homeostasis work?",
+        "Can you give me a homeostasis example?"
+      ],
+      "keywords": [
+        "homeostasis",
+        "homeostasis",
+        "common misconception",
+        "biology"
+      ],
+      "concepts": [
+        "homeostasis",
+        "biology"
+      ],
+      "answer": "Negative feedback does not amplify the initial change; it counteracts the deviation. Not every biological control pathway is identical.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-homeostasis-application",
+      "title": "Homeostasis: Real-world application",
+      "category": "biology",
+      "questions": [
+        "Explain homeostasis in simple words.",
+        "How does homeostasis work?",
+        "Can you give me a homeostasis example?"
+      ],
+      "keywords": [
+        "homeostasis",
+        "homeostasis",
+        "real-world application",
+        "biology"
+      ],
+      "concepts": [
+        "homeostasis",
+        "biology"
+      ],
+      "answer": "Stable internal conditions allow enzymes and cells to function within suitable ranges despite changes in the environment.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-homeostasis-practice",
+      "title": "Homeostasis: Practice question",
+      "category": "biology",
+      "questions": [
+        "Explain homeostasis in simple words.",
+        "How does homeostasis work?",
+        "Can you give me a homeostasis example?"
+      ],
+      "keywords": [
+        "homeostasis",
+        "homeostasis",
+        "practice question",
+        "biology"
+      ],
+      "concepts": [
+        "homeostasis",
+        "biology"
+      ],
+      "answer": "Describe how sweating contributes to negative feedback when body temperature becomes too high.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-natural-selection-concept",
+      "title": "Natural Selection: Core concept",
+      "category": "biology",
+      "questions": [
+        "Explain natural selection in simple words.",
+        "How does natural selection work?",
+        "Can you give me a natural selection example?"
+      ],
+      "keywords": [
+        "natural selection",
+        "natural",
+        "selection",
+        "core concept",
+        "biology"
+      ],
+      "concepts": [
+        "natural selection",
+        "biology"
+      ],
+      "answer": "Natural selection occurs when heritable variations affect survival or reproductive success, causing associated alleles to become more or less common over generations in a population.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-natural-selection-worked",
+      "title": "Natural Selection: Worked example",
+      "category": "biology",
+      "questions": [
+        "Explain natural selection in simple words.",
+        "How does natural selection work?",
+        "Can you give me a natural selection example?"
+      ],
+      "keywords": [
+        "natural selection",
+        "natural",
+        "selection",
+        "worked example",
+        "biology"
+      ],
+      "concepts": [
+        "natural selection",
+        "biology"
+      ],
+      "answer": "If a heritable trait improves survival in a particular environment, individuals carrying associated alleles may leave more offspring, so the trait can become more common.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-natural-selection-misconception",
+      "title": "Natural Selection: Common misconception",
+      "category": "biology",
+      "questions": [
+        "Explain natural selection in simple words.",
+        "How does natural selection work?",
+        "Can you give me a natural selection example?"
+      ],
+      "keywords": [
+        "natural selection",
+        "natural",
+        "selection",
+        "common misconception",
+        "biology"
+      ],
+      "concepts": [
+        "natural selection",
+        "biology"
+      ],
+      "answer": "Individuals do not evolve because they decide they need a trait. Population allele frequencies change across generations through evolutionary processes.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-natural-selection-application",
+      "title": "Natural Selection: Real-world application",
+      "category": "biology",
+      "questions": [
+        "Explain natural selection in simple words.",
+        "How does natural selection work?",
+        "Can you give me a natural selection example?"
+      ],
+      "keywords": [
+        "natural selection",
+        "natural",
+        "selection",
+        "real-world application",
+        "biology"
+      ],
+      "concepts": [
+        "natural selection",
+        "biology"
+      ],
+      "answer": "Antibiotic resistance illustrates selection: resistant variants can become more common when antibiotics favour their survival and reproduction.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-natural-selection-practice",
+      "title": "Natural Selection: Practice question",
+      "category": "biology",
+      "questions": [
+        "Explain natural selection in simple words.",
+        "How does natural selection work?",
+        "Can you give me a natural selection example?"
+      ],
+      "keywords": [
+        "natural selection",
+        "natural",
+        "selection",
+        "practice question",
+        "biology"
+      ],
+      "concepts": [
+        "natural selection",
+        "biology"
+      ],
+      "answer": "Explain why using an antibiotic does not cause an individual bacterium to deliberately develop resistance.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology--replication-concept",
+      "title": "DNA Replication: Core concept",
+      "category": "biology",
+      "questions": [
+        "Explain DNA replication in simple words.",
+        "How does DNA replication work?",
+        "Can you give me a DNA replication example?"
+      ],
+      "keywords": [
+        "DNA replication",
+        "DNA",
+        "replication",
+        "core concept",
+        "biology"
+      ],
+      "concepts": [
+        "DNA replication",
+        "biology"
+      ],
+      "answer": "DNA replication copies genetic information before cell division. Each original strand acts as a template for a complementary new strand, producing two DNA molecules each containing one old and one new strand.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology--replication-worked",
+      "title": "DNA Replication: Worked example",
+      "category": "biology",
+      "questions": [
+        "Explain DNA replication in simple words.",
+        "How does DNA replication work?",
+        "Can you give me a DNA replication example?"
+      ],
+      "keywords": [
+        "DNA replication",
+        "DNA",
+        "replication",
+        "worked example",
+        "biology"
+      ],
+      "concepts": [
+        "DNA replication",
+        "biology"
+      ],
+      "answer": "If a template strand contains A-T-G-C, its complementary strand is T-A-C-G, using base-pairing rules.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology--replication-misconception",
+      "title": "DNA Replication: Common misconception",
+      "category": "biology",
+      "questions": [
+        "Explain DNA replication in simple words.",
+        "How does DNA replication work?",
+        "Can you give me a DNA replication example?"
+      ],
+      "keywords": [
+        "DNA replication",
+        "DNA",
+        "replication",
+        "common misconception",
+        "biology"
+      ],
+      "concepts": [
+        "DNA replication",
+        "biology"
+      ],
+      "answer": "DNA replication is semi-conservative, not a process in which one molecule remains entirely old and the other entirely new.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology--replication-application",
+      "title": "DNA Replication: Real-world application",
+      "category": "biology",
+      "questions": [
+        "Explain DNA replication in simple words.",
+        "How does DNA replication work?",
+        "Can you give me a DNA replication example?"
+      ],
+      "keywords": [
+        "DNA replication",
+        "DNA",
+        "replication",
+        "real-world application",
+        "biology"
+      ],
+      "concepts": [
+        "DNA replication",
+        "biology"
+      ],
+      "answer": "Accurate DNA replication allows genetic information to be passed to daughter cells, while occasional errors can contribute to variation.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology--replication-practice",
+      "title": "DNA Replication: Practice question",
+      "category": "biology",
+      "questions": [
+        "Explain DNA replication in simple words.",
+        "How does DNA replication work?",
+        "Can you give me a DNA replication example?"
+      ],
+      "keywords": [
+        "DNA replication",
+        "DNA",
+        "replication",
+        "practice question",
+        "biology"
+      ],
+      "concepts": [
+        "DNA replication",
+        "biology"
+      ],
+      "answer": "Write the complementary DNA strand for A-C-G-T-T-A using standard base-pairing rules.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-protein-structure-concept",
+      "title": "Protein Structure: Core concept",
+      "category": "biology",
+      "questions": [
+        "Explain protein structure in simple words.",
+        "How does protein structure work?",
+        "Can you give me a protein structure example?"
+      ],
+      "keywords": [
+        "protein structure",
+        "protein",
+        "structure",
+        "core concept",
+        "biology"
+      ],
+      "concepts": [
+        "protein structure",
+        "biology"
+      ],
+      "answer": "Proteins are polymers of amino acids linked by peptide bonds. Their sequence and folding create structures that determine function; environmental changes can disrupt structure and activity.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-protein-structure-worked",
+      "title": "Protein Structure: Worked example",
+      "category": "biology",
+      "questions": [
+        "Explain protein structure in simple words.",
+        "How does protein structure work?",
+        "Can you give me a protein structure example?"
+      ],
+      "keywords": [
+        "protein structure",
+        "protein",
+        "structure",
+        "worked example",
+        "biology"
+      ],
+      "concepts": [
+        "protein structure",
+        "biology"
+      ],
+      "answer": "A change in amino-acid sequence can alter interactions within a protein and may affect its final shape and function.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-protein-structure-misconception",
+      "title": "Protein Structure: Common misconception",
+      "category": "biology",
+      "questions": [
+        "Explain protein structure in simple words.",
+        "How does protein structure work?",
+        "Can you give me a protein structure example?"
+      ],
+      "keywords": [
+        "protein structure",
+        "protein",
+        "structure",
+        "common misconception",
+        "biology"
+      ],
+      "concepts": [
+        "protein structure",
+        "biology"
+      ],
+      "answer": "All proteins do not have the same shape or role. Their structures vary and are related to their amino-acid sequences and cellular environment.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-protein-structure-application",
+      "title": "Protein Structure: Real-world application",
+      "category": "biology",
+      "questions": [
+        "Explain protein structure in simple words.",
+        "How does protein structure work?",
+        "Can you give me a protein structure example?"
+      ],
+      "keywords": [
+        "protein structure",
+        "protein",
+        "structure",
+        "real-world application",
+        "biology"
+      ],
+      "concepts": [
+        "protein structure",
+        "biology"
+      ],
+      "answer": "Proteins act as enzymes, transporters, receptors, antibodies and structural components in living organisms.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-protein-structure-practice",
+      "title": "Protein Structure: Practice question",
+      "category": "biology",
+      "questions": [
+        "Explain protein structure in simple words.",
+        "How does protein structure work?",
+        "Can you give me a protein structure example?"
+      ],
+      "keywords": [
+        "protein structure",
+        "protein",
+        "structure",
+        "practice question",
+        "biology"
+      ],
+      "concepts": [
+        "protein structure",
+        "biology"
+      ],
+      "answer": "What bond links amino acids in a polypeptide, and why can amino-acid sequence affect protein function?",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-ecological-sampling-concept",
+      "title": "Ecological Sampling: Core concept",
+      "category": "biology",
+      "questions": [
+        "Explain ecological sampling in simple words.",
+        "How does ecological sampling work?",
+        "Can you give me a ecological sampling example?"
+      ],
+      "keywords": [
+        "ecological sampling",
+        "ecological",
+        "sampling",
+        "core concept",
+        "biology"
+      ],
+      "concepts": [
+        "ecological sampling",
+        "biology"
+      ],
+      "answer": "Ecologists use sampling methods such as quadrats and transects to estimate abundance and distribution. Random sampling helps reduce selection bias; repeated samples improve reliability.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-ecological-sampling-worked",
+      "title": "Ecological Sampling: Worked example",
+      "category": "biology",
+      "questions": [
+        "Explain ecological sampling in simple words.",
+        "How does ecological sampling work?",
+        "Can you give me a ecological sampling example?"
+      ],
+      "keywords": [
+        "ecological sampling",
+        "ecological",
+        "sampling",
+        "worked example",
+        "biology"
+      ],
+      "concepts": [
+        "ecological sampling",
+        "biology"
+      ],
+      "answer": "A student places several quadrats at randomly selected positions and counts plant individuals in each to estimate mean density.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-ecological-sampling-misconception",
+      "title": "Ecological Sampling: Common misconception",
+      "category": "biology",
+      "questions": [
+        "Explain ecological sampling in simple words.",
+        "How does ecological sampling work?",
+        "Can you give me a ecological sampling example?"
+      ],
+      "keywords": [
+        "ecological sampling",
+        "ecological",
+        "sampling",
+        "common misconception",
+        "biology"
+      ],
+      "concepts": [
+        "ecological sampling",
+        "biology"
+      ],
+      "answer": "One quadrat is rarely enough to represent a varied habitat. Sampling effort, placement and organism distribution affect confidence in estimates.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-ecological-sampling-application",
+      "title": "Ecological Sampling: Real-world application",
+      "category": "biology",
+      "questions": [
+        "Explain ecological sampling in simple words.",
+        "How does ecological sampling work?",
+        "Can you give me a ecological sampling example?"
+      ],
+      "keywords": [
+        "ecological sampling",
+        "ecological",
+        "sampling",
+        "real-world application",
+        "biology"
+      ],
+      "concepts": [
+        "ecological sampling",
+        "biology"
+      ],
+      "answer": "Sampling helps monitor biodiversity, habitat change and conservation outcomes without counting every organism.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-ecological-sampling-practice",
+      "title": "Ecological Sampling: Practice question",
+      "category": "biology",
+      "questions": [
+        "Explain ecological sampling in simple words.",
+        "How does ecological sampling work?",
+        "Can you give me a ecological sampling example?"
+      ],
+      "keywords": [
+        "ecological sampling",
+        "ecological",
+        "sampling",
+        "practice question",
+        "biology"
+      ],
+      "concepts": [
+        "ecological sampling",
+        "biology"
+      ],
+      "answer": "Why is random placement of quadrats useful when estimating plant abundance in a field?",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-immune-system-concept",
+      "title": "Immune System: Core concept",
+      "category": "biology",
+      "questions": [
+        "Explain immune system in simple words.",
+        "How does immune system work?",
+        "Can you give me a immune system example?"
+      ],
+      "keywords": [
+        "immune system",
+        "immune",
+        "system",
+        "core concept",
+        "biology"
+      ],
+      "concepts": [
+        "immune system",
+        "biology"
+      ],
+      "answer": "The immune system protects the body using barriers, innate responses and adaptive responses. Lymphocytes can recognise specific antigens; some produce antibodies and memory cells.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-immune-system-worked",
+      "title": "Immune System: Worked example",
+      "category": "biology",
+      "questions": [
+        "Explain immune system in simple words.",
+        "How does immune system work?",
+        "Can you give me a immune system example?"
+      ],
+      "keywords": [
+        "immune system",
+        "immune",
+        "system",
+        "worked example",
+        "biology"
+      ],
+      "concepts": [
+        "immune system",
+        "biology"
+      ],
+      "answer": "After exposure to a particular antigen, memory cells can support a faster secondary response if the same antigen is encountered again.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-immune-system-misconception",
+      "title": "Immune System: Common misconception",
+      "category": "biology",
+      "questions": [
+        "Explain immune system in simple words.",
+        "How does immune system work?",
+        "Can you give me a immune system example?"
+      ],
+      "keywords": [
+        "immune system",
+        "immune",
+        "system",
+        "common misconception",
+        "biology"
+      ],
+      "concepts": [
+        "immune system",
+        "biology"
+      ],
+      "answer": "Antibodies are specific to antigens; one antibody does not automatically neutralise every pathogen.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-immune-system-application",
+      "title": "Immune System: Real-world application",
+      "category": "biology",
+      "questions": [
+        "Explain immune system in simple words.",
+        "How does immune system work?",
+        "Can you give me a immune system example?"
+      ],
+      "keywords": [
+        "immune system",
+        "immune",
+        "system",
+        "real-world application",
+        "biology"
+      ],
+      "concepts": [
+        "immune system",
+        "biology"
+      ],
+      "answer": "Vaccination exposes the immune system to a safe form or component of an antigen so immune memory can develop without the disease being required.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-biology-immune-system-practice",
+      "title": "Immune System: Practice question",
+      "category": "biology",
+      "questions": [
+        "Explain immune system in simple words.",
+        "How does immune system work?",
+        "Can you give me a immune system example?"
+      ],
+      "keywords": [
+        "immune system",
+        "immune",
+        "system",
+        "practice question",
+        "biology"
+      ],
+      "concepts": [
+        "immune system",
+        "biology"
+      ],
+      "answer": "Explain why a secondary immune response to the same antigen is often faster than the primary response.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-binary-arithmetic-concept",
+      "title": "Binary Arithmetic: Core concept",
+      "category": "computer_science",
+      "questions": [
+        "Explain binary arithmetic in simple words.",
+        "How does binary arithmetic work?",
+        "Can you give me a binary arithmetic example?"
+      ],
+      "keywords": [
+        "binary arithmetic",
+        "binary",
+        "arithmetic",
+        "core concept",
+        "computer_science"
+      ],
+      "concepts": [
+        "binary arithmetic",
+        "computer_science"
+      ],
+      "answer": "Binary is a base-two number system using digits 0 and 1. Each position represents a power of two, starting with 2⁰ at the right.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-binary-arithmetic-worked",
+      "title": "Binary Arithmetic: Worked example",
+      "category": "computer_science",
+      "questions": [
+        "Explain binary arithmetic in simple words.",
+        "How does binary arithmetic work?",
+        "Can you give me a binary arithmetic example?"
+      ],
+      "keywords": [
+        "binary arithmetic",
+        "binary",
+        "arithmetic",
+        "worked example",
+        "computer_science"
+      ],
+      "concepts": [
+        "binary arithmetic",
+        "computer_science"
+      ],
+      "answer": "Binary 1011₂ equals 1×8+0×4+1×2+1×1=11₁₀.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-binary-arithmetic-misconception",
+      "title": "Binary Arithmetic: Common misconception",
+      "category": "computer_science",
+      "questions": [
+        "Explain binary arithmetic in simple words.",
+        "How does binary arithmetic work?",
+        "Can you give me a binary arithmetic example?"
+      ],
+      "keywords": [
+        "binary arithmetic",
+        "binary",
+        "arithmetic",
+        "common misconception",
+        "computer_science"
+      ],
+      "concepts": [
+        "binary arithmetic",
+        "computer_science"
+      ],
+      "answer": "Binary place values are powers of two, not powers of ten; read each bit according to its position.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-binary-arithmetic-application",
+      "title": "Binary Arithmetic: Real-world application",
+      "category": "computer_science",
+      "questions": [
+        "Explain binary arithmetic in simple words.",
+        "How does binary arithmetic work?",
+        "Can you give me a binary arithmetic example?"
+      ],
+      "keywords": [
+        "binary arithmetic",
+        "binary",
+        "arithmetic",
+        "real-world application",
+        "computer_science"
+      ],
+      "concepts": [
+        "binary arithmetic",
+        "computer_science"
+      ],
+      "answer": "Digital systems represent and process data using binary states, often corresponding to two distinguishable electrical or logical conditions.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-binary-arithmetic-practice",
+      "title": "Binary Arithmetic: Practice question",
+      "category": "computer_science",
+      "questions": [
+        "Explain binary arithmetic in simple words.",
+        "How does binary arithmetic work?",
+        "Can you give me a binary arithmetic example?"
+      ],
+      "keywords": [
+        "binary arithmetic",
+        "binary",
+        "arithmetic",
+        "practice question",
+        "computer_science"
+      ],
+      "concepts": [
+        "binary arithmetic",
+        "computer_science"
+      ],
+      "answer": "Convert 11010₂ to denary by showing the place values you add.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-logic-gates-concept",
+      "title": "Logic Gates: Core concept",
+      "category": "computer_science",
+      "questions": [
+        "Explain logic gates in simple words.",
+        "How does logic gates work?",
+        "Can you give me a logic gates example?"
+      ],
+      "keywords": [
+        "logic gates",
+        "logic",
+        "gates",
+        "core concept",
+        "computer_science"
+      ],
+      "concepts": [
+        "logic gates",
+        "computer_science"
+      ],
+      "answer": "Logic gates perform Boolean operations on binary inputs. AND outputs 1 only when both inputs are 1; OR outputs 1 when at least one input is 1; NOT reverses its input.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-logic-gates-worked",
+      "title": "Logic Gates: Worked example",
+      "category": "computer_science",
+      "questions": [
+        "Explain logic gates in simple words.",
+        "How does logic gates work?",
+        "Can you give me a logic gates example?"
+      ],
+      "keywords": [
+        "logic gates",
+        "logic",
+        "gates",
+        "worked example",
+        "computer_science"
+      ],
+      "concepts": [
+        "logic gates",
+        "computer_science"
+      ],
+      "answer": "For inputs A=1 and B=0, A AND B=0, while A OR B=1.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-logic-gates-misconception",
+      "title": "Logic Gates: Common misconception",
+      "category": "computer_science",
+      "questions": [
+        "Explain logic gates in simple words.",
+        "How does logic gates work?",
+        "Can you give me a logic gates example?"
+      ],
+      "keywords": [
+        "logic gates",
+        "logic",
+        "gates",
+        "common misconception",
+        "computer_science"
+      ],
+      "concepts": [
+        "logic gates",
+        "computer_science"
+      ],
+      "answer": "OR does not mean exactly one input must be 1; that condition describes XOR.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-logic-gates-application",
+      "title": "Logic Gates: Real-world application",
+      "category": "computer_science",
+      "questions": [
+        "Explain logic gates in simple words.",
+        "How does logic gates work?",
+        "Can you give me a logic gates example?"
+      ],
+      "keywords": [
+        "logic gates",
+        "logic",
+        "gates",
+        "real-world application",
+        "computer_science"
+      ],
+      "concepts": [
+        "logic gates",
+        "computer_science"
+      ],
+      "answer": "Logic gates form the building blocks of digital circuits, processors and control systems.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-logic-gates-practice",
+      "title": "Logic Gates: Practice question",
+      "category": "computer_science",
+      "questions": [
+        "Explain logic gates in simple words.",
+        "How does logic gates work?",
+        "Can you give me a logic gates example?"
+      ],
+      "keywords": [
+        "logic gates",
+        "logic",
+        "gates",
+        "practice question",
+        "computer_science"
+      ],
+      "concepts": [
+        "logic gates",
+        "computer_science"
+      ],
+      "answer": "For A=1 and B=1, state the outputs of AND, OR and XOR.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-stack-and-queue-concept",
+      "title": "Stack And Queue: Core concept",
+      "category": "computer_science",
+      "questions": [
+        "Explain stack and queue in simple words.",
+        "How does stack and queue work?",
+        "Can you give me a stack and queue example?"
+      ],
+      "keywords": [
+        "stack and queue",
+        "stack",
+        "and",
+        "queue",
+        "core concept",
+        "computer_science"
+      ],
+      "concepts": [
+        "stack and queue",
+        "computer_science"
+      ],
+      "answer": "A stack is a last-in, first-out (LIFO) structure; a queue is first-in, first-out (FIFO). Their operation rules determine which item is removed next.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-stack-and-queue-worked",
+      "title": "Stack And Queue: Worked example",
+      "category": "computer_science",
+      "questions": [
+        "Explain stack and queue in simple words.",
+        "How does stack and queue work?",
+        "Can you give me a stack and queue example?"
+      ],
+      "keywords": [
+        "stack and queue",
+        "stack",
+        "and",
+        "queue",
+        "worked example",
+        "computer_science"
+      ],
+      "concepts": [
+        "stack and queue",
+        "computer_science"
+      ],
+      "answer": "Push A then B onto a stack; popping removes B first. Enqueue A then B into a queue; dequeue removes A first.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-stack-and-queue-misconception",
+      "title": "Stack And Queue: Common misconception",
+      "category": "computer_science",
+      "questions": [
+        "Explain stack and queue in simple words.",
+        "How does stack and queue work?",
+        "Can you give me a stack and queue example?"
+      ],
+      "keywords": [
+        "stack and queue",
+        "stack",
+        "and",
+        "queue",
+        "common misconception",
+        "computer_science"
+      ],
+      "concepts": [
+        "stack and queue",
+        "computer_science"
+      ],
+      "answer": "A stack and queue are not interchangeable: their removal order differs even if both store collections of items.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-stack-and-queue-application",
+      "title": "Stack And Queue: Real-world application",
+      "category": "computer_science",
+      "questions": [
+        "Explain stack and queue in simple words.",
+        "How does stack and queue work?",
+        "Can you give me a stack and queue example?"
+      ],
+      "keywords": [
+        "stack and queue",
+        "stack",
+        "and",
+        "queue",
+        "real-world application",
+        "computer_science"
+      ],
+      "concepts": [
+        "stack and queue",
+        "computer_science"
+      ],
+      "answer": "Stacks support function calls and undo operations; queues support task scheduling and service request handling.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-stack-and-queue-practice",
+      "title": "Stack And Queue: Practice question",
+      "category": "computer_science",
+      "questions": [
+        "Explain stack and queue in simple words.",
+        "How does stack and queue work?",
+        "Can you give me a stack and queue example?"
+      ],
+      "keywords": [
+        "stack and queue",
+        "stack",
+        "and",
+        "queue",
+        "practice question",
+        "computer_science"
+      ],
+      "concepts": [
+        "stack and queue",
+        "computer_science"
+      ],
+      "answer": "A queue receives items X, Y and Z in that order. Which item is removed first under FIFO?",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-recursion-concept",
+      "title": "Recursion: Core concept",
+      "category": "computer_science",
+      "questions": [
+        "Explain recursion in simple words.",
+        "How does recursion work?",
+        "Can you give me a recursion example?"
+      ],
+      "keywords": [
+        "recursion",
+        "recursion",
+        "core concept",
+        "computer_science"
+      ],
+      "concepts": [
+        "recursion",
+        "computer_science"
+      ],
+      "answer": "Recursion occurs when a function solves a problem by calling itself on a smaller or simpler instance. A correct recursive design needs a base case and progress towards it.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-recursion-worked",
+      "title": "Recursion: Worked example",
+      "category": "computer_science",
+      "questions": [
+        "Explain recursion in simple words.",
+        "How does recursion work?",
+        "Can you give me a recursion example?"
+      ],
+      "keywords": [
+        "recursion",
+        "recursion",
+        "worked example",
+        "computer_science"
+      ],
+      "concepts": [
+        "recursion",
+        "computer_science"
+      ],
+      "answer": "A factorial function can define factorial(1)=1 and factorial(n)=n×factorial(n−1) for n>1.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-recursion-misconception",
+      "title": "Recursion: Common misconception",
+      "category": "computer_science",
+      "questions": [
+        "Explain recursion in simple words.",
+        "How does recursion work?",
+        "Can you give me a recursion example?"
+      ],
+      "keywords": [
+        "recursion",
+        "recursion",
+        "common misconception",
+        "computer_science"
+      ],
+      "concepts": [
+        "recursion",
+        "computer_science"
+      ],
+      "answer": "Without a reachable base case, recursive calls may continue until a runtime limit or stack overflow occurs.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-recursion-application",
+      "title": "Recursion: Real-world application",
+      "category": "computer_science",
+      "questions": [
+        "Explain recursion in simple words.",
+        "How does recursion work?",
+        "Can you give me a recursion example?"
+      ],
+      "keywords": [
+        "recursion",
+        "recursion",
+        "real-world application",
+        "computer_science"
+      ],
+      "concepts": [
+        "recursion",
+        "computer_science"
+      ],
+      "answer": "Recursive algorithms are useful for tree traversal, divide-and-conquer methods and problems with naturally nested structure.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-recursion-practice",
+      "title": "Recursion: Practice question",
+      "category": "computer_science",
+      "questions": [
+        "Explain recursion in simple words.",
+        "How does recursion work?",
+        "Can you give me a recursion example?"
+      ],
+      "keywords": [
+        "recursion",
+        "recursion",
+        "practice question",
+        "computer_science"
+      ],
+      "concepts": [
+        "recursion",
+        "computer_science"
+      ],
+      "answer": "Identify the base case in a recursive factorial definition and explain why it is necessary.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-sorting-algorithms-concept",
+      "title": "Sorting Algorithms: Core concept",
+      "category": "computer_science",
+      "questions": [
+        "Explain sorting algorithms in simple words.",
+        "How does sorting algorithms work?",
+        "Can you give me a sorting algorithms example?"
+      ],
+      "keywords": [
+        "sorting algorithms",
+        "sorting",
+        "algorithms",
+        "core concept",
+        "computer_science"
+      ],
+      "concepts": [
+        "sorting algorithms",
+        "computer_science"
+      ],
+      "answer": "Sorting algorithms arrange data according to an ordering rule. Different algorithms trade off time complexity, memory use, stability and implementation simplicity.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-sorting-algorithms-worked",
+      "title": "Sorting Algorithms: Worked example",
+      "category": "computer_science",
+      "questions": [
+        "Explain sorting algorithms in simple words.",
+        "How does sorting algorithms work?",
+        "Can you give me a sorting algorithms example?"
+      ],
+      "keywords": [
+        "sorting algorithms",
+        "sorting",
+        "algorithms",
+        "worked example",
+        "computer_science"
+      ],
+      "concepts": [
+        "sorting algorithms",
+        "computer_science"
+      ],
+      "answer": "In insertion sort, each new item is inserted into its correct position in the already-sorted portion of the list.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-sorting-algorithms-misconception",
+      "title": "Sorting Algorithms: Common misconception",
+      "category": "computer_science",
+      "questions": [
+        "Explain sorting algorithms in simple words.",
+        "How does sorting algorithms work?",
+        "Can you give me a sorting algorithms example?"
+      ],
+      "keywords": [
+        "sorting algorithms",
+        "sorting",
+        "algorithms",
+        "common misconception",
+        "computer_science"
+      ],
+      "concepts": [
+        "sorting algorithms",
+        "computer_science"
+      ],
+      "answer": "No sorting algorithm is best in every context. Input size, initial order, memory and stability requirements affect the choice.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-sorting-algorithms-application",
+      "title": "Sorting Algorithms: Real-world application",
+      "category": "computer_science",
+      "questions": [
+        "Explain sorting algorithms in simple words.",
+        "How does sorting algorithms work?",
+        "Can you give me a sorting algorithms example?"
+      ],
+      "keywords": [
+        "sorting algorithms",
+        "sorting",
+        "algorithms",
+        "real-world application",
+        "computer_science"
+      ],
+      "concepts": [
+        "sorting algorithms",
+        "computer_science"
+      ],
+      "answer": "Sorting supports search, reporting, ranking and data preparation, but the chosen order must match the task.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-sorting-algorithms-practice",
+      "title": "Sorting Algorithms: Practice question",
+      "category": "computer_science",
+      "questions": [
+        "Explain sorting algorithms in simple words.",
+        "How does sorting algorithms work?",
+        "Can you give me a sorting algorithms example?"
+      ],
+      "keywords": [
+        "sorting algorithms",
+        "sorting",
+        "algorithms",
+        "practice question",
+        "computer_science"
+      ],
+      "concepts": [
+        "sorting algorithms",
+        "computer_science"
+      ],
+      "answer": "Describe one advantage and one limitation of insertion sort when used on a large randomly ordered list.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-search-algorithms-concept",
+      "title": "Search Algorithms: Core concept",
+      "category": "computer_science",
+      "questions": [
+        "Explain search algorithms in simple words.",
+        "How does search algorithms work?",
+        "Can you give me a search algorithms example?"
+      ],
+      "keywords": [
+        "search algorithms",
+        "search",
+        "algorithms",
+        "core concept",
+        "computer_science"
+      ],
+      "concepts": [
+        "search algorithms",
+        "computer_science"
+      ],
+      "answer": "Linear search checks items one by one and works without sorted data. Binary search repeatedly halves the search interval but requires the data to be sorted.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-search-algorithms-worked",
+      "title": "Search Algorithms: Worked example",
+      "category": "computer_science",
+      "questions": [
+        "Explain search algorithms in simple words.",
+        "How does search algorithms work?",
+        "Can you give me a search algorithms example?"
+      ],
+      "keywords": [
+        "search algorithms",
+        "search",
+        "algorithms",
+        "worked example",
+        "computer_science"
+      ],
+      "concepts": [
+        "search algorithms",
+        "computer_science"
+      ],
+      "answer": "In a sorted list of 16 items, binary search can reduce the remaining interval roughly by half at each comparison.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-search-algorithms-misconception",
+      "title": "Search Algorithms: Common misconception",
+      "category": "computer_science",
+      "questions": [
+        "Explain search algorithms in simple words.",
+        "How does search algorithms work?",
+        "Can you give me a search algorithms example?"
+      ],
+      "keywords": [
+        "search algorithms",
+        "search",
+        "algorithms",
+        "common misconception",
+        "computer_science"
+      ],
+      "concepts": [
+        "search algorithms",
+        "computer_science"
+      ],
+      "answer": "Binary search should not be applied to an unsorted list without first arranging or otherwise indexing the data.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-search-algorithms-application",
+      "title": "Search Algorithms: Real-world application",
+      "category": "computer_science",
+      "questions": [
+        "Explain search algorithms in simple words.",
+        "How does search algorithms work?",
+        "Can you give me a search algorithms example?"
+      ],
+      "keywords": [
+        "search algorithms",
+        "search",
+        "algorithms",
+        "real-world application",
+        "computer_science"
+      ],
+      "concepts": [
+        "search algorithms",
+        "computer_science"
+      ],
+      "answer": "Search algorithms help retrieve records in applications, but the best method depends on data organisation and update frequency.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-search-algorithms-practice",
+      "title": "Search Algorithms: Practice question",
+      "category": "computer_science",
+      "questions": [
+        "Explain search algorithms in simple words.",
+        "How does search algorithms work?",
+        "Can you give me a search algorithms example?"
+      ],
+      "keywords": [
+        "search algorithms",
+        "search",
+        "algorithms",
+        "practice question",
+        "computer_science"
+      ],
+      "concepts": [
+        "search algorithms",
+        "computer_science"
+      ],
+      "answer": "Why must a list be sorted before standard binary search can reliably find a target?",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science--aggregation-concept",
+      "title": "SQL Aggregation: Core concept",
+      "category": "computer_science",
+      "questions": [
+        "Explain SQL aggregation in simple words.",
+        "How does SQL aggregation work?",
+        "Can you give me a SQL aggregation example?"
+      ],
+      "keywords": [
+        "SQL aggregation",
+        "SQL",
+        "aggregation",
+        "core concept",
+        "computer_science"
+      ],
+      "concepts": [
+        "SQL aggregation",
+        "computer_science"
+      ],
+      "answer": "SQL aggregate functions summarise values across rows. COUNT counts rows or non-NULL values depending on its form; SUM, AVG, MIN and MAX calculate summaries.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science--aggregation-worked",
+      "title": "SQL Aggregation: Worked example",
+      "category": "computer_science",
+      "questions": [
+        "Explain SQL aggregation in simple words.",
+        "How does SQL aggregation work?",
+        "Can you give me a SQL aggregation example?"
+      ],
+      "keywords": [
+        "SQL aggregation",
+        "SQL",
+        "aggregation",
+        "worked example",
+        "computer_science"
+      ],
+      "concepts": [
+        "SQL aggregation",
+        "computer_science"
+      ],
+      "answer": "SELECT department, COUNT(*) FROM Staff GROUP BY department counts rows in each department.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science--aggregation-misconception",
+      "title": "SQL Aggregation: Common misconception",
+      "category": "computer_science",
+      "questions": [
+        "Explain SQL aggregation in simple words.",
+        "How does SQL aggregation work?",
+        "Can you give me a SQL aggregation example?"
+      ],
+      "keywords": [
+        "SQL aggregation",
+        "SQL",
+        "aggregation",
+        "common misconception",
+        "computer_science"
+      ],
+      "concepts": [
+        "SQL aggregation",
+        "computer_science"
+      ],
+      "answer": "WHERE filters rows before grouping; HAVING filters groups after aggregation. They serve different stages of a grouped query.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science--aggregation-application",
+      "title": "SQL Aggregation: Real-world application",
+      "category": "computer_science",
+      "questions": [
+        "Explain SQL aggregation in simple words.",
+        "How does SQL aggregation work?",
+        "Can you give me a SQL aggregation example?"
+      ],
+      "keywords": [
+        "SQL aggregation",
+        "SQL",
+        "aggregation",
+        "real-world application",
+        "computer_science"
+      ],
+      "concepts": [
+        "SQL aggregation",
+        "computer_science"
+      ],
+      "answer": "Aggregations support dashboards and reports, such as enrolment totals or average assessment scores by course.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science--aggregation-practice",
+      "title": "SQL Aggregation: Practice question",
+      "category": "computer_science",
+      "questions": [
+        "Explain SQL aggregation in simple words.",
+        "How does SQL aggregation work?",
+        "Can you give me a SQL aggregation example?"
+      ],
+      "keywords": [
+        "SQL aggregation",
+        "SQL",
+        "aggregation",
+        "practice question",
+        "computer_science"
+      ],
+      "concepts": [
+        "SQL aggregation",
+        "computer_science"
+      ],
+      "answer": "Write the SQL clause used to group student records by class before counting students in each class.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-software-testing-concept",
+      "title": "Software Testing: Core concept",
+      "category": "computer_science",
+      "questions": [
+        "Explain software testing in simple words.",
+        "How does software testing work?",
+        "Can you give me a software testing example?"
+      ],
+      "keywords": [
+        "software testing",
+        "software",
+        "testing",
+        "core concept",
+        "computer_science"
+      ],
+      "concepts": [
+        "software testing",
+        "computer_science"
+      ],
+      "answer": "Software testing checks whether a program behaves as intended. Unit tests target small components; integration tests check interactions; system tests examine the complete system against requirements.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-software-testing-worked",
+      "title": "Software Testing: Worked example",
+      "category": "computer_science",
+      "questions": [
+        "Explain software testing in simple words.",
+        "How does software testing work?",
+        "Can you give me a software testing example?"
+      ],
+      "keywords": [
+        "software testing",
+        "software",
+        "testing",
+        "worked example",
+        "computer_science"
+      ],
+      "concepts": [
+        "software testing",
+        "computer_science"
+      ],
+      "answer": "A unit test might check that a function converting Celsius to Fahrenheit returns 32 for an input of 0°C.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-software-testing-misconception",
+      "title": "Software Testing: Common misconception",
+      "category": "computer_science",
+      "questions": [
+        "Explain software testing in simple words.",
+        "How does software testing work?",
+        "Can you give me a software testing example?"
+      ],
+      "keywords": [
+        "software testing",
+        "software",
+        "testing",
+        "common misconception",
+        "computer_science"
+      ],
+      "concepts": [
+        "software testing",
+        "computer_science"
+      ],
+      "answer": "A program passing a few tests does not prove it is defect-free. Tests only provide evidence for the cases and conditions exercised.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-software-testing-application",
+      "title": "Software Testing: Real-world application",
+      "category": "computer_science",
+      "questions": [
+        "Explain software testing in simple words.",
+        "How does software testing work?",
+        "Can you give me a software testing example?"
+      ],
+      "keywords": [
+        "software testing",
+        "software",
+        "testing",
+        "real-world application",
+        "computer_science"
+      ],
+      "concepts": [
+        "software testing",
+        "computer_science"
+      ],
+      "answer": "Testing reduces the risk of regressions in learning platforms, data pipelines and applications as code changes.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum4-computer_science-software-testing-practice",
+      "title": "Software Testing: Practice question",
+      "category": "computer_science",
+      "questions": [
+        "Explain software testing in simple words.",
+        "How does software testing work?",
+        "Can you give me a software testing example?"
+      ],
+      "keywords": [
+        "software testing",
+        "software",
+        "testing",
+        "practice question",
+        "computer_science"
+      ],
+      "concepts": [
+        "software testing",
+        "computer_science"
+      ],
+      "answer": "Give one example of a boundary-value test for a function that accepts integers from 1 through 100.",
       "review_status": "editorial_review_pending",
       "content_scope": "general_education",
       "updated_at": "2026-12-08",
