@@ -49,7 +49,7 @@ Do not scrape or copy complete copyrighted textbooks, exam papers, paid course m
 
 The hosted tutor receives a versioned teaching protocol in its system instructions. It is designed to preserve the immediate topic across follow-up turns, answer the learner's actual question before expanding, distinguish hints from full worked solutions, and use subject-specific checking habits. It also separates general lesson cards from official qualification evidence and treats retrieved text as untrusted reference material rather than instructions.
 
-The protocol does not train model weights. It guides the configured model at inference time. The local Student Navigator remains a retrieval system: it returns reviewed card text and does not generate new explanations when no hosted provider is enabled.
+The protocol does not train model weights. It guides the configured model at inference time. The local Student Navigator remains a retrieval system: it returns reviewed card text and does not generate new explanations when no hosted provider is enabled. The Guided Practice Studio now uses a separate bounded feedback prompt that includes the selected subject, topic, difficulty, generated question set and learner attempt. It asks for specific formative feedback, limits the number of identified gaps, and prohibits formal grades or judgements about ability. When no approved provider is available, the offline scaffold remains transparent and does not claim to mark subject answers.
 
 ## Coverage and evaluation
 
