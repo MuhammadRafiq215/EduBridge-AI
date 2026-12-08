@@ -337,6 +337,98 @@ def apply_visual_identity() -> None:
             transition-duration: .01ms !important;
           }
         }
+
+        /* Phase 31 — premium learning studio: immersive imagery, purposeful motion and calmer hierarchy. */
+        .stApp {
+          background:
+            radial-gradient(ellipse at 88% 4%, rgba(79,92,246,.12), transparent 27%),
+            radial-gradient(ellipse at 4% 48%, rgba(20,169,159,.09), transparent 25%),
+            linear-gradient(180deg,#f7f8fc 0%,#f1f5fa 58%,#f8fafc 100%) !important;
+        }
+        .hero, .eb-ai-hero, .eb-nav-hero, .pathway-banner {
+          position: relative !important;
+          isolation: isolate !important;
+          overflow: hidden !important;
+          background-image:
+            linear-gradient(105deg,rgba(12,22,48,.96) 0%,rgba(25,39,91,.88) 54%,rgba(16,116,128,.62) 100%),
+            url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=2000&q=85") !important;
+          background-position: center, center 46% !important;
+          background-size: cover !important;
+          border: 1px solid rgba(255,255,255,.2) !important;
+          box-shadow: 0 26px 68px rgba(18,31,74,.2) !important;
+        }
+        .hero:before, .eb-ai-hero:before, .eb-nav-hero:before, .pathway-banner:before {
+          content: "";
+          position: absolute; inset: 0; z-index: -1; pointer-events: none;
+          background:
+            radial-gradient(circle at 82% 28%,rgba(117,231,220,.24),transparent 24%),
+            linear-gradient(90deg,transparent 42%,rgba(255,255,255,.045) 100%);
+          animation: ebAtmosphere 11s ease-in-out infinite alternate;
+        }
+        .hero:after {
+          content: ""; position:absolute; z-index:-1; width:310px; height:310px;
+          right:5%; top:-190px; border:1px solid rgba(255,255,255,.25);
+          border-radius:50%; box-shadow:0 0 0 28px rgba(255,255,255,.045),0 0 0 62px rgba(255,255,255,.025);
+          animation: ebOrbit 22s linear infinite;
+        }
+        .hero h1, .eb-ai-hero h1, .eb-nav-hero h2, .pathway-banner h2 {
+          text-wrap: balance; text-shadow: 0 2px 24px rgba(0,0,0,.16);
+        }
+        .hero p, .eb-ai-hero p, .eb-nav-hero p, .pathway-banner p {
+          max-width: 68ch; text-wrap: pretty;
+        }
+        .dash-card, .welcome-loop-card, .pathway-tile, .week-day,
+        .eb-loop-card, .eb-nav-step, div[data-testid="stMetric"],
+        div[data-testid="stForm"], .stApp [data-testid="stExpander"] {
+          transition: transform .24s cubic-bezier(.2,.75,.25,1),
+                      box-shadow .24s ease,border-color .24s ease !important;
+        }
+        .dash-card:hover, .welcome-loop-card:hover, .pathway-tile:hover,
+        .week-day:hover, .eb-loop-card:hover, .eb-nav-step:hover {
+          transform: translateY(-5px) !important;
+          border-color: rgba(77,91,230,.3) !important;
+          box-shadow: 0 20px 42px rgba(27,43,91,.11) !important;
+        }
+        .stButton button, .stDownloadButton button, .stLinkButton a,
+        .stFormSubmitButton button {
+          position: relative; overflow: hidden;
+          transition: transform .2s ease, box-shadow .2s ease, filter .2s ease !important;
+        }
+        .stButton button:active, .stDownloadButton button:active { transform: scale(.985) !important; }
+        .stButton button[kind="primary"]:hover, .stFormSubmitButton button[kind="primary"]:hover {
+          filter: saturate(1.12) brightness(1.04);
+          box-shadow: 0 13px 30px rgba(70,88,245,.28) !important;
+        }
+        .top-brand-strip { backdrop-filter: blur(16px); }
+        .stApp [data-testid="stChatInput"] {
+          border: 1px solid rgba(75,91,160,.24) !important;
+          box-shadow: 0 12px 34px rgba(23,39,82,.08) !important;
+        }
+        @keyframes ebAtmosphere { from { opacity:.55; transform:translate3d(-1%,0,0); } to { opacity:1; transform:translate3d(1%,0,0); } }
+        @keyframes ebOrbit { to { transform:rotate(360deg); } }
+        @keyframes ebFloat { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-7px); } }
+        .hero-art { animation: ebFloat 6s ease-in-out infinite; }
+        @media (max-width: 700px) {
+          .hero, .eb-ai-hero, .eb-nav-hero, .pathway-banner {
+            background-position:center, 58% center !important;
+          }
+          .hero:after { right:-135px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .hero-art, .hero:after, .hero:before, .eb-ai-hero:before,
+          .eb-nav-hero:before, .pathway-banner:before {
+            animation:none !important;
+          }
+          .dash-card, .welcome-loop-card, .pathway-tile, .week-day,
+          .eb-loop-card, .eb-nav-step, .stButton button {
+            transition:none !important;
+          }
+          .dash-card:hover, .welcome-loop-card:hover, .pathway-tile:hover,
+          .week-day:hover, .eb-loop-card:hover, .eb-nav-step:hover {
+            transform:none !important;
+          }
+        }
+
 </style>
         """,
         unsafe_allow_html=True,
