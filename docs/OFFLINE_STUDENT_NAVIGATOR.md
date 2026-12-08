@@ -9,7 +9,7 @@ The Student Navigator now presents a conversational chat interface. If an adult-
 The local fallback uses two small scikit-learn components trained or indexed from files shipped in this repository:
 
 1. A TF-IDF + Logistic Regression intent classifier is fitted from the phrase examples in `data/navigator/offline_knowledge.json` when the process first loads the engine.
-2. A TF-IDF retrieval index is fitted over the curated knowledge cards in that same file. The best matching card supplies a pre-written explanation; the system does not ask a hosted model to write an answer.
+2. A TF-IDF retrieval index is fitted over the curated knowledge cards in that same file. The best matching card supplies a pre-written explanation; the system does not ask a hosted model to write an answer. A second focused index weights titles, learner-style questions, keywords and examples more strongly than long answer text. Final ranking combines focused and full-card word similarity with character n-grams for typo tolerance, plus the existing intent-category signal.
 
 The source-aware fallback searches the existing local `data/knowledge/source_registry.json` through `EducationalKnowledgeBase`. It returns stored notes and official source links, not generated explanations.
 
