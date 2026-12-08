@@ -93,8 +93,10 @@ class LearningIntelligenceEngine:
 
         vector = self.vectorizer.transform([query])
         scores = cosine_similarity(vector, self.matrix).ravel()
-        if confidence is not None and (isinstance(confidence, bool) or not 1 <= int(confidence) <= 5):
-            raise ValueError("Self-reported confidence must be between 1 and 5.")
+        if confidence is not None:
+            if isinstance(confidence, bool) or not 1 <= int(confidence) <= 5:
+                raise ValueError("Self-reported confidence must be between 1 and 5.")
+            confidence = int(confidence)
         recommended_difficulty = None
         if confidence is not None:
             recommended_difficulty = "Foundations" if confidence <= 2 else ("Developing" if confidence == 3 else "Challenge")
