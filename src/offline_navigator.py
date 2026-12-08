@@ -147,13 +147,14 @@ class OfflineNavigator:
         # Correct only high-confidence, single-word spelling variants against the
         # curated lesson vocabulary; keep the original question in the conversation.
         corrected_tokens = []
-        for token_index, token in enumerate(query.split()):
+        query_tokens = query.split()
+        # If a question contains a capitalised name after its first word, avoid
+        # fuzzy rewriting the rest of the question as well. Unknown named entities
+        # should not be transformed into nearby lesson vocabulary.
+        contains_proper_noun = any(index > 0 and token[:1].isupper() for index, token in enumerate(query_tokens))
+        for token in query_tokens:
             clean_token = re.sub(r"[^a-zA-Z]", "", token).casefold()
-            # Preserve capitalised proper nouns (except the sentence-initial word).
-            # Fuzzy-correcting an unknown name such as "Zorblax" can otherwise turn
-            # an unsupported question into a false match for an unrelated lesson.
-            looks_like_proper_noun = token_index > 0 and token[:1].isupper()
-            if len(clean_token) >= 5 and clean_token not in self.vocabulary and not looks_like_proper_noun:
+            if len(clean_token) >= 5 and clean_token not in self.vocabulary and not contains_proper_noun:
                 match = difflib.get_close_matches(clean_token, self.vocabulary, n=1, cutoff=0.84)
                 if match:
                     token = re.sub(re.escape(clean_token), match[0], token, flags=re.IGNORECASE)
