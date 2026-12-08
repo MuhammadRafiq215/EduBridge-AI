@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "dataset_name": "EduBridge Offline Learning Library",
-  "dataset_version": "2.4.0",
-  "description": "Expanded reviewed original educational reference, version 2.4.0, with 175+ concise lessons and representative intent phrases across 14 learning categories. Includes secondary-school foundations, introductory university concepts, practical computing/data skills, research literacy, English and study strategies. Not a complete curriculum or substitute for exact official qualification specifications.",
+  "dataset_version": "2.5.0",
+  "description": "Expanded reviewed original educational reference, version 2.5.0, with 215+ concise lessons and representative intent phrases across 14 learning categories. Includes secondary-school foundations, introductory university concepts, practical computing/data skills, research literacy, English and study strategies. Not a complete curriculum or substitute for exact official qualification specifications.",
   "training_examples": [
     [
       "Help me make a realistic study timetable",
@@ -2371,6 +2371,342 @@
     [
       "Help me understand interpret common examination command words",
       "exam_revision"
+    ],
+    [
+      "What is a function",
+      "mathematics"
+    ],
+    [
+      "How do I use f of x",
+      "mathematics"
+    ],
+    [
+      "What is a quadratic function",
+      "mathematics"
+    ],
+    [
+      "How do quadratic graphs work",
+      "mathematics"
+    ],
+    [
+      "Explain sine cosine and tangent",
+      "mathematics"
+    ],
+    [
+      "What are trigonometric ratios",
+      "mathematics"
+    ],
+    [
+      "What does differentiation mean",
+      "mathematics"
+    ],
+    [
+      "How do I find a derivative",
+      "mathematics"
+    ],
+    [
+      "What is integration used for",
+      "mathematics"
+    ],
+    [
+      "How is integration related to differentiation",
+      "mathematics"
+    ],
+    [
+      "What is conditional probability",
+      "mathematics"
+    ],
+    [
+      "How do independent events work",
+      "mathematics"
+    ],
+    [
+      "What is a vector",
+      "mathematics"
+    ],
+    [
+      "How do I add vectors",
+      "mathematics"
+    ],
+    [
+      "Difference between mean median and mode",
+      "mathematics"
+    ],
+    [
+      "How do I describe data spread",
+      "mathematics"
+    ],
+    [
+      "Difference between speed velocity and acceleration",
+      "physics"
+    ],
+    [
+      "Explain motion equations",
+      "physics"
+    ],
+    [
+      "Explain Newtons laws of motion",
+      "physics"
+    ],
+    [
+      "How do forces affect acceleration",
+      "physics"
+    ],
+    [
+      "What is conservation of energy",
+      "physics"
+    ],
+    [
+      "How do energy transfers work",
+      "physics"
+    ],
+    [
+      "What are wavelength frequency and amplitude",
+      "physics"
+    ],
+    [
+      "How do waves transfer energy",
+      "physics"
+    ],
+    [
+      "Explain Ohms law",
+      "physics"
+    ],
+    [
+      "Relationship between voltage current and resistance",
+      "physics"
+    ],
+    [
+      "What is momentum",
+      "physics"
+    ],
+    [
+      "How is momentum conserved in collisions",
+      "physics"
+    ],
+    [
+      "What is centripetal force",
+      "physics"
+    ],
+    [
+      "Why does an object moving in a circle accelerate",
+      "physics"
+    ],
+    [
+      "Difference between heat and temperature",
+      "physics"
+    ],
+    [
+      "Explain conduction convection radiation",
+      "physics"
+    ],
+    [
+      "Three main types of chemical bonding",
+      "chemistry"
+    ],
+    [
+      "Explain ionic covalent metallic bonds",
+      "chemistry"
+    ],
+    [
+      "What is a mole in chemistry",
+      "chemistry"
+    ],
+    [
+      "Calculate moles from mass",
+      "chemistry"
+    ],
+    [
+      "What is pH",
+      "chemistry"
+    ],
+    [
+      "Explain acids and bases",
+      "chemistry"
+    ],
+    [
+      "Why do elements show periodic trends",
+      "chemistry"
+    ],
+    [
+      "How does atomic structure explain periodic table",
+      "chemistry"
+    ],
+    [
+      "What is oxidation and reduction",
+      "chemistry"
+    ],
+    [
+      "How do I identify a redox reaction",
+      "chemistry"
+    ],
+    [
+      "What is dynamic equilibrium",
+      "chemistry"
+    ],
+    [
+      "How does Le Chateliers principle work",
+      "chemistry"
+    ],
+    [
+      "What are functional groups",
+      "chemistry"
+    ],
+    [
+      "How do I identify organic compounds",
+      "chemistry"
+    ],
+    [
+      "What affects reaction rate",
+      "chemistry"
+    ],
+    [
+      "Explain collision theory",
+      "chemistry"
+    ],
+    [
+      "Calculate concentration in mol per dm cubed",
+      "chemistry"
+    ],
+    [
+      "What is solution concentration",
+      "chemistry"
+    ],
+    [
+      "What are the main parts of a cell",
+      "biology"
+    ],
+    [
+      "What do organelles do",
+      "biology"
+    ],
+    [
+      "How does photosynthesis work",
+      "biology"
+    ],
+    [
+      "Word equation for photosynthesis",
+      "biology"
+    ],
+    [
+      "Difference between aerobic and anaerobic respiration",
+      "biology"
+    ],
+    [
+      "How do cells release energy",
+      "biology"
+    ],
+    [
+      "Difference between genes and alleles",
+      "biology"
+    ],
+    [
+      "How is genetic information inherited",
+      "biology"
+    ],
+    [
+      "How does natural selection cause evolution",
+      "biology"
+    ],
+    [
+      "Explain evolution",
+      "biology"
+    ],
+    [
+      "How does energy move through a food chain",
+      "biology"
+    ],
+    [
+      "What is an ecosystem",
+      "biology"
+    ],
+    [
+      "What are enzymes",
+      "biology"
+    ],
+    [
+      "How do temperature and pH affect enzymes",
+      "biology"
+    ],
+    [
+      "What is homeostasis",
+      "biology"
+    ],
+    [
+      "Explain negative feedback",
+      "biology"
+    ],
+    [
+      "Difference between diffusion osmosis and active transport",
+      "biology"
+    ],
+    [
+      "How do substances cross cell membranes",
+      "biology"
+    ],
+    [
+      "What are sequence selection and iteration",
+      "computer_science"
+    ],
+    [
+      "Explain basic programming constructs",
+      "computer_science"
+    ],
+    [
+      "What are common data structures",
+      "computer_science"
+    ],
+    [
+      "When should I use a stack or queue",
+      "computer_science"
+    ],
+    [
+      "What is Big O notation",
+      "computer_science"
+    ],
+    [
+      "How do I compare algorithm efficiency",
+      "computer_science"
+    ],
+    [
+      "What is object oriented programming",
+      "computer_science"
+    ],
+    [
+      "Explain classes objects and inheritance",
+      "computer_science"
+    ],
+    [
+      "What is a relational database",
+      "computer_science"
+    ],
+    [
+      "What are primary and foreign keys",
+      "computer_science"
+    ],
+    [
+      "How do computer networks communicate",
+      "computer_science"
+    ],
+    [
+      "What is the role of IP and TCP",
+      "computer_science"
+    ],
+    [
+      "What is recursion in programming",
+      "computer_science"
+    ],
+    [
+      "How do recursive functions work",
+      "computer_science"
+    ],
+    [
+      "How do I test a program properly",
+      "computer_science"
+    ],
+    [
+      "Difference between debugging and testing",
+      "computer_science"
     ]
   ],
   "knowledge_cards": [
@@ -5943,6 +6279,1020 @@
         "examine"
       ],
       "answer": "Command words indicate the kind of response a question expects, but their exact meaning can vary by subject and awarding body. Describe usually asks for relevant features; explain asks for reasons or mechanisms; compare asks for similarities and differences; analyse asks you to examine relationships or evidence; evaluate asks for a reasoned judgement using criteria. Check the subject's official guidance and mark scheme where available rather than assuming every board uses identical definitions."
+    },
+    {
+      "id": "extension-functions",
+      "title": "Understand functions and function notation",
+      "category": "mathematics",
+      "questions": [
+        "What is a function",
+        "How do I use f of x"
+      ],
+      "keywords": [
+        "function",
+        "input",
+        "output",
+        "domain",
+        "range"
+      ],
+      "answer": "A function assigns exactly one output to each allowed input. In f(x), x is the input and f(x) is the output. The domain is the set of permitted inputs and the range is the set of outputs produced. For example, if f(x)=2x+3, then f(4)=11. Check restrictions such as division by zero.",
+      "concepts": [
+        "function",
+        "input",
+        "output",
+        "domain"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-quadratics",
+      "title": "Explore quadratic expressions and graphs",
+      "category": "mathematics",
+      "questions": [
+        "What is a quadratic function",
+        "How do quadratic graphs work"
+      ],
+      "keywords": [
+        "quadratic",
+        "parabola",
+        "roots",
+        "vertex",
+        "discriminant"
+      ],
+      "answer": "A quadratic function has form f(x)=ax²+bx+c, where a is not zero. Its graph is a parabola. Roots are x-values where it meets the x-axis; the vertex is its turning point. Factorisation, completing the square and the quadratic formula are methods for analysing roots.",
+      "concepts": [
+        "quadratic",
+        "parabola",
+        "roots",
+        "vertex"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-trigonometry",
+      "title": "Connect trigonometric ratios with the unit circle",
+      "category": "mathematics",
+      "questions": [
+        "Explain sine cosine and tangent",
+        "What are trigonometric ratios"
+      ],
+      "keywords": [
+        "sine",
+        "cosine",
+        "tangent",
+        "unit circle",
+        "angle"
+      ],
+      "answer": "For a right triangle, sin θ=opposite/hypotenuse, cos θ=adjacent/hypotenuse and tan θ=opposite/adjacent. On the unit circle, cosine is the horizontal coordinate and sine the vertical coordinate. This extends trigonometry beyond acute angles.",
+      "concepts": [
+        "sine",
+        "cosine",
+        "tangent",
+        "unit circle"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-differentiation",
+      "title": "Understand differentiation as an instantaneous rate of change",
+      "category": "mathematics",
+      "questions": [
+        "What does differentiation mean",
+        "How do I find a derivative"
+      ],
+      "keywords": [
+        "derivative",
+        "gradient",
+        "rate of change",
+        "tangent"
+      ],
+      "answer": "Differentiation measures how quickly a quantity changes. Geometrically, the derivative is the gradient of a curve's tangent at a point. For powers, d(xⁿ)/dx=nxⁿ⁻¹. If y=x³, then dy/dx=3x². State the variable of differentiation.",
+      "concepts": [
+        "derivative",
+        "gradient",
+        "rate of change",
+        "tangent"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-integration",
+      "title": "Understand integration as accumulation and reverse differentiation",
+      "category": "mathematics",
+      "questions": [
+        "What is integration used for",
+        "How is integration related to differentiation"
+      ],
+      "keywords": [
+        "integration",
+        "antiderivative",
+        "area",
+        "definite integral"
+      ],
+      "answer": "An indefinite integral finds antiderivatives: ∫f(x)dx=F(x)+C, where F'(x)=f(x). A definite integral accumulates signed area between limits. Differentiation and integration are linked by the fundamental theorem of calculus.",
+      "concepts": [
+        "integration",
+        "antiderivative",
+        "area",
+        "definite integral"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-probability",
+      "title": "Use conditional probability and independent events",
+      "category": "mathematics",
+      "questions": [
+        "What is conditional probability",
+        "How do independent events work"
+      ],
+      "keywords": [
+        "probability",
+        "conditional probability",
+        "independence",
+        "sample space"
+      ],
+      "answer": "Conditional probability is P(A|B)=P(A∩B)/P(B), provided P(B)>0. A and B are independent when P(A∩B)=P(A)P(B). Independence is different from mutual exclusivity.",
+      "concepts": [
+        "probability",
+        "conditional probability",
+        "independence",
+        "sample space"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-vectors",
+      "title": "Interpret vectors as quantities with magnitude and direction",
+      "category": "mathematics",
+      "questions": [
+        "What is a vector",
+        "How do I add vectors"
+      ],
+      "keywords": [
+        "vector",
+        "magnitude",
+        "direction",
+        "components"
+      ],
+      "answer": "A vector has magnitude and direction, unlike a scalar. In two dimensions it can be represented by components (x,y). Add vectors by adding corresponding components; magnitude is √(x²+y²). Interpret direction using the correct quadrant.",
+      "concepts": [
+        "vector",
+        "magnitude",
+        "direction",
+        "components"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-statistics",
+      "title": "Distinguish mean median mode and spread",
+      "category": "mathematics",
+      "questions": [
+        "Difference between mean median and mode",
+        "How do I describe data spread"
+      ],
+      "keywords": [
+        "mean",
+        "median",
+        "mode",
+        "range",
+        "standard deviation",
+        "outlier"
+      ],
+      "answer": "The mean is the sum divided by count and is sensitive to extreme values. The median is the middle ordered value and is more resistant to outliers. The mode is most frequent. Range and standard deviation describe spread.",
+      "concepts": [
+        "mean",
+        "median",
+        "mode",
+        "range"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-kinematics",
+      "title": "Describe motion using displacement velocity and acceleration",
+      "category": "physics",
+      "questions": [
+        "Difference between speed velocity and acceleration",
+        "Explain motion equations"
+      ],
+      "keywords": [
+        "kinematics",
+        "displacement",
+        "velocity",
+        "acceleration",
+        "motion"
+      ],
+      "answer": "Distance is total path length; displacement is change in position with direction. Speed is distance per time, velocity is displacement per time, and acceleration is change in velocity per time. For constant acceleration, v=u+at and s=ut+½at².",
+      "concepts": [
+        "kinematics",
+        "displacement",
+        "velocity",
+        "acceleration"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-newton-laws",
+      "title": "Apply Newton's laws to forces and motion",
+      "category": "physics",
+      "questions": [
+        "Explain Newtons laws of motion",
+        "How do forces affect acceleration"
+      ],
+      "keywords": [
+        "Newton",
+        "force",
+        "mass",
+        "acceleration",
+        "inertia"
+      ],
+      "answer": "Newton's first law describes constant velocity when resultant external force is zero. For constant mass, the second law is F=ma. The third law describes equal and opposite interaction forces acting on different objects. Draw a free-body diagram.",
+      "concepts": [
+        "Newton",
+        "force",
+        "mass",
+        "acceleration"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-energy",
+      "title": "Track energy transfers and conservation",
+      "category": "physics",
+      "questions": [
+        "What is conservation of energy",
+        "How do energy transfers work"
+      ],
+      "keywords": [
+        "energy",
+        "conservation",
+        "kinetic",
+        "potential",
+        "work",
+        "power"
+      ],
+      "answer": "Energy is transferred between stores; in an isolated system total energy is conserved. Kinetic energy is ½mv² and gravitational potential energy near Earth's surface is mgh. Power is the rate of energy transfer, P=E/t.",
+      "concepts": [
+        "energy",
+        "conservation",
+        "kinetic",
+        "potential"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-waves",
+      "title": "Explain wave properties and wave behaviour",
+      "category": "physics",
+      "questions": [
+        "What are wavelength frequency and amplitude",
+        "How do waves transfer energy"
+      ],
+      "keywords": [
+        "wave",
+        "wavelength",
+        "frequency",
+        "amplitude",
+        "period"
+      ],
+      "answer": "A wave transfers energy without net transfer of matter. Wavelength is the distance between corresponding points on adjacent cycles; frequency is cycles per second. Wave speed is v=fλ. Amplitude is maximum displacement from equilibrium.",
+      "concepts": [
+        "wave",
+        "wavelength",
+        "frequency",
+        "amplitude"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-electricity",
+      "title": "Relate current voltage resistance and electrical power",
+      "category": "physics",
+      "questions": [
+        "Explain Ohms law",
+        "Relationship between voltage current and resistance"
+      ],
+      "keywords": [
+        "current",
+        "voltage",
+        "resistance",
+        "Ohm law",
+        "power",
+        "circuit"
+      ],
+      "answer": "For an ohmic conductor under constant conditions, V=IR. Current is rate of charge flow, I=Q/t. Electrical power is P=VI. Series components share current; parallel branches share potential difference across the same two nodes.",
+      "concepts": [
+        "current",
+        "voltage",
+        "resistance",
+        "Ohm law"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-momentum",
+      "title": "Use conservation of momentum in interactions",
+      "category": "physics",
+      "questions": [
+        "What is momentum",
+        "How is momentum conserved in collisions"
+      ],
+      "keywords": [
+        "momentum",
+        "impulse",
+        "collision",
+        "conservation"
+      ],
+      "answer": "Momentum is a vector, p=mv. Impulse equals change in momentum and for constant force J=FΔt. In an isolated system with negligible external resultant impulse, total momentum before an interaction equals total momentum afterwards.",
+      "concepts": [
+        "momentum",
+        "impulse",
+        "collision",
+        "conservation"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-circular-motion",
+      "title": "Understand centripetal acceleration in circular motion",
+      "category": "physics",
+      "questions": [
+        "What is centripetal force",
+        "Why does an object moving in a circle accelerate"
+      ],
+      "keywords": [
+        "circular motion",
+        "centripetal",
+        "radius",
+        "acceleration"
+      ],
+      "answer": "Circular motion involves changing velocity direction even at constant speed. Acceleration is inward with magnitude a=v²/r; resultant inward force is F=mv²/r. Centripetal force describes the net inward force supplied by real interactions.",
+      "concepts": [
+        "circular motion",
+        "centripetal",
+        "radius",
+        "acceleration"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-thermal",
+      "title": "Explain temperature internal energy and heat transfer",
+      "category": "physics",
+      "questions": [
+        "Difference between heat and temperature",
+        "Explain conduction convection radiation"
+      ],
+      "keywords": [
+        "temperature",
+        "internal energy",
+        "conduction",
+        "convection",
+        "radiation"
+      ],
+      "answer": "Temperature relates to average random kinetic energy in a simple particle model. Internal energy includes microscopic kinetic and potential energy. Thermal energy transfers due to temperature difference by conduction, convection or electromagnetic radiation.",
+      "concepts": [
+        "temperature",
+        "internal energy",
+        "conduction",
+        "convection"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-bonding",
+      "title": "Compare ionic covalent and metallic bonding",
+      "category": "chemistry",
+      "questions": [
+        "Three main types of chemical bonding",
+        "Explain ionic covalent metallic bonds"
+      ],
+      "keywords": [
+        "ionic",
+        "covalent",
+        "metallic",
+        "bonding",
+        "electrons"
+      ],
+      "answer": "Ionic bonding is attraction between oppositely charged ions. Covalent bonding involves shared electron pairs. Metallic bonding is attraction between positive metal ions and delocalised electrons. Use structure and bonding to explain material properties.",
+      "concepts": [
+        "ionic",
+        "covalent",
+        "metallic",
+        "bonding"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-moles",
+      "title": "Use the mole concept to connect particles and mass",
+      "category": "chemistry",
+      "questions": [
+        "What is a mole in chemistry",
+        "Calculate moles from mass"
+      ],
+      "keywords": [
+        "mole",
+        "molar mass",
+        "Avogadro constant",
+        "amount of substance"
+      ],
+      "answer": "The mole is the unit for amount of substance. Calculate amount using n=m/M, where m is mass and M molar mass in compatible units. Use a balanced equation before applying mole ratios in reaction calculations.",
+      "concepts": [
+        "mole",
+        "molar mass",
+        "Avogadro constant",
+        "amount of substance"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-acids-bases",
+      "title": "Distinguish acids bases and pH",
+      "category": "chemistry",
+      "questions": [
+        "What is pH",
+        "Explain acids and bases"
+      ],
+      "keywords": [
+        "acid",
+        "base",
+        "pH",
+        "hydrogen ions",
+        "neutralisation"
+      ],
+      "answer": "At introductory level, pH is often approximated as -log₁₀[H⁺]. Lower pH indicates greater hydrogen-ion activity. Brønsted–Lowry acids donate protons; bases accept protons. Neutralisation products depend on the reactants.",
+      "concepts": [
+        "acid",
+        "base",
+        "pH",
+        "hydrogen ions"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-periodic-trends",
+      "title": "Explain periodic trends using atomic structure",
+      "category": "chemistry",
+      "questions": [
+        "Why do elements show periodic trends",
+        "How does atomic structure explain periodic table"
+      ],
+      "keywords": [
+        "periodic table",
+        "atomic radius",
+        "ionisation energy",
+        "electronegativity",
+        "shielding"
+      ],
+      "answer": "Periodic patterns arise from recurring outer-electron configurations. Across a period, nuclear charge generally increases; down a group, additional occupied shells affect size and shielding. Explain trends using attraction, shielding and electron arrangement.",
+      "concepts": [
+        "periodic table",
+        "atomic radius",
+        "ionisation energy",
+        "electronegativity"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-redox",
+      "title": "Identify oxidation and reduction using electron transfer",
+      "category": "chemistry",
+      "questions": [
+        "What is oxidation and reduction",
+        "How do I identify a redox reaction"
+      ],
+      "keywords": [
+        "redox",
+        "oxidation",
+        "reduction",
+        "electrons",
+        "oxidation state"
+      ],
+      "answer": "Oxidation is loss of electrons and reduction is gain of electrons. They occur together. An increase in oxidation state indicates oxidation; a decrease indicates reduction. Identify which species changes oxidation state.",
+      "concepts": [
+        "redox",
+        "oxidation",
+        "reduction",
+        "electrons"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-equilibrium",
+      "title": "Understand dynamic chemical equilibrium",
+      "category": "chemistry",
+      "questions": [
+        "What is dynamic equilibrium",
+        "How does Le Chateliers principle work"
+      ],
+      "keywords": [
+        "equilibrium",
+        "reversible reaction",
+        "Le Chatelier",
+        "concentration",
+        "pressure"
+      ],
+      "answer": "Dynamic equilibrium occurs in a closed system when forward and reverse reaction rates are equal, so macroscopic concentrations remain constant. Changing conditions can shift equilibrium position. A catalyst speeds both directions but does not change equilibrium composition.",
+      "concepts": [
+        "equilibrium",
+        "reversible reaction",
+        "Le Chatelier",
+        "concentration"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-organic",
+      "title": "Recognise functional groups in organic chemistry",
+      "category": "chemistry",
+      "questions": [
+        "What are functional groups",
+        "How do I identify organic compounds"
+      ],
+      "keywords": [
+        "organic chemistry",
+        "functional group",
+        "alkane",
+        "alkene",
+        "alcohol",
+        "carboxylic acid"
+      ],
+      "answer": "A functional group is the atom or group responsible for characteristic reactions of an organic molecule. Examples include C=C in alkenes, -OH in alcohols and -COOH in carboxylic acids. Identify the group before predicting a reaction.",
+      "concepts": [
+        "organic chemistry",
+        "functional group",
+        "alkane",
+        "alkene"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-reaction-rates",
+      "title": "Explain factors that affect reaction rate",
+      "category": "chemistry",
+      "questions": [
+        "What affects reaction rate",
+        "Explain collision theory"
+      ],
+      "keywords": [
+        "reaction rate",
+        "collision theory",
+        "activation energy",
+        "temperature",
+        "catalyst"
+      ],
+      "answer": "Collision theory links reaction rate to successful particle collisions. Higher temperature increases kinetic energy and the fraction exceeding activation energy. Concentration and surface area can increase collision frequency. Catalysts provide an alternative pathway with lower activation energy.",
+      "concepts": [
+        "reaction rate",
+        "collision theory",
+        "activation energy",
+        "temperature"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-concentration",
+      "title": "Calculate concentration of solutions",
+      "category": "chemistry",
+      "questions": [
+        "Calculate concentration in mol per dm cubed",
+        "What is solution concentration"
+      ],
+      "keywords": [
+        "concentration",
+        "moles",
+        "volume",
+        "solution"
+      ],
+      "answer": "Amount concentration is c=n/V. If c is in mol dm⁻³, use V in dm³; convert cm³ to dm³ by dividing by 1000. Check that units match the requested quantity.",
+      "concepts": [
+        "concentration",
+        "moles",
+        "volume",
+        "solution"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-cell-structure",
+      "title": "Relate cell structures to their functions",
+      "category": "biology",
+      "questions": [
+        "What are the main parts of a cell",
+        "What do organelles do"
+      ],
+      "keywords": [
+        "cell",
+        "nucleus",
+        "mitochondria",
+        "ribosome",
+        "membrane",
+        "organelle"
+      ],
+      "answer": "The cell membrane controls exchange; the nucleus contains most eukaryotic genetic material; ribosomes make proteins; mitochondria are major sites of aerobic respiration. Plant cells typically also have a cellulose wall and large vacuole.",
+      "concepts": [
+        "cell",
+        "nucleus",
+        "mitochondria",
+        "ribosome"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-photosynthesis",
+      "title": "Explain photosynthesis as conversion of light energy",
+      "category": "biology",
+      "questions": [
+        "How does photosynthesis work",
+        "Word equation for photosynthesis"
+      ],
+      "keywords": [
+        "photosynthesis",
+        "chloroplast",
+        "chlorophyll",
+        "glucose",
+        "carbon dioxide",
+        "light"
+      ],
+      "answer": "Photosynthesis converts light energy into chemical energy stored in organic molecules. A simplified word equation is carbon dioxide + water → glucose + oxygen. In plants it occurs in chloroplasts. Light, carbon dioxide and temperature can limit its rate.",
+      "concepts": [
+        "photosynthesis",
+        "chloroplast",
+        "chlorophyll",
+        "glucose"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-respiration",
+      "title": "Compare aerobic and anaerobic respiration",
+      "category": "biology",
+      "questions": [
+        "Difference between aerobic and anaerobic respiration",
+        "How do cells release energy"
+      ],
+      "keywords": [
+        "respiration",
+        "ATP",
+        "aerobic",
+        "anaerobic",
+        "glucose"
+      ],
+      "answer": "Cellular respiration transfers energy from organic molecules into ATP. Aerobic respiration uses oxygen and generally releases more energy per glucose than anaerobic pathways. Anaerobic products differ among organisms.",
+      "concepts": [
+        "respiration",
+        "ATP",
+        "aerobic",
+        "anaerobic"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-genetics",
+      "title": "Explain genes alleles and inheritance",
+      "category": "biology",
+      "questions": [
+        "Difference between genes and alleles",
+        "How is genetic information inherited"
+      ],
+      "keywords": [
+        "gene",
+        "allele",
+        "DNA",
+        "chromosome",
+        "inheritance",
+        "genotype",
+        "phenotype"
+      ],
+      "answer": "A gene is a DNA sequence associated with a functional product or trait; alleles are versions of a gene. Genotype describes genetic make-up at specified loci, while phenotype is observable outcome influenced by genotype and environment.",
+      "concepts": [
+        "gene",
+        "allele",
+        "DNA",
+        "chromosome"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-evolution",
+      "title": "Describe evolution by natural selection",
+      "category": "biology",
+      "questions": [
+        "How does natural selection cause evolution",
+        "Explain evolution"
+      ],
+      "keywords": [
+        "evolution",
+        "natural selection",
+        "variation",
+        "inheritance",
+        "adaptation"
+      ],
+      "answer": "Natural selection occurs when heritable variation affects survival or reproductive success in an environment. Populations change across generations as allele frequencies shift. Evolution can also involve mutation, genetic drift and gene flow.",
+      "concepts": [
+        "evolution",
+        "natural selection",
+        "variation",
+        "inheritance"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-ecology",
+      "title": "Understand food webs and energy transfer",
+      "category": "biology",
+      "questions": [
+        "How does energy move through a food chain",
+        "What is an ecosystem"
+      ],
+      "keywords": [
+        "ecosystem",
+        "food chain",
+        "food web",
+        "producer",
+        "consumer",
+        "decomposer"
+      ],
+      "answer": "An ecosystem includes organisms and their physical environment. Producers capture energy; consumers obtain it by feeding; decomposers break down organic matter. Energy is transferred and dissipated, while matter is recycled.",
+      "concepts": [
+        "ecosystem",
+        "food chain",
+        "food web",
+        "producer"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-enzymes",
+      "title": "Explain how enzymes affect reaction rates",
+      "category": "biology",
+      "questions": [
+        "What are enzymes",
+        "How do temperature and pH affect enzymes"
+      ],
+      "keywords": [
+        "enzyme",
+        "catalyst",
+        "active site",
+        "substrate",
+        "temperature",
+        "pH"
+      ],
+      "answer": "Enzymes are biological catalysts that increase reaction rates by lowering activation energy. A substrate binds at an active site. Temperature and pH affect enzyme structure and activity; extreme conditions may reduce function.",
+      "concepts": [
+        "enzyme",
+        "catalyst",
+        "active site",
+        "substrate"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-homeostasis",
+      "title": "Describe homeostasis and negative feedback",
+      "category": "biology",
+      "questions": [
+        "What is homeostasis",
+        "Explain negative feedback"
+      ],
+      "keywords": [
+        "homeostasis",
+        "negative feedback",
+        "receptor",
+        "control centre",
+        "effector"
+      ],
+      "answer": "Homeostasis maintains internal conditions within suitable limits. Control systems commonly include receptors, a coordinating centre and effectors. Negative feedback produces a response that opposes the initial change.",
+      "concepts": [
+        "homeostasis",
+        "negative feedback",
+        "receptor",
+        "control centre"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-membrane-transport",
+      "title": "Compare diffusion osmosis and active transport",
+      "category": "biology",
+      "questions": [
+        "Difference between diffusion osmosis and active transport",
+        "How do substances cross cell membranes"
+      ],
+      "keywords": [
+        "diffusion",
+        "osmosis",
+        "active transport",
+        "concentration gradient",
+        "membrane"
+      ],
+      "answer": "Diffusion is net movement down a concentration gradient. Osmosis is net water movement across a selectively permeable membrane from higher to lower water potential. Active transport moves substances against a gradient using energy.",
+      "concepts": [
+        "diffusion",
+        "osmosis",
+        "active transport",
+        "concentration gradient"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-algorithms",
+      "title": "Design algorithms using sequence selection and iteration",
+      "category": "computer_science",
+      "questions": [
+        "What are sequence selection and iteration",
+        "Explain basic programming constructs"
+      ],
+      "keywords": [
+        "algorithm",
+        "sequence",
+        "selection",
+        "iteration",
+        "loop",
+        "condition"
+      ],
+      "answer": "Sequence runs instructions in order; selection chooses a path based on a condition; iteration repeats a block while or until a condition is met. Define inputs, outputs and termination, then test normal and boundary cases.",
+      "concepts": [
+        "algorithm",
+        "sequence",
+        "selection",
+        "iteration"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-data-structures",
+      "title": "Choose arrays lists stacks queues and trees",
+      "category": "computer_science",
+      "questions": [
+        "What are common data structures",
+        "When should I use a stack or queue"
+      ],
+      "keywords": [
+        "data structure",
+        "array",
+        "list",
+        "stack",
+        "queue",
+        "tree"
+      ],
+      "answer": "Arrays store indexed elements; linked lists connect nodes; stacks are last-in first-out; queues are first-in first-out; trees represent hierarchies. Choose based on access, insertion, deletion, memory and complexity needs.",
+      "concepts": [
+        "data structure",
+        "array",
+        "list",
+        "stack"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-big-o",
+      "title": "Estimate time complexity using Big O notation",
+      "category": "computer_science",
+      "questions": [
+        "What is Big O notation",
+        "How do I compare algorithm efficiency"
+      ],
+      "keywords": [
+        "Big O",
+        "time complexity",
+        "space complexity",
+        "growth rate"
+      ],
+      "answer": "Big O describes an upper-bound growth rate as input size increases, ignoring constants and lower-order terms. A single loop is often O(n); nested loops over n may be O(n²). It is not an exact runtime prediction.",
+      "concepts": [
+        "Big O",
+        "time complexity",
+        "space complexity",
+        "growth rate"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-oop",
+      "title": "Understand object-oriented programming concepts",
+      "category": "computer_science",
+      "questions": [
+        "What is object oriented programming",
+        "Explain classes objects and inheritance"
+      ],
+      "keywords": [
+        "OOP",
+        "class",
+        "object",
+        "inheritance",
+        "encapsulation",
+        "polymorphism"
+      ],
+      "answer": "A class defines a type; an instance is an object. Encapsulation groups data with methods and controls access. Inheritance can specialise behaviour, while polymorphism lets a shared interface support different implementations.",
+      "concepts": [
+        "OOP",
+        "class",
+        "object",
+        "inheritance"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-databases",
+      "title": "Explain relational databases primary keys and foreign keys",
+      "category": "computer_science",
+      "questions": [
+        "What is a relational database",
+        "What are primary and foreign keys"
+      ],
+      "keywords": [
+        "database",
+        "relational",
+        "table",
+        "primary key",
+        "foreign key",
+        "SQL"
+      ],
+      "answer": "A relational database organises data into tables. A primary key uniquely identifies each row. A foreign key references a key in another table to represent relationships and support referential integrity. SQL is commonly used to query and modify data.",
+      "concepts": [
+        "database",
+        "relational",
+        "table",
+        "primary key"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-networks",
+      "title": "Explain how computer networks use protocols and addressing",
+      "category": "computer_science",
+      "questions": [
+        "How do computer networks communicate",
+        "What is the role of IP and TCP"
+      ],
+      "keywords": [
+        "network",
+        "protocol",
+        "IP address",
+        "TCP",
+        "router",
+        "packet"
+      ],
+      "answer": "Networks connect devices to exchange data. Protocols define communication rules. IP addressing helps route packets; TCP provides ordered, reliable delivery using acknowledgements and retransmission. Behaviour depends on the protocol stack and configuration.",
+      "concepts": [
+        "network",
+        "protocol",
+        "IP address",
+        "TCP"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-recursion",
+      "title": "Understand recursion through base cases and smaller subproblems",
+      "category": "computer_science",
+      "questions": [
+        "What is recursion in programming",
+        "How do recursive functions work"
+      ],
+      "keywords": [
+        "recursion",
+        "base case",
+        "recursive case",
+        "call stack",
+        "function"
+      ],
+      "answer": "Recursion solves a problem using smaller instances of itself. A recursive function needs a base case and a recursive case that moves towards it. Trace a small input and consider whether iteration would be simpler.",
+      "concepts": [
+        "recursion",
+        "base case",
+        "recursive case",
+        "call stack"
+      ],
+      "related_topics": []
+    },
+    {
+      "id": "extension-software-testing",
+      "title": "Use systematic software testing and debugging",
+      "category": "computer_science",
+      "questions": [
+        "How do I test a program properly",
+        "Difference between debugging and testing"
+      ],
+      "keywords": [
+        "software testing",
+        "debugging",
+        "unit test",
+        "integration test",
+        "boundary case"
+      ],
+      "answer": "Unit tests focus on small components; integration tests examine interactions. Include normal, boundary and invalid inputs. Debugging locates and corrects causes of incorrect behaviour; passing tests cannot prove software has no defects.",
+      "concepts": [
+        "software testing",
+        "debugging",
+        "unit test",
+        "integration test"
+      ],
+      "related_topics": []
     }
   ]
 }
