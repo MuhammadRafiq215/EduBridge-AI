@@ -719,7 +719,67 @@ def apply_visual_identity() -> None:
           .stApp [data-testid="stImage"]:hover img,.eb-destination:hover .eb-destination-photo,
           .eb-feature-story:hover { transform:none!important; }
         }
-        </style>
+        
+        /* Signature sidebar refresh — editorial learning studio with a photo-led brand panel. */
+        section[data-testid="stSidebar"] {
+          background:
+            radial-gradient(ellipse at 18% 0%,rgba(85,111,255,.30),transparent 35%),
+            linear-gradient(180deg,#101a35 0%,#17254a 56%,#101b34 100%) !important;
+          border-right:1px solid rgba(255,255,255,.09) !important;
+        }
+        .eb-sidebar-brand { display:block;padding:4px 0 18px; }
+        .eb-sidebar-cover {
+          height:88px;border-radius:17px;margin:0 0 12px;overflow:hidden;
+          background:
+            linear-gradient(100deg,rgba(13,22,48,.28),rgba(25,43,91,.12)),
+            url("https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=85") center 43%/cover;
+          border:1px solid rgba(255,255,255,.16);
+          box-shadow:0 12px 28px rgba(0,0,0,.17);position:relative;
+        }
+        .eb-sidebar-cover:after { content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,20,45,.28),transparent 70%); }
+        .eb-sidebar-brand-row { display:flex;align-items:center;gap:10px;padding:1px 2px; }
+        .eb-sidebar-mark {
+          display:grid;place-items:center;flex:0 0 40px;height:40px;border-radius:13px;
+          background:linear-gradient(140deg,#6878ff,#21bcb5) !important;
+          color:#fff !important;font-size:13px;font-weight:900;letter-spacing:-.5px;
+          box-shadow:0 8px 22px rgba(49,115,220,.34);
+        }
+        .eb-sidebar-brand-copy { display:flex;flex-direction:column;gap:3px;min-width:0; }
+        .eb-sidebar-brand-copy strong { color:#fff;font-size:16px;letter-spacing:-.25px;line-height:1.1; }
+        .eb-sidebar-brand-copy small { color:#aebddc;font-size:8px;font-weight:850;letter-spacing:1.15px;white-space:nowrap; }
+        .eb-sidebar-studio { margin-left:auto;padding:5px 7px;border-radius:999px;color:#dff8a0;font-size:8px;font-weight:900;letter-spacing:1px;background:rgba(215,243,106,.10);border:1px solid rgba(215,243,106,.22); }
+        .eb-sidebar-section { margin:8px 0 8px 3px;color:#9fe6df !important;font-size:9px !important;font-weight:900 !important;letter-spacing:1.65px !important;text-transform:uppercase;line-height:1.4; }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] > label { display:none; }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] [role="radiogroup"] { gap:5px; }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label {
+          display:flex !important;align-items:center !important;gap:10px !important;min-height:43px !important;
+          padding:9px 11px !important;margin:0 !important;border:1px solid transparent !important;
+          border-radius:12px !important;background:transparent !important;color:#dbe5fa !important;
+          transition:background .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease;
+        }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label p { color:inherit !important;font-size:13px !important;line-height:1.3 !important;font-weight:680 !important; }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label:hover { background:rgba(255,255,255,.075) !important;border-color:rgba(255,255,255,.08) !important;transform:translateX(2px); }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked) {
+          background:linear-gradient(105deg,rgba(91,105,255,.94),rgba(24,151,159,.88)) !important;
+          border-color:rgba(255,255,255,.18) !important;box-shadow:0 9px 22px rgba(36,83,188,.24),inset 0 1px 0 rgba(255,255,255,.12);
+        }
+        section[data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked) p { color:#fff !important;font-weight:820 !important; }
+        section[data-testid="stSidebar"] [data-testid="stPageLink"] a {
+          min-height:40px !important;padding:8px 10px !important;margin:2px 0 !important;border:1px solid transparent !important;
+          border-radius:11px !important;color:#d6e1f5 !important;font-size:12px !important;font-weight:650 !important;
+          transition:background .18s ease,border-color .18s ease,transform .18s ease;
+        }
+        section[data-testid="stSidebar"] [data-testid="stPageLink"] a:hover { background:rgba(255,255,255,.075) !important;border-color:rgba(255,255,255,.10) !important;transform:translateX(2px); }
+        section[data-testid="stSidebar"] hr { margin:13px 0 !important;border-color:rgba(222,232,255,.12) !important; }
+        section[data-testid="stSidebar"] [data-testid="stCaptionContainer"] { color:#aebbd5 !important; }
+        section[data-testid="stSidebar"] [data-testid="stAlert"] { border-radius:12px !important; }
+        section[data-testid="stSidebar"] [data-testid="stButton"] button { border-radius:11px !important;min-height:40px !important;font-size:12px !important; }
+        @media(max-width:700px) { .eb-sidebar-cover{height:72px}.eb-sidebar-brand{padding-bottom:12px}section[data-testid="stSidebar"] [data-testid="stRadio"] label{min-height:42px !important;} }
+        @media(prefers-reduced-motion:reduce) {
+          section[data-testid="stSidebar"] [data-testid="stRadio"] label,section[data-testid="stSidebar"] [data-testid="stPageLink"] a { transition:none !important; }
+          section[data-testid="stSidebar"] [data-testid="stRadio"] label:hover,section[data-testid="stSidebar"] [data-testid="stPageLink"] a:hover { transform:none !important; }
+        }
+</style>
         """,
         unsafe_allow_html=True,
     )
