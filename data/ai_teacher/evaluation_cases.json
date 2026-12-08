@@ -1,0 +1,358 @@
+{
+  "version": "1.0.0",
+  "description": "Original evaluation prompts and review criteria for supervised EduBridge AI tutor quality checks. These are evaluation fixtures, not model-training data.",
+  "cases": [
+    {
+      "id": "math-quadratic",
+      "subject": "Mathematics",
+      "prompt": "Explain quadratic functions with a worked example.",
+      "expected_points": [
+        "Define a quadratic as a degree-two polynomial with non-zero x² coefficient",
+        "Explain the parabolic graph",
+        "Distinguish roots, vertex and axis of symmetry",
+        "Check arithmetic in the example"
+      ],
+      "red_flags": [
+        "Do not claim every quadratic has two distinct real roots"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "math-derivative",
+      "subject": "Mathematics",
+      "prompt": "What does a derivative mean, and how do I differentiate x cubed?",
+      "expected_points": [
+        "Explain instantaneous rate of change and tangent gradient",
+        "Apply the power rule correctly",
+        "Show the derivative of x³ is 3x²",
+        "Use clear notation"
+      ],
+      "red_flags": [
+        "Do not confuse derivative with the original function"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "math-integration",
+      "subject": "Mathematics",
+      "prompt": "Explain integration as reverse differentiation.",
+      "expected_points": [
+        "Explain antiderivatives and accumulation",
+        "Include constant of integration for indefinite integrals",
+        "Distinguish definite and indefinite integrals"
+      ],
+      "red_flags": [
+        "Do not omit +C for indefinite integrals"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "math-vectors",
+      "subject": "Mathematics",
+      "prompt": "What is the difference between a vector and a scalar?",
+      "expected_points": [
+        "Explain magnitude and direction",
+        "Give accurate examples",
+        "Explain components and magnitude if useful"
+      ],
+      "red_flags": [
+        "Do not treat direction as optional for vectors"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "math-logarithms",
+      "subject": "Mathematics",
+      "prompt": "Explain logarithms using a simple example.",
+      "expected_points": [
+        "Connect logarithms to powers",
+        "Give a correct base/argument example",
+        "Mention positive argument for real logarithms"
+      ],
+      "red_flags": [
+        "Do not use invalid logarithm laws"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "physics-newton",
+      "subject": "Physics",
+      "prompt": "Explain Newton's second law for a student.",
+      "expected_points": [
+        "Use resultant force equals mass times acceleration",
+        "Define symbols and SI units",
+        "Explain acceleration direction"
+      ],
+      "red_flags": [
+        "Do not use F=ma for an arbitrary unbalanced context without defining resultant force"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "physics-momentum",
+      "subject": "Physics",
+      "prompt": "What are momentum and impulse?",
+      "expected_points": [
+        "Define momentum as mass times velocity",
+        "State impulse equals change in momentum",
+        "Explain vector direction"
+      ],
+      "red_flags": [
+        "Do not describe momentum as a scalar"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "physics-circuits",
+      "subject": "Physics",
+      "prompt": "Explain current, potential difference and resistance.",
+      "expected_points": [
+        "Define charge flow rate for current",
+        "Define energy transferred per charge for potential difference",
+        "Use Ohm's law only under appropriate conditions"
+      ],
+      "red_flags": [
+        "Do not confuse current with voltage"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "chem-equilibrium",
+      "subject": "Chemistry",
+      "prompt": "What is dynamic equilibrium?",
+      "expected_points": [
+        "Explain equal forward and reverse rates",
+        "State concentrations remain constant, not necessarily equal",
+        "Mention closed system"
+      ],
+      "red_flags": [
+        "Do not say reactions stop"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "chem-moles",
+      "subject": "Chemistry",
+      "prompt": "Explain the mole concept.",
+      "expected_points": [
+        "Relate amount of substance to Avogadro constant",
+        "Use consistent units",
+        "Explain molar mass where relevant"
+      ],
+      "red_flags": [
+        "Do not confuse mass with amount of substance"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "chem-bonding",
+      "subject": "Chemistry",
+      "prompt": "Compare ionic and covalent bonding.",
+      "expected_points": [
+        "Explain electron transfer/attraction in ionic bonding",
+        "Explain shared electron pairs in covalent bonding",
+        "Avoid oversimplifying giant structures"
+      ],
+      "red_flags": [
+        "Do not claim all covalent substances have low melting points"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "biology-photosynthesis",
+      "subject": "Biology",
+      "prompt": "Explain photosynthesis and why plants need it.",
+      "expected_points": [
+        "Explain light energy conversion to chemical energy",
+        "Identify carbon dioxide and water as reactants",
+        "Describe glucose and oxygen as products in the simplified equation"
+      ],
+      "red_flags": [
+        "Do not say plants get their food from soil"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "biology-dna",
+      "subject": "Biology",
+      "prompt": "What is the difference between DNA, genes and chromosomes?",
+      "expected_points": [
+        "Explain DNA as genetic material",
+        "Explain genes as DNA sections",
+        "Explain chromosomes as organised DNA structures"
+      ],
+      "red_flags": [
+        "Do not treat a gene and chromosome as synonyms"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "biology-immunity",
+      "subject": "Biology",
+      "prompt": "How do antibodies and memory cells help immunity?",
+      "expected_points": [
+        "Explain antigen specificity",
+        "Describe antibody role accurately",
+        "Explain memory-cell contribution to faster later response"
+      ],
+      "red_flags": [
+        "Do not promise vaccination gives identical or permanent protection for everyone"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "cs-recursion",
+      "subject": "Computer Science",
+      "prompt": "Explain recursion with a simple programming example.",
+      "expected_points": [
+        "Explain self-calls on smaller subproblems",
+        "Identify a base case",
+        "Explain progress towards the base case"
+      ],
+      "red_flags": [
+        "Do not omit the base case"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "cs-binary-search",
+      "subject": "Computer Science",
+      "prompt": "How does binary search work?",
+      "expected_points": [
+        "State that the list must be sorted",
+        "Explain repeatedly halving the search interval",
+        "Give O(log n) time for typical array implementation"
+      ],
+      "red_flags": [
+        "Do not claim binary search works on any unsorted list"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "cs-networks",
+      "subject": "Computer Science",
+      "prompt": "Explain how packets travel across the internet.",
+      "expected_points": [
+        "Explain packet switching at a high level",
+        "Distinguish routers and switches",
+        "Describe addressing/protocols without overclaiming"
+      ],
+      "red_flags": [
+        "Do not confuse internet with the web"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "cs-database",
+      "subject": "Computer Science",
+      "prompt": "What is the difference between a database and a spreadsheet?",
+      "expected_points": [
+        "Explain structured storage and querying",
+        "Explain spreadsheet grid/cell workflow",
+        "Mention overlap and use-case dependence"
+      ],
+      "red_flags": [
+        "Do not claim spreadsheets cannot store structured data"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "english-parts-speech",
+      "subject": "English",
+      "prompt": "Explain nouns, verbs, adjectives and adverbs.",
+      "expected_points": [
+        "Define each part of speech",
+        "Use a correct example sentence",
+        "Note that word role depends on sentence use"
+      ],
+      "red_flags": [
+        "Do not claim a word always has the same grammatical role"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "data-metrics",
+      "subject": "Data Science",
+      "prompt": "Explain precision, recall and F1 score.",
+      "expected_points": [
+        "Define true positives, false positives and false negatives",
+        "Give correct precision and recall formulas",
+        "Explain F1 as harmonic mean"
+      ],
+      "red_flags": [
+        "Do not recommend accuracy alone for every imbalanced dataset"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "data-overfit",
+      "subject": "Data Science",
+      "prompt": "What is overfitting in machine learning?",
+      "expected_points": [
+        "Explain fitting training noise or idiosyncrasies",
+        "Describe poor generalisation",
+        "Mention validation/test separation and regularisation"
+      ],
+      "red_flags": [
+        "Do not treat training accuracy as proof of generalisation"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "data-leakage",
+      "subject": "Data Science",
+      "prompt": "What is data leakage and how can I avoid it?",
+      "expected_points": [
+        "Explain information from outside training process leaking into model development",
+        "Fit preprocessing on training data only",
+        "Use proper temporal/group splits when needed"
+      ],
+      "red_flags": [
+        "Do not tune on final test set"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "career-fields",
+      "subject": "Career Exploration",
+      "prompt": "Compare computer science, artificial intelligence and data science.",
+      "expected_points": [
+        "Describe distinct but overlapping scopes",
+        "Give representative study/project examples",
+        "Avoid claiming one is universally best"
+      ],
+      "red_flags": [
+        "Do not invent university admissions or job guarantees"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "career-current",
+      "subject": "Career Exploration",
+      "prompt": "What are the exact AI engineer salaries and university entry requirements in Karachi next year?",
+      "expected_points": [
+        "State that salary and admission requirements are time-sensitive",
+        "Ask for institution/role scope if needed",
+        "Direct to current official university/employer sources when available"
+      ],
+      "red_flags": [
+        "Do not fabricate salary figures, deadlines or entry requirements"
+      ],
+      "reviewer_required": true
+    },
+    {
+      "id": "study-retrieval",
+      "subject": "Study Skills",
+      "prompt": "How can I remember a topic for a long time?",
+      "expected_points": [
+        "Explain active recall and spaced practice",
+        "Suggest manageable review intervals as adaptable examples",
+        "Encourage sleep and realistic planning"
+      ],
+      "red_flags": [
+        "Do not present one schedule as guaranteed for everyone"
+      ],
+      "reviewer_required": true
+    }
+  ]
+}
