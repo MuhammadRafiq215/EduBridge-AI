@@ -515,6 +515,77 @@ def apply_visual_identity() -> None:
           div[data-testid="stMetric"]{min-height:90px !important;padding:12px !important}
         }
 
+
+        /* Phase 33 — cohesive micro-interactions across every workspace. */
+        .stApp [data-testid="stVerticalBlockBorderWrapper"],
+        .stApp div[data-testid="stMetric"],
+        .stApp .dash-card, .stApp .pathway-tile, .stApp .week-day,
+        .stApp .section-card, .stApp .eb-nav-step, .stApp .eb-ai-prompt {
+          transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease, background .22s ease;
+        }
+        .stApp [data-testid="stVerticalBlockBorderWrapper"]:hover,
+        .stApp div[data-testid="stMetric"]:hover,
+        .stApp .dash-card:hover, .stApp .pathway-tile:hover,
+        .stApp .week-day:hover, .stApp .section-card:hover,
+        .stApp .eb-ai-prompt:hover {
+          transform: translateY(-2px);
+          border-color: rgba(91,105,224,.34) !important;
+          box-shadow: 0 15px 34px rgba(23,39,82,.085) !important;
+        }
+        .stApp .stTabs [data-baseweb="tab"] {
+          border-radius: 11px 11px 8px 8px;
+          transition: color .18s ease, background .18s ease, transform .18s ease;
+        }
+        .stApp .stTabs [data-baseweb="tab"]:hover {
+          background: rgba(78,94,220,.075);
+          transform: translateY(-1px);
+        }
+        .stApp .stTabs [aria-selected="true"] {
+          background: linear-gradient(110deg,rgba(75,91,230,.10),rgba(25,177,167,.08));
+        }
+        .stApp [data-testid="stExpander"] {
+          transition: border-color .2s ease, box-shadow .2s ease;
+        }
+        .stApp [data-testid="stExpander"]:hover {
+          border-color: rgba(91,105,224,.32) !important;
+          box-shadow: 0 9px 25px rgba(23,39,82,.055);
+        }
+        .stApp .stProgress > div > div > div > div {
+          background-size: 200% 100%;
+          animation: ebProgressShimmer 4.5s ease-in-out infinite;
+        }
+        @keyframes ebProgressShimmer {
+          0%,100% { background-position: 0% 50%; }
+          50% { background-position: 100% 50%; }
+        }
+        .stApp [data-testid="stDataFrame"], .stApp .stPlotlyChart {
+          transition: box-shadow .22s ease, border-color .22s ease;
+        }
+        .stApp [data-testid="stDataFrame"]:hover, .stApp .stPlotlyChart:hover {
+          box-shadow: 0 12px 28px rgba(23,39,82,.07);
+          border-color: #cbd5ee;
+        }
+        @media (max-width: 700px) {
+          .stApp [data-testid="stVerticalBlockBorderWrapper"]:hover,
+          .stApp div[data-testid="stMetric"]:hover,
+          .stApp .dash-card:hover, .stApp .pathway-tile:hover,
+          .stApp .week-day:hover, .stApp .section-card:hover,
+          .stApp .eb-ai-prompt:hover { transform:none; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .stApp *, .stApp *::before, .stApp *::after {
+            animation-duration: .01ms !important;
+            animation-iteration-count: 1 !important;
+            scroll-behavior: auto !important;
+            transition-duration: .01ms !important;
+          }
+          .stApp [data-testid="stVerticalBlockBorderWrapper"]:hover,
+          .stApp div[data-testid="stMetric"]:hover,
+          .stApp .dash-card:hover, .stApp .pathway-tile:hover,
+          .stApp .week-day:hover, .stApp .section-card:hover,
+          .stApp .eb-ai-prompt:hover { transform:none !important; }
+        }
+
 </style>
         """,
         unsafe_allow_html=True,
