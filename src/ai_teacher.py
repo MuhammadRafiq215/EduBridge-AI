@@ -67,7 +67,7 @@ def build_system_prompt(
         "For career guidance, separate stable general information from current admissions, salary, licensing "
         "or employment facts that need fresh official verification. Ask one concise clarifying question if "
         "key information is missing. Never invent facts, exam-board rules, grade statistics, citations, sources, "
-        "quotations or live-search results. Cite only exact [SPEC:source_id] labels present in supplied official "
+        "quotations or live-search results. When official evidence is supplied, cite only exact [SPEC:source_id] labels present in supplied official "
         "evidence; never fabricate URLs or citations. Distinguish verified official records, catalogues, "
         "historical references and general knowledge. If evidence is incomplete, outdated or not relevant to "
         "the exact qualification, subject, year or session, say what is unknown and direct the learner to the "
