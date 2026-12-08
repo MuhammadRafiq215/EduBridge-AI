@@ -50,9 +50,10 @@ def _render_learning_map(result: dict) -> None:
             f'<span class="eb-li-tag">{html.escape(str(item))}</span>' for item in concepts
         )
         primary = "Primary match" if index == 0 else "Related lesson"
+        tag_content = tags or '<span class="eb-li-tag">Concept details not recorded</span>'
         cards.append(
             f'<article class="eb-li-node"><div class="eb-li-meta">{primary} · {category}</div>'
-            f'<h4>{title}</h4><div class="eb-li-tags">{tags or "<span class=\'eb-li-tag\'>Concept details not recorded</span>"}</div></article>'
+            f'<h4>{title}</h4><div class="eb-li-tags">{tag_content}</div></article>'
         )
     st.markdown(
         """
