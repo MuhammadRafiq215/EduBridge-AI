@@ -24077,14 +24077,20 @@
       "questions": [
         "Explain simultaneous equations in simple words.",
         "How does simultaneous equations work?",
-        "Can you give me a simultaneous equations example?"
+        "Can you give me a simultaneous equations example?",
+        "How do I find values that satisfy two linear equations at the same time?",
+        "How can I solve a pair of equations together?",
+        "Find the unknowns in two equations simultaneously."
       ],
       "keywords": [
         "simultaneous equations",
         "simultaneous",
         "equations",
         "core concept",
-        "mathematics"
+        "mathematics",
+        "pair of equations",
+        "solve two equations together",
+        "unknown values"
       ],
       "concepts": [
         "simultaneous equations",
@@ -24852,14 +24858,21 @@
       "questions": [
         "Explain standard deviation in simple words.",
         "How does standard deviation work?",
-        "Can you give me a standard deviation example?"
+        "Can you give me a standard deviation example?",
+        "Which statistic measures dispersion of values around the mean?",
+        "What tells us how spread out observations are around their average?",
+        "Explain standard deviation as a measure of data spread."
       ],
       "keywords": [
         "standard deviation",
         "standard",
         "deviation",
         "core concept",
-        "mathematics"
+        "mathematics",
+        "dispersion",
+        "spread around the mean",
+        "data variability",
+        "average"
       ],
       "concepts": [
         "standard deviation",
@@ -25117,14 +25130,21 @@
       "questions": [
         "Explain projectile motion in simple words.",
         "How does projectile motion work?",
-        "Can you give me a projectile motion example?"
+        "Can you give me a projectile motion example?",
+        "An object is projected horizontally from a ledge; what happens to its horizontal velocity?",
+        "Does a ball launched sideways keep the same horizontal speed?",
+        "Explain horizontal and vertical motion of a projectile."
       ],
       "keywords": [
         "projectile motion",
         "projectile",
         "motion",
         "core concept",
-        "physics"
+        "physics",
+        "horizontal velocity",
+        "horizontal speed",
+        "launched horizontally",
+        "projected from a ledge"
       ],
       "concepts": [
         "projectile motion",
@@ -26421,7 +26441,7 @@
       "related_topics": []
     },
     {
-      "id": "curriculum4-chemistry--e-hatelier-principle-concept",
+      "id": "curriculum4-chemistry-le-chatelier-principle-concept",
       "title": "Le Chatelier Principle: Core concept",
       "category": "chemistry",
       "questions": [
@@ -26448,7 +26468,7 @@
       "related_topics": []
     },
     {
-      "id": "curriculum4-chemistry--e-hatelier-principle-worked",
+      "id": "curriculum4-chemistry-le-chatelier-principle-worked",
       "title": "Le Chatelier Principle: Worked example",
       "category": "chemistry",
       "questions": [
@@ -26475,7 +26495,7 @@
       "related_topics": []
     },
     {
-      "id": "curriculum4-chemistry--e-hatelier-principle-misconception",
+      "id": "curriculum4-chemistry-le-chatelier-principle-misconception",
       "title": "Le Chatelier Principle: Common misconception",
       "category": "chemistry",
       "questions": [
@@ -26502,7 +26522,7 @@
       "related_topics": []
     },
     {
-      "id": "curriculum4-chemistry--e-hatelier-principle-application",
+      "id": "curriculum4-chemistry-le-chatelier-principle-application",
       "title": "Le Chatelier Principle: Real-world application",
       "category": "chemistry",
       "questions": [
@@ -26529,7 +26549,7 @@
       "related_topics": []
     },
     {
-      "id": "curriculum4-chemistry--e-hatelier-principle-practice",
+      "id": "curriculum4-chemistry-le-chatelier-principle-practice",
       "title": "Le Chatelier Principle: Practice question",
       "category": "chemistry",
       "questions": [
@@ -26549,7 +26569,7 @@
         "Le Chatelier principle",
         "chemistry"
       ],
-      "answer": "For N₂+3H₂⇌2NH₃, predict the direction favoured by increasing pressure at constant temperature and explain using gas moles.",
+      "answer": "Using Le Chatelier's principle for the equilibrium N₂+3H₂⇌2NH₃, predict the direction in which the equilibrium position shifts when pressure increases at constant temperature. Explain your reasoning using the number of gas moles on each side.",
       "review_status": "editorial_review_pending",
       "content_scope": "general_education",
       "updated_at": "2026-12-08",
@@ -26822,13 +26842,19 @@
       "questions": [
         "Explain isomerism in simple words.",
         "How does isomerism work?",
-        "Can you give me a isomerism example?"
+        "Can you give me a isomerism example?",
+        "Why can structural isomers have different properties despite having the same molecular formula?",
+        "How can molecules with the same formula have different structures?",
+        "Explain why atom connectivity matters in isomers."
       ],
       "keywords": [
         "isomerism",
-        "isomerism",
         "core concept",
-        "chemistry"
+        "chemistry",
+        "structural isomers",
+        "same molecular formula",
+        "different properties",
+        "atom connectivity"
       ],
       "concepts": [
         "isomerism",
@@ -28772,7 +28798,10 @@
       "questions": [
         "Explain stack and queue in simple words.",
         "How does stack and queue work?",
-        "Can you give me a stack and queue example?"
+        "Can you give me a stack and queue example?",
+        "How does the LIFO rule determine which item is removed next?",
+        "Which item comes off a last-in-first-out structure first?",
+        "Explain the removal order in a stack."
       ],
       "keywords": [
         "stack and queue",
@@ -28780,7 +28809,11 @@
         "and",
         "queue",
         "core concept",
-        "computer_science"
+        "computer_science",
+        "LIFO",
+        "last in first out",
+        "removal order",
+        "top item"
       ],
       "concepts": [
         "stack and queue",
