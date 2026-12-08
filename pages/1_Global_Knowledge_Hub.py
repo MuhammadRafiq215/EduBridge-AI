@@ -10,38 +10,14 @@ st.set_page_config(page_title="Global Knowledge Hub | EduBridge AI", page_icon="
 from src.navigation import render_page_sidebar
 from src.visual_design import apply_visual_identity
 
-st.markdown("""
-<style>
-section[data-testid="stSidebar"] {background:linear-gradient(180deg,#171a35 0%,#242653 100%);border-right:0}
-section[data-testid="stSidebar"] * {color:#f6f7ff}
-section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
-section[data-testid="stSidebar"] [data-testid="stCaptionContainer"] {color:#b9bddb}
-section[data-testid="stSidebar"] hr {border-color:rgba(255,255,255,.16)}
-section[data-testid="stSidebar"] [data-testid="stButton"] button,
-section[data-testid="stSidebar"] [data-testid="stPageLink"] a {
-  border-radius:12px;min-height:42px;font-weight:650
-}
-section[data-testid="stSidebar"] [data-testid="stButton"] button[kind="primary"] {
-  background:linear-gradient(100deg,#6556ed,#168d9a);border:0;color:#fff
-}
-.eb-sidebar-brand {display:flex;align-items:center;gap:12px;margin:8px 0 10px}
-.eb-sidebar-mark {display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#6757f5,#27c9d2);font-size:22px;color:#fff}
-.eb-sidebar-brand strong {display:block;color:#fff;font-size:21px;letter-spacing:-.6px}
-.eb-sidebar-brand span {display:block;color:#bfc4e7;font-size:9px;letter-spacing:1.2px;margin-top:3px}
-.eb-sidebar-section {color:#c7f36b;font-size:10px;font-weight:800;letter-spacing:1.5px;margin:16px 0 8px}
-@media(max-width:700px) {
- .main .block-container {padding:1rem .85rem 2rem}
- .kb-hero,.profile-hero,.catalog-hero {padding:22px 20px;border-radius:20px}
- .kb-hero h1,.profile-hero h1,.catalog-hero h1 {font-size:29px}
-}
-</style>
-""", unsafe_allow_html=True)
 render_page_sidebar("Global Knowledge Hub")
 
 st.markdown("""
 <style>
 .stApp{background:linear-gradient(135deg,#f5f7ff 0%,#f9fbff 55%,#eef8f8 100%)}
-.kb-hero{padding:30px 34px;border-radius:24px;background:linear-gradient(115deg,#171a35,#343477 62%,#087f8c);color:white;margin:8px 0 24px}
+.kb-hero{position:relative;isolation:isolate;overflow:hidden;padding:30px 34px;border-radius:24px;color:white;margin:8px 0 24px;
+background:linear-gradient(105deg,rgba(12,22,48,.96),rgba(25,39,91,.88) 54%,rgba(16,116,128,.62)),url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=2000&q=85") center 46%/cover no-repeat;
+box-shadow:0 24px 58px rgba(18,31,74,.18)}
 .kb-hero h1{color:white!important;font-size:38px;margin:0 0 8px}
 .kb-hero p{color:#e3e9ff;font-size:15px;margin:0;max-width:820px}
 .kb-eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 11px;border:1px solid rgba(210,241,124,.28);border-radius:999px;background:rgba(210,241,124,.1);color:#d8f58e;font-size:10px;font-weight:850;letter-spacing:1.5px}
