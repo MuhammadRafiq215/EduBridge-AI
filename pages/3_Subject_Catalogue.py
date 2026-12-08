@@ -8,6 +8,7 @@ import pandas as pd
 import streamlit as st
 
 from src.knowledge_base import load_registry
+from src.subject_catalogue import matches_subject_family
 
 st.set_page_config(
     page_title="Global Subject Catalogue | EduBridge AI",
@@ -173,7 +174,7 @@ for item in catalogues:
         terms = family_terms.get(group, [])
         subjects = [
             subject for subject in subjects
-            if any(term.casefold() in subject.casefold() for term in terms)
+            if matches_subject_family(subject, terms)
         ]
 
     if query.strip():
