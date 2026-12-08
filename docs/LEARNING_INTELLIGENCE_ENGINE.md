@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The Learning Intelligence Engine connects the reviewed offline lesson library (496 cards and 679 intent examples, dataset v3.0.1) to the Student Navigator, AI Teacher and Guided Practice Studio. It is a retrieval and teaching-orchestration layer, not a newly trained foundation model.
+The Learning Intelligence Engine connects the reviewed offline lesson library (621 cards and 679 intent examples, dataset v3.1.0) to the Student Navigator, AI Teacher and Guided Practice Studio. It is a retrieval and teaching-orchestration layer, not a newly trained foundation model.
 
 ## Retrieval pipeline
 

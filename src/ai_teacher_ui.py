@@ -411,7 +411,7 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
                             f"### {local_result.get('title', 'Learning explanation')}\n\n"
                             f"{local_result.get('answer', '')}\n\n"
                             "_This explanation comes from EduBridge's reviewed local learning library. "
-                            "Live generative tutoring is not connected in this deployment yet._"
+                            "The AI Teacher is currently in offline mode because no supervised generative model has been configured for this deployment._"
                         )
                     elif records and any(term in question.casefold() for term in (
                         "syllabus", "specification", "exam board", "awarding body",
@@ -1028,7 +1028,12 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
     if provider is None:
         if provider_error:
             st.caption(f"Provider configuration needs adult review: {provider_error}")
-        st.caption("Offline learning mode · You can still ask questions from the reviewed local learning library.")
+        st.caption("Offline learning mode · You can still ask questions from the local learning library.")
+        st.info(
+            "Generative AI is not enabled in this deployment yet. A parent or legal guardian must review "
+            "the provider's age, privacy, safety and usage terms, manage any provider account and API secret, "
+            "and approve the setup before hosted generation is enabled. Never paste an API key into chat or commit it to GitHub."
+        )
         st.markdown("### 📚 Trusted study sources")
         st.caption("Reviewed examination and qualification records are shown when your question explicitly asks about exam requirements. General learning questions use the local lesson library.")
     else:
@@ -1146,14 +1151,14 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                                 related_lessons = learning_retrieval.get("lessons", [])[1:4]
                                 related_text = ""
                                 if related_lessons:
-                                    related_text = "\\n\\n**Related lessons to explore**\\n" + "\\n".join(
+                                    related_text = "\n\n**Related lessons to explore**\n" + "\n".join(
                                         f"- {item.get('title', 'Related learning note')}"
                                         for item in related_lessons
                                     )
                                 answer = (
-                                    f"### {local_lesson.get('title', 'Learning explanation')}\\n\\n"
+                                    f"### {local_lesson.get('title', 'Learning explanation')}\n\n"
                                     f"{local_lesson.get('answer', '')}"
-                                    f"{related_text}\\n\\n"
+                                    f"{related_text}\n\n"
                                     "_This is a curated local explanation, not a live generated response. "
                                     "Related lessons are retrieval matches, not a guarantee of full topic coverage._"
                                 )

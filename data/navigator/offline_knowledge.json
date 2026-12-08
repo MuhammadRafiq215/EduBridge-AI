@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "dataset_name": "EduBridge Offline Learning Library",
-  "dataset_version": "3.0.1",
-  "description": "Expanded original learning library with 496 knowledge cards across Mathematics, Physics, Chemistry, Biology, Computer Science and supporting learning categories. The 275 newly added core-subject cards are structured for editorial review and include concept explanations, worked examples, misconceptions, applications and practice prompts. This is general educational support, not a complete curriculum or substitute for official qualification specifications.",
+  "dataset_version": "3.1.0",
+  "description": "Expanded learning library with 621 knowledge cards across Mathematics, Physics, Chemistry, Biology, Computer Science and supporting learning categories. The latest 125 core-subject cards cover 25 additional topics with concept explanations, worked examples, misconceptions, applications and practice prompts. Newly added content is pending editorial review. This is general educational support, not a complete curriculum or substitute for official qualification specifications.",
   "training_examples": [
     [
       "Help me make a realistic study timetable",
@@ -4918,6 +4918,1006 @@
     ],
     [
       "Practice question: sql joins",
+      "computer_science"
+    ],
+    [
+      "Explain complex numbers in simple words",
+      "mathematics"
+    ],
+    [
+      "Core concept: complex numbers",
+      "mathematics"
+    ],
+    [
+      "Explain complex numbers in simple words",
+      "mathematics"
+    ],
+    [
+      "Worked example: complex numbers",
+      "mathematics"
+    ],
+    [
+      "Explain complex numbers in simple words",
+      "mathematics"
+    ],
+    [
+      "Common misconception: complex numbers",
+      "mathematics"
+    ],
+    [
+      "Explain complex numbers in simple words",
+      "mathematics"
+    ],
+    [
+      "Real-world application: complex numbers",
+      "mathematics"
+    ],
+    [
+      "Explain complex numbers in simple words",
+      "mathematics"
+    ],
+    [
+      "Practice question: complex numbers",
+      "mathematics"
+    ],
+    [
+      "Explain matrices in simple words",
+      "mathematics"
+    ],
+    [
+      "Core concept: matrices",
+      "mathematics"
+    ],
+    [
+      "Explain matrices in simple words",
+      "mathematics"
+    ],
+    [
+      "Worked example: matrices",
+      "mathematics"
+    ],
+    [
+      "Explain matrices in simple words",
+      "mathematics"
+    ],
+    [
+      "Common misconception: matrices",
+      "mathematics"
+    ],
+    [
+      "Explain matrices in simple words",
+      "mathematics"
+    ],
+    [
+      "Real-world application: matrices",
+      "mathematics"
+    ],
+    [
+      "Explain matrices in simple words",
+      "mathematics"
+    ],
+    [
+      "Practice question: matrices",
+      "mathematics"
+    ],
+    [
+      "Explain binomial expansion in simple words",
+      "mathematics"
+    ],
+    [
+      "Core concept: binomial expansion",
+      "mathematics"
+    ],
+    [
+      "Explain binomial expansion in simple words",
+      "mathematics"
+    ],
+    [
+      "Worked example: binomial expansion",
+      "mathematics"
+    ],
+    [
+      "Explain binomial expansion in simple words",
+      "mathematics"
+    ],
+    [
+      "Common misconception: binomial expansion",
+      "mathematics"
+    ],
+    [
+      "Explain binomial expansion in simple words",
+      "mathematics"
+    ],
+    [
+      "Real-world application: binomial expansion",
+      "mathematics"
+    ],
+    [
+      "Explain binomial expansion in simple words",
+      "mathematics"
+    ],
+    [
+      "Practice question: binomial expansion",
+      "mathematics"
+    ],
+    [
+      "Explain graph transformations in simple words",
+      "mathematics"
+    ],
+    [
+      "Core concept: graph transformations",
+      "mathematics"
+    ],
+    [
+      "Explain graph transformations in simple words",
+      "mathematics"
+    ],
+    [
+      "Worked example: graph transformations",
+      "mathematics"
+    ],
+    [
+      "Explain graph transformations in simple words",
+      "mathematics"
+    ],
+    [
+      "Common misconception: graph transformations",
+      "mathematics"
+    ],
+    [
+      "Explain graph transformations in simple words",
+      "mathematics"
+    ],
+    [
+      "Real-world application: graph transformations",
+      "mathematics"
+    ],
+    [
+      "Explain graph transformations in simple words",
+      "mathematics"
+    ],
+    [
+      "Practice question: graph transformations",
+      "mathematics"
+    ],
+    [
+      "Explain normal distribution in simple words",
+      "mathematics"
+    ],
+    [
+      "Core concept: normal distribution",
+      "mathematics"
+    ],
+    [
+      "Explain normal distribution in simple words",
+      "mathematics"
+    ],
+    [
+      "Worked example: normal distribution",
+      "mathematics"
+    ],
+    [
+      "Explain normal distribution in simple words",
+      "mathematics"
+    ],
+    [
+      "Common misconception: normal distribution",
+      "mathematics"
+    ],
+    [
+      "Explain normal distribution in simple words",
+      "mathematics"
+    ],
+    [
+      "Real-world application: normal distribution",
+      "mathematics"
+    ],
+    [
+      "Explain normal distribution in simple words",
+      "mathematics"
+    ],
+    [
+      "Practice question: normal distribution",
+      "mathematics"
+    ],
+    [
+      "Explain density in simple words",
+      "physics"
+    ],
+    [
+      "Core concept: density",
+      "physics"
+    ],
+    [
+      "Explain density in simple words",
+      "physics"
+    ],
+    [
+      "Worked example: density",
+      "physics"
+    ],
+    [
+      "Explain density in simple words",
+      "physics"
+    ],
+    [
+      "Common misconception: density",
+      "physics"
+    ],
+    [
+      "Explain density in simple words",
+      "physics"
+    ],
+    [
+      "Real-world application: density",
+      "physics"
+    ],
+    [
+      "Explain density in simple words",
+      "physics"
+    ],
+    [
+      "Practice question: density",
+      "physics"
+    ],
+    [
+      "Explain pressure in simple words",
+      "physics"
+    ],
+    [
+      "Core concept: pressure",
+      "physics"
+    ],
+    [
+      "Explain pressure in simple words",
+      "physics"
+    ],
+    [
+      "Worked example: pressure",
+      "physics"
+    ],
+    [
+      "Explain pressure in simple words",
+      "physics"
+    ],
+    [
+      "Common misconception: pressure",
+      "physics"
+    ],
+    [
+      "Explain pressure in simple words",
+      "physics"
+    ],
+    [
+      "Real-world application: pressure",
+      "physics"
+    ],
+    [
+      "Explain pressure in simple words",
+      "physics"
+    ],
+    [
+      "Practice question: pressure",
+      "physics"
+    ],
+    [
+      "Explain moments and torque in simple words",
+      "physics"
+    ],
+    [
+      "Core concept: moments and torque",
+      "physics"
+    ],
+    [
+      "Explain moments and torque in simple words",
+      "physics"
+    ],
+    [
+      "Worked example: moments and torque",
+      "physics"
+    ],
+    [
+      "Explain moments and torque in simple words",
+      "physics"
+    ],
+    [
+      "Common misconception: moments and torque",
+      "physics"
+    ],
+    [
+      "Explain moments and torque in simple words",
+      "physics"
+    ],
+    [
+      "Real-world application: moments and torque",
+      "physics"
+    ],
+    [
+      "Explain moments and torque in simple words",
+      "physics"
+    ],
+    [
+      "Practice question: moments and torque",
+      "physics"
+    ],
+    [
+      "Explain equilibrium in simple words",
+      "physics"
+    ],
+    [
+      "Core concept: equilibrium",
+      "physics"
+    ],
+    [
+      "Explain equilibrium in simple words",
+      "physics"
+    ],
+    [
+      "Worked example: equilibrium",
+      "physics"
+    ],
+    [
+      "Explain equilibrium in simple words",
+      "physics"
+    ],
+    [
+      "Common misconception: equilibrium",
+      "physics"
+    ],
+    [
+      "Explain equilibrium in simple words",
+      "physics"
+    ],
+    [
+      "Real-world application: equilibrium",
+      "physics"
+    ],
+    [
+      "Explain equilibrium in simple words",
+      "physics"
+    ],
+    [
+      "Practice question: equilibrium",
+      "physics"
+    ],
+    [
+      "Explain gravitational fields in simple words",
+      "physics"
+    ],
+    [
+      "Core concept: gravitational fields",
+      "physics"
+    ],
+    [
+      "Explain gravitational fields in simple words",
+      "physics"
+    ],
+    [
+      "Worked example: gravitational fields",
+      "physics"
+    ],
+    [
+      "Explain gravitational fields in simple words",
+      "physics"
+    ],
+    [
+      "Common misconception: gravitational fields",
+      "physics"
+    ],
+    [
+      "Explain gravitational fields in simple words",
+      "physics"
+    ],
+    [
+      "Real-world application: gravitational fields",
+      "physics"
+    ],
+    [
+      "Explain gravitational fields in simple words",
+      "physics"
+    ],
+    [
+      "Practice question: gravitational fields",
+      "physics"
+    ],
+    [
+      "Explain stoichiometry in simple words",
+      "chemistry"
+    ],
+    [
+      "Core concept: stoichiometry",
+      "chemistry"
+    ],
+    [
+      "Explain stoichiometry in simple words",
+      "chemistry"
+    ],
+    [
+      "Worked example: stoichiometry",
+      "chemistry"
+    ],
+    [
+      "Explain stoichiometry in simple words",
+      "chemistry"
+    ],
+    [
+      "Common misconception: stoichiometry",
+      "chemistry"
+    ],
+    [
+      "Explain stoichiometry in simple words",
+      "chemistry"
+    ],
+    [
+      "Real-world application: stoichiometry",
+      "chemistry"
+    ],
+    [
+      "Explain stoichiometry in simple words",
+      "chemistry"
+    ],
+    [
+      "Practice question: stoichiometry",
+      "chemistry"
+    ],
+    [
+      "Explain gas laws in simple words",
+      "chemistry"
+    ],
+    [
+      "Core concept: gas laws",
+      "chemistry"
+    ],
+    [
+      "Explain gas laws in simple words",
+      "chemistry"
+    ],
+    [
+      "Worked example: gas laws",
+      "chemistry"
+    ],
+    [
+      "Explain gas laws in simple words",
+      "chemistry"
+    ],
+    [
+      "Common misconception: gas laws",
+      "chemistry"
+    ],
+    [
+      "Explain gas laws in simple words",
+      "chemistry"
+    ],
+    [
+      "Real-world application: gas laws",
+      "chemistry"
+    ],
+    [
+      "Explain gas laws in simple words",
+      "chemistry"
+    ],
+    [
+      "Practice question: gas laws",
+      "chemistry"
+    ],
+    [
+      "Explain enthalpy changes in simple words",
+      "chemistry"
+    ],
+    [
+      "Core concept: enthalpy changes",
+      "chemistry"
+    ],
+    [
+      "Explain enthalpy changes in simple words",
+      "chemistry"
+    ],
+    [
+      "Worked example: enthalpy changes",
+      "chemistry"
+    ],
+    [
+      "Explain enthalpy changes in simple words",
+      "chemistry"
+    ],
+    [
+      "Common misconception: enthalpy changes",
+      "chemistry"
+    ],
+    [
+      "Explain enthalpy changes in simple words",
+      "chemistry"
+    ],
+    [
+      "Real-world application: enthalpy changes",
+      "chemistry"
+    ],
+    [
+      "Explain enthalpy changes in simple words",
+      "chemistry"
+    ],
+    [
+      "Practice question: enthalpy changes",
+      "chemistry"
+    ],
+    [
+      "Explain collision theory and reaction rate in simple words",
+      "chemistry"
+    ],
+    [
+      "Core concept: collision theory and reaction rate",
+      "chemistry"
+    ],
+    [
+      "Explain collision theory and reaction rate in simple words",
+      "chemistry"
+    ],
+    [
+      "Worked example: collision theory and reaction rate",
+      "chemistry"
+    ],
+    [
+      "Explain collision theory and reaction rate in simple words",
+      "chemistry"
+    ],
+    [
+      "Common misconception: collision theory and reaction rate",
+      "chemistry"
+    ],
+    [
+      "Explain collision theory and reaction rate in simple words",
+      "chemistry"
+    ],
+    [
+      "Real-world application: collision theory and reaction rate",
+      "chemistry"
+    ],
+    [
+      "Explain collision theory and reaction rate in simple words",
+      "chemistry"
+    ],
+    [
+      "Practice question: collision theory and reaction rate",
+      "chemistry"
+    ],
+    [
+      "Explain equilibrium constant kc in simple words",
+      "chemistry"
+    ],
+    [
+      "Core concept: equilibrium constant kc",
+      "chemistry"
+    ],
+    [
+      "Explain equilibrium constant kc in simple words",
+      "chemistry"
+    ],
+    [
+      "Worked example: equilibrium constant kc",
+      "chemistry"
+    ],
+    [
+      "Explain equilibrium constant kc in simple words",
+      "chemistry"
+    ],
+    [
+      "Common misconception: equilibrium constant kc",
+      "chemistry"
+    ],
+    [
+      "Explain equilibrium constant kc in simple words",
+      "chemistry"
+    ],
+    [
+      "Real-world application: equilibrium constant kc",
+      "chemistry"
+    ],
+    [
+      "Explain equilibrium constant kc in simple words",
+      "chemistry"
+    ],
+    [
+      "Practice question: equilibrium constant kc",
+      "chemistry"
+    ],
+    [
+      "Explain microscopy and magnification in simple words",
+      "biology"
+    ],
+    [
+      "Core concept: microscopy and magnification",
+      "biology"
+    ],
+    [
+      "Explain microscopy and magnification in simple words",
+      "biology"
+    ],
+    [
+      "Worked example: microscopy and magnification",
+      "biology"
+    ],
+    [
+      "Explain microscopy and magnification in simple words",
+      "biology"
+    ],
+    [
+      "Common misconception: microscopy and magnification",
+      "biology"
+    ],
+    [
+      "Explain microscopy and magnification in simple words",
+      "biology"
+    ],
+    [
+      "Real-world application: microscopy and magnification",
+      "biology"
+    ],
+    [
+      "Explain microscopy and magnification in simple words",
+      "biology"
+    ],
+    [
+      "Practice question: microscopy and magnification",
+      "biology"
+    ],
+    [
+      "Explain biological molecules in simple words",
+      "biology"
+    ],
+    [
+      "Core concept: biological molecules",
+      "biology"
+    ],
+    [
+      "Explain biological molecules in simple words",
+      "biology"
+    ],
+    [
+      "Worked example: biological molecules",
+      "biology"
+    ],
+    [
+      "Explain biological molecules in simple words",
+      "biology"
+    ],
+    [
+      "Common misconception: biological molecules",
+      "biology"
+    ],
+    [
+      "Explain biological molecules in simple words",
+      "biology"
+    ],
+    [
+      "Real-world application: biological molecules",
+      "biology"
+    ],
+    [
+      "Explain biological molecules in simple words",
+      "biology"
+    ],
+    [
+      "Practice question: biological molecules",
+      "biology"
+    ],
+    [
+      "Explain protein synthesis in simple words",
+      "biology"
+    ],
+    [
+      "Core concept: protein synthesis",
+      "biology"
+    ],
+    [
+      "Explain protein synthesis in simple words",
+      "biology"
+    ],
+    [
+      "Worked example: protein synthesis",
+      "biology"
+    ],
+    [
+      "Explain protein synthesis in simple words",
+      "biology"
+    ],
+    [
+      "Common misconception: protein synthesis",
+      "biology"
+    ],
+    [
+      "Explain protein synthesis in simple words",
+      "biology"
+    ],
+    [
+      "Real-world application: protein synthesis",
+      "biology"
+    ],
+    [
+      "Explain protein synthesis in simple words",
+      "biology"
+    ],
+    [
+      "Practice question: protein synthesis",
+      "biology"
+    ],
+    [
+      "Explain immune response in simple words",
+      "biology"
+    ],
+    [
+      "Core concept: immune response",
+      "biology"
+    ],
+    [
+      "Explain immune response in simple words",
+      "biology"
+    ],
+    [
+      "Worked example: immune response",
+      "biology"
+    ],
+    [
+      "Explain immune response in simple words",
+      "biology"
+    ],
+    [
+      "Common misconception: immune response",
+      "biology"
+    ],
+    [
+      "Explain immune response in simple words",
+      "biology"
+    ],
+    [
+      "Real-world application: immune response",
+      "biology"
+    ],
+    [
+      "Explain immune response in simple words",
+      "biology"
+    ],
+    [
+      "Practice question: immune response",
+      "biology"
+    ],
+    [
+      "Explain ecosystems and energy flow in simple words",
+      "biology"
+    ],
+    [
+      "Core concept: ecosystems and energy flow",
+      "biology"
+    ],
+    [
+      "Explain ecosystems and energy flow in simple words",
+      "biology"
+    ],
+    [
+      "Worked example: ecosystems and energy flow",
+      "biology"
+    ],
+    [
+      "Explain ecosystems and energy flow in simple words",
+      "biology"
+    ],
+    [
+      "Common misconception: ecosystems and energy flow",
+      "biology"
+    ],
+    [
+      "Explain ecosystems and energy flow in simple words",
+      "biology"
+    ],
+    [
+      "Real-world application: ecosystems and energy flow",
+      "biology"
+    ],
+    [
+      "Explain ecosystems and energy flow in simple words",
+      "biology"
+    ],
+    [
+      "Practice question: ecosystems and energy flow",
+      "biology"
+    ],
+    [
+      "Explain variables and data types in simple words",
+      "computer_science"
+    ],
+    [
+      "Core concept: variables and data types",
+      "computer_science"
+    ],
+    [
+      "Explain variables and data types in simple words",
+      "computer_science"
+    ],
+    [
+      "Worked example: variables and data types",
+      "computer_science"
+    ],
+    [
+      "Explain variables and data types in simple words",
+      "computer_science"
+    ],
+    [
+      "Common misconception: variables and data types",
+      "computer_science"
+    ],
+    [
+      "Explain variables and data types in simple words",
+      "computer_science"
+    ],
+    [
+      "Real-world application: variables and data types",
+      "computer_science"
+    ],
+    [
+      "Explain variables and data types in simple words",
+      "computer_science"
+    ],
+    [
+      "Practice question: variables and data types",
+      "computer_science"
+    ],
+    [
+      "Explain conditional statements in simple words",
+      "computer_science"
+    ],
+    [
+      "Core concept: conditional statements",
+      "computer_science"
+    ],
+    [
+      "Explain conditional statements in simple words",
+      "computer_science"
+    ],
+    [
+      "Worked example: conditional statements",
+      "computer_science"
+    ],
+    [
+      "Explain conditional statements in simple words",
+      "computer_science"
+    ],
+    [
+      "Common misconception: conditional statements",
+      "computer_science"
+    ],
+    [
+      "Explain conditional statements in simple words",
+      "computer_science"
+    ],
+    [
+      "Real-world application: conditional statements",
+      "computer_science"
+    ],
+    [
+      "Explain conditional statements in simple words",
+      "computer_science"
+    ],
+    [
+      "Practice question: conditional statements",
+      "computer_science"
+    ],
+    [
+      "Explain loops and iteration in simple words",
+      "computer_science"
+    ],
+    [
+      "Core concept: loops and iteration",
+      "computer_science"
+    ],
+    [
+      "Explain loops and iteration in simple words",
+      "computer_science"
+    ],
+    [
+      "Worked example: loops and iteration",
+      "computer_science"
+    ],
+    [
+      "Explain loops and iteration in simple words",
+      "computer_science"
+    ],
+    [
+      "Common misconception: loops and iteration",
+      "computer_science"
+    ],
+    [
+      "Explain loops and iteration in simple words",
+      "computer_science"
+    ],
+    [
+      "Real-world application: loops and iteration",
+      "computer_science"
+    ],
+    [
+      "Explain loops and iteration in simple words",
+      "computer_science"
+    ],
+    [
+      "Practice question: loops and iteration",
+      "computer_science"
+    ],
+    [
+      "Explain functions and parameters in simple words",
+      "computer_science"
+    ],
+    [
+      "Core concept: functions and parameters",
+      "computer_science"
+    ],
+    [
+      "Explain functions and parameters in simple words",
+      "computer_science"
+    ],
+    [
+      "Worked example: functions and parameters",
+      "computer_science"
+    ],
+    [
+      "Explain functions and parameters in simple words",
+      "computer_science"
+    ],
+    [
+      "Common misconception: functions and parameters",
+      "computer_science"
+    ],
+    [
+      "Explain functions and parameters in simple words",
+      "computer_science"
+    ],
+    [
+      "Real-world application: functions and parameters",
+      "computer_science"
+    ],
+    [
+      "Explain functions and parameters in simple words",
+      "computer_science"
+    ],
+    [
+      "Practice question: functions and parameters",
+      "computer_science"
+    ],
+    [
+      "Explain network protocols in simple words",
+      "computer_science"
+    ],
+    [
+      "Core concept: network protocols",
+      "computer_science"
+    ],
+    [
+      "Explain network protocols in simple words",
+      "computer_science"
+    ],
+    [
+      "Worked example: network protocols",
+      "computer_science"
+    ],
+    [
+      "Explain network protocols in simple words",
+      "computer_science"
+    ],
+    [
+      "Common misconception: network protocols",
+      "computer_science"
+    ],
+    [
+      "Explain network protocols in simple words",
+      "computer_science"
+    ],
+    [
+      "Real-world application: network protocols",
+      "computer_science"
+    ],
+    [
+      "Explain network protocols in simple words",
+      "computer_science"
+    ],
+    [
+      "Practice question: network protocols",
       "computer_science"
     ]
   ],
@@ -16679,6 +17679,3291 @@
         "computer_science"
       ],
       "answer": "Check your understanding of sql joins: Which join keeps all left-table rows and matching right rows? Identify the principle, work through the reasoning, and check units, signs, definitions or assumptions.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-complex-numbers-concept",
+      "title": "Complex numbers: Core concept",
+      "category": "mathematics",
+      "questions": [
+        "Explain complex numbers.",
+        "Help me understand complex numbers.",
+        "Core concept for complex numbers."
+      ],
+      "keywords": [
+        "complex numbers",
+        "complex",
+        "numbers",
+        "core concept",
+        "mathematics"
+      ],
+      "concepts": [
+        "complex numbers",
+        "mathematics"
+      ],
+      "answer": "Complex numbers: A complex number is written a+bi, where a is real, b is real and i²=−1. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-complex-numbers-worked",
+      "title": "Complex numbers: Worked example",
+      "category": "mathematics",
+      "questions": [
+        "Explain complex numbers.",
+        "Help me understand complex numbers.",
+        "Worked example for complex numbers."
+      ],
+      "keywords": [
+        "complex numbers",
+        "complex",
+        "numbers",
+        "worked example",
+        "mathematics"
+      ],
+      "concepts": [
+        "complex numbers",
+        "mathematics"
+      ],
+      "answer": "Complex numbers worked example: (3+2i)+(1−5i)=4−3i by adding real and imaginary parts separately. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-complex-numbers-misconception",
+      "title": "Complex numbers: Common misconception",
+      "category": "mathematics",
+      "questions": [
+        "Explain complex numbers.",
+        "Help me understand complex numbers.",
+        "Common misconception for complex numbers."
+      ],
+      "keywords": [
+        "complex numbers",
+        "complex",
+        "numbers",
+        "common misconception",
+        "mathematics"
+      ],
+      "concepts": [
+        "complex numbers",
+        "mathematics"
+      ],
+      "answer": "A common misconception about complex numbers: The imaginary unit i has square −1, not +1. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-complex-numbers-application",
+      "title": "Complex numbers: Real-world application",
+      "category": "mathematics",
+      "questions": [
+        "Explain complex numbers.",
+        "Help me understand complex numbers.",
+        "Real-world application for complex numbers."
+      ],
+      "keywords": [
+        "complex numbers",
+        "complex",
+        "numbers",
+        "real-world application",
+        "mathematics"
+      ],
+      "concepts": [
+        "complex numbers",
+        "mathematics"
+      ],
+      "answer": "Complex numbers in context: Complex numbers are useful in algebra, signal analysis and electrical engineering. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-complex-numbers-practice",
+      "title": "Complex numbers: Practice question",
+      "category": "mathematics",
+      "questions": [
+        "Explain complex numbers.",
+        "Help me understand complex numbers.",
+        "Practice question for complex numbers."
+      ],
+      "keywords": [
+        "complex numbers",
+        "complex",
+        "numbers",
+        "practice question",
+        "mathematics"
+      ],
+      "concepts": [
+        "complex numbers",
+        "mathematics"
+      ],
+      "answer": "Check your understanding of complex numbers: Simplify (2+3i)+(4−i). State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-matrices-concept",
+      "title": "Matrices: Core concept",
+      "category": "mathematics",
+      "questions": [
+        "Explain matrices.",
+        "Help me understand matrices.",
+        "Core concept for matrices."
+      ],
+      "keywords": [
+        "matrices",
+        "matrices",
+        "core concept",
+        "mathematics"
+      ],
+      "concepts": [
+        "matrices",
+        "mathematics"
+      ],
+      "answer": "Matrices: A matrix is a rectangular array of values arranged in rows and columns. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-matrices-worked",
+      "title": "Matrices: Worked example",
+      "category": "mathematics",
+      "questions": [
+        "Explain matrices.",
+        "Help me understand matrices.",
+        "Worked example for matrices."
+      ],
+      "keywords": [
+        "matrices",
+        "matrices",
+        "worked example",
+        "mathematics"
+      ],
+      "concepts": [
+        "matrices",
+        "mathematics"
+      ],
+      "answer": "Matrices worked example: In [[1,2],[3,4]], the entry in row 2, column 1 is 3. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-matrices-misconception",
+      "title": "Matrices: Common misconception",
+      "category": "mathematics",
+      "questions": [
+        "Explain matrices.",
+        "Help me understand matrices.",
+        "Common misconception for matrices."
+      ],
+      "keywords": [
+        "matrices",
+        "matrices",
+        "common misconception",
+        "mathematics"
+      ],
+      "concepts": [
+        "matrices",
+        "mathematics"
+      ],
+      "answer": "A common misconception about matrices: Matrix addition requires equal dimensions; matrix multiplication follows a row-by-column rule. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-matrices-application",
+      "title": "Matrices: Real-world application",
+      "category": "mathematics",
+      "questions": [
+        "Explain matrices.",
+        "Help me understand matrices.",
+        "Real-world application for matrices."
+      ],
+      "keywords": [
+        "matrices",
+        "matrices",
+        "real-world application",
+        "mathematics"
+      ],
+      "concepts": [
+        "matrices",
+        "mathematics"
+      ],
+      "answer": "Matrices in context: Matrices represent transformations, data and systems of linear equations. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-matrices-practice",
+      "title": "Matrices: Practice question",
+      "category": "mathematics",
+      "questions": [
+        "Explain matrices.",
+        "Help me understand matrices.",
+        "Practice question for matrices."
+      ],
+      "keywords": [
+        "matrices",
+        "matrices",
+        "practice question",
+        "mathematics"
+      ],
+      "concepts": [
+        "matrices",
+        "mathematics"
+      ],
+      "answer": "Check your understanding of matrices: What are the dimensions of a matrix with 3 rows and 2 columns? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-binomial-expansion-concept",
+      "title": "Binomial expansion: Core concept",
+      "category": "mathematics",
+      "questions": [
+        "Explain binomial expansion.",
+        "Help me understand binomial expansion.",
+        "Core concept for binomial expansion."
+      ],
+      "keywords": [
+        "binomial expansion",
+        "binomial",
+        "expansion",
+        "core concept",
+        "mathematics"
+      ],
+      "concepts": [
+        "binomial expansion",
+        "mathematics"
+      ],
+      "answer": "Binomial expansion: The binomial theorem expands a power of a sum using coefficients and powers of each term. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-binomial-expansion-worked",
+      "title": "Binomial expansion: Worked example",
+      "category": "mathematics",
+      "questions": [
+        "Explain binomial expansion.",
+        "Help me understand binomial expansion.",
+        "Worked example for binomial expansion."
+      ],
+      "keywords": [
+        "binomial expansion",
+        "binomial",
+        "expansion",
+        "worked example",
+        "mathematics"
+      ],
+      "concepts": [
+        "binomial expansion",
+        "mathematics"
+      ],
+      "answer": "Binomial expansion worked example: (x+2)²=x²+4x+4. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-binomial-expansion-misconception",
+      "title": "Binomial expansion: Common misconception",
+      "category": "mathematics",
+      "questions": [
+        "Explain binomial expansion.",
+        "Help me understand binomial expansion.",
+        "Common misconception for binomial expansion."
+      ],
+      "keywords": [
+        "binomial expansion",
+        "binomial",
+        "expansion",
+        "common misconception",
+        "mathematics"
+      ],
+      "concepts": [
+        "binomial expansion",
+        "mathematics"
+      ],
+      "answer": "A common misconception about binomial expansion: Squaring each term separately misses the cross term. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-binomial-expansion-application",
+      "title": "Binomial expansion: Real-world application",
+      "category": "mathematics",
+      "questions": [
+        "Explain binomial expansion.",
+        "Help me understand binomial expansion.",
+        "Real-world application for binomial expansion."
+      ],
+      "keywords": [
+        "binomial expansion",
+        "binomial",
+        "expansion",
+        "real-world application",
+        "mathematics"
+      ],
+      "concepts": [
+        "binomial expansion",
+        "mathematics"
+      ],
+      "answer": "Binomial expansion in context: Expansion is used in algebra, approximations and probability. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-binomial-expansion-practice",
+      "title": "Binomial expansion: Practice question",
+      "category": "mathematics",
+      "questions": [
+        "Explain binomial expansion.",
+        "Help me understand binomial expansion.",
+        "Practice question for binomial expansion."
+      ],
+      "keywords": [
+        "binomial expansion",
+        "binomial",
+        "expansion",
+        "practice question",
+        "mathematics"
+      ],
+      "concepts": [
+        "binomial expansion",
+        "mathematics"
+      ],
+      "answer": "Check your understanding of binomial expansion: Expand (x+3)². State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-graph-transformations-concept",
+      "title": "Graph transformations: Core concept",
+      "category": "mathematics",
+      "questions": [
+        "Explain graph transformations.",
+        "Help me understand graph transformations.",
+        "Core concept for graph transformations."
+      ],
+      "keywords": [
+        "graph transformations",
+        "graph",
+        "transformations",
+        "core concept",
+        "mathematics"
+      ],
+      "concepts": [
+        "graph transformations",
+        "mathematics"
+      ],
+      "answer": "Graph transformations: Graph transformations shift, stretch, compress or reflect a graph when its equation changes. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-graph-transformations-worked",
+      "title": "Graph transformations: Worked example",
+      "category": "mathematics",
+      "questions": [
+        "Explain graph transformations.",
+        "Help me understand graph transformations.",
+        "Worked example for graph transformations."
+      ],
+      "keywords": [
+        "graph transformations",
+        "graph",
+        "transformations",
+        "worked example",
+        "mathematics"
+      ],
+      "concepts": [
+        "graph transformations",
+        "mathematics"
+      ],
+      "answer": "Graph transformations worked example: y=f(x)+3 shifts y=f(x) upwards by 3 units. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-graph-transformations-misconception",
+      "title": "Graph transformations: Common misconception",
+      "category": "mathematics",
+      "questions": [
+        "Explain graph transformations.",
+        "Help me understand graph transformations.",
+        "Common misconception for graph transformations."
+      ],
+      "keywords": [
+        "graph transformations",
+        "graph",
+        "transformations",
+        "common misconception",
+        "mathematics"
+      ],
+      "concepts": [
+        "graph transformations",
+        "mathematics"
+      ],
+      "answer": "A common misconception about graph transformations: Changes inside f(x) affect horizontal behaviour and can appear reversed. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-graph-transformations-application",
+      "title": "Graph transformations: Real-world application",
+      "category": "mathematics",
+      "questions": [
+        "Explain graph transformations.",
+        "Help me understand graph transformations.",
+        "Real-world application for graph transformations."
+      ],
+      "keywords": [
+        "graph transformations",
+        "graph",
+        "transformations",
+        "real-world application",
+        "mathematics"
+      ],
+      "concepts": [
+        "graph transformations",
+        "mathematics"
+      ],
+      "answer": "Graph transformations in context: Transformations help sketch functions efficiently. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-graph-transformations-practice",
+      "title": "Graph transformations: Practice question",
+      "category": "mathematics",
+      "questions": [
+        "Explain graph transformations.",
+        "Help me understand graph transformations.",
+        "Practice question for graph transformations."
+      ],
+      "keywords": [
+        "graph transformations",
+        "graph",
+        "transformations",
+        "practice question",
+        "mathematics"
+      ],
+      "concepts": [
+        "graph transformations",
+        "mathematics"
+      ],
+      "answer": "Check your understanding of graph transformations: What does y=f(x−2) do to the graph? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-normal-distribution-concept",
+      "title": "Normal distribution: Core concept",
+      "category": "mathematics",
+      "questions": [
+        "Explain normal distribution.",
+        "Help me understand normal distribution.",
+        "Core concept for normal distribution."
+      ],
+      "keywords": [
+        "normal distribution",
+        "normal",
+        "distribution",
+        "core concept",
+        "mathematics"
+      ],
+      "concepts": [
+        "normal distribution",
+        "mathematics"
+      ],
+      "answer": "Normal distribution: A normal distribution is a symmetric bell-shaped probability model described by its mean and standard deviation. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-normal-distribution-worked",
+      "title": "Normal distribution: Worked example",
+      "category": "mathematics",
+      "questions": [
+        "Explain normal distribution.",
+        "Help me understand normal distribution.",
+        "Worked example for normal distribution."
+      ],
+      "keywords": [
+        "normal distribution",
+        "normal",
+        "distribution",
+        "worked example",
+        "mathematics"
+      ],
+      "concepts": [
+        "normal distribution",
+        "mathematics"
+      ],
+      "answer": "Normal distribution worked example: In a normal model, the mean lies at the centre of symmetry. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-normal-distribution-misconception",
+      "title": "Normal distribution: Common misconception",
+      "category": "mathematics",
+      "questions": [
+        "Explain normal distribution.",
+        "Help me understand normal distribution.",
+        "Common misconception for normal distribution."
+      ],
+      "keywords": [
+        "normal distribution",
+        "normal",
+        "distribution",
+        "common misconception",
+        "mathematics"
+      ],
+      "concepts": [
+        "normal distribution",
+        "mathematics"
+      ],
+      "answer": "A common misconception about normal distribution: Standard deviation describes spread; it is not the same as standard error. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-normal-distribution-application",
+      "title": "Normal distribution: Real-world application",
+      "category": "mathematics",
+      "questions": [
+        "Explain normal distribution.",
+        "Help me understand normal distribution.",
+        "Real-world application for normal distribution."
+      ],
+      "keywords": [
+        "normal distribution",
+        "normal",
+        "distribution",
+        "real-world application",
+        "mathematics"
+      ],
+      "concepts": [
+        "normal distribution",
+        "mathematics"
+      ],
+      "answer": "Normal distribution in context: Normal models are used for measurement and natural variation. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-mathematics-normal-distribution-practice",
+      "title": "Normal distribution: Practice question",
+      "category": "mathematics",
+      "questions": [
+        "Explain normal distribution.",
+        "Help me understand normal distribution.",
+        "Practice question for normal distribution."
+      ],
+      "keywords": [
+        "normal distribution",
+        "normal",
+        "distribution",
+        "practice question",
+        "mathematics"
+      ],
+      "concepts": [
+        "normal distribution",
+        "mathematics"
+      ],
+      "answer": "Check your understanding of normal distribution: What does the mean represent in a normal distribution? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-density-concept",
+      "title": "Density: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain density.",
+        "Help me understand density.",
+        "Core concept for density."
+      ],
+      "keywords": [
+        "density",
+        "density",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "density",
+        "physics"
+      ],
+      "answer": "Density: Density is mass per unit volume: ρ=m/V. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-density-worked",
+      "title": "Density: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain density.",
+        "Help me understand density.",
+        "Worked example for density."
+      ],
+      "keywords": [
+        "density",
+        "density",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "density",
+        "physics"
+      ],
+      "answer": "Density worked example: A 200 g sample occupying 50 cm³ has density 4 g/cm³. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-density-misconception",
+      "title": "Density: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain density.",
+        "Help me understand density.",
+        "Common misconception for density."
+      ],
+      "keywords": [
+        "density",
+        "density",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "density",
+        "physics"
+      ],
+      "answer": "A common misconception about density: Density uses mass, not weight. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-density-application",
+      "title": "Density: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain density.",
+        "Help me understand density.",
+        "Real-world application for density."
+      ],
+      "keywords": [
+        "density",
+        "density",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "density",
+        "physics"
+      ],
+      "answer": "Density in context: Density helps compare materials and predict floating behaviour. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-density-practice",
+      "title": "Density: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain density.",
+        "Help me understand density.",
+        "Practice question for density."
+      ],
+      "keywords": [
+        "density",
+        "density",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "density",
+        "physics"
+      ],
+      "answer": "Check your understanding of density: Find density for 3 kg occupying 0.002 m³. State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-pressure-concept",
+      "title": "Pressure: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain pressure.",
+        "Help me understand pressure.",
+        "Core concept for pressure."
+      ],
+      "keywords": [
+        "pressure",
+        "pressure",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "pressure",
+        "physics"
+      ],
+      "answer": "Pressure: Pressure is force per unit area acting normal to a surface: p=F/A. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-pressure-worked",
+      "title": "Pressure: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain pressure.",
+        "Help me understand pressure.",
+        "Worked example for pressure."
+      ],
+      "keywords": [
+        "pressure",
+        "pressure",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "pressure",
+        "physics"
+      ],
+      "answer": "Pressure worked example: A 100 N force over 2 m² produces 50 Pa. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-pressure-misconception",
+      "title": "Pressure: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain pressure.",
+        "Help me understand pressure.",
+        "Common misconception for pressure."
+      ],
+      "keywords": [
+        "pressure",
+        "pressure",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "pressure",
+        "physics"
+      ],
+      "answer": "A common misconception about pressure: The same force produces greater pressure over a smaller area. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-pressure-application",
+      "title": "Pressure: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain pressure.",
+        "Help me understand pressure.",
+        "Real-world application for pressure."
+      ],
+      "keywords": [
+        "pressure",
+        "pressure",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "pressure",
+        "physics"
+      ],
+      "answer": "Pressure in context: Pressure explains contact effects and fluid behaviour. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-pressure-practice",
+      "title": "Pressure: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain pressure.",
+        "Help me understand pressure.",
+        "Practice question for pressure."
+      ],
+      "keywords": [
+        "pressure",
+        "pressure",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "pressure",
+        "physics"
+      ],
+      "answer": "Check your understanding of pressure: Find pressure when 60 N acts over 0.3 m². State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-moments-and-torque-concept",
+      "title": "Moments and torque: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain moments and torque.",
+        "Help me understand moments and torque.",
+        "Core concept for moments and torque."
+      ],
+      "keywords": [
+        "moments and torque",
+        "moments",
+        "and",
+        "torque",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "moments and torque",
+        "physics"
+      ],
+      "answer": "Moments and torque: The moment of a force is its turning effect about a pivot: force multiplied by perpendicular distance. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-moments-and-torque-worked",
+      "title": "Moments and torque: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain moments and torque.",
+        "Help me understand moments and torque.",
+        "Worked example for moments and torque."
+      ],
+      "keywords": [
+        "moments and torque",
+        "moments",
+        "and",
+        "torque",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "moments and torque",
+        "physics"
+      ],
+      "answer": "Moments and torque worked example: A 10 N force acting 0.4 m from a pivot gives a 4 N m moment. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-moments-and-torque-misconception",
+      "title": "Moments and torque: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain moments and torque.",
+        "Help me understand moments and torque.",
+        "Common misconception for moments and torque."
+      ],
+      "keywords": [
+        "moments and torque",
+        "moments",
+        "and",
+        "torque",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "moments and torque",
+        "physics"
+      ],
+      "answer": "A common misconception about moments and torque: Use the perpendicular distance from the pivot to the force's line of action. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-moments-and-torque-application",
+      "title": "Moments and torque: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain moments and torque.",
+        "Help me understand moments and torque.",
+        "Real-world application for moments and torque."
+      ],
+      "keywords": [
+        "moments and torque",
+        "moments",
+        "and",
+        "torque",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "moments and torque",
+        "physics"
+      ],
+      "answer": "Moments and torque in context: Moments explain levers, balance and rotational effects. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-moments-and-torque-practice",
+      "title": "Moments and torque: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain moments and torque.",
+        "Help me understand moments and torque.",
+        "Practice question for moments and torque."
+      ],
+      "keywords": [
+        "moments and torque",
+        "moments",
+        "and",
+        "torque",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "moments and torque",
+        "physics"
+      ],
+      "answer": "Check your understanding of moments and torque: Calculate the moment of 15 N acting 0.2 m perpendicularly from a pivot. State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-equilibrium-concept",
+      "title": "Equilibrium: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain equilibrium.",
+        "Help me understand equilibrium.",
+        "Core concept for equilibrium."
+      ],
+      "keywords": [
+        "equilibrium",
+        "equilibrium",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "equilibrium",
+        "physics"
+      ],
+      "answer": "Equilibrium: Translational equilibrium requires zero resultant force; rotational equilibrium also requires zero resultant moment. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-equilibrium-worked",
+      "title": "Equilibrium: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain equilibrium.",
+        "Help me understand equilibrium.",
+        "Worked example for equilibrium."
+      ],
+      "keywords": [
+        "equilibrium",
+        "equilibrium",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "equilibrium",
+        "physics"
+      ],
+      "answer": "Equilibrium worked example: Equal 5 N forces in opposite directions have zero resultant force. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-equilibrium-misconception",
+      "title": "Equilibrium: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain equilibrium.",
+        "Help me understand equilibrium.",
+        "Common misconception for equilibrium."
+      ],
+      "keywords": [
+        "equilibrium",
+        "equilibrium",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "equilibrium",
+        "physics"
+      ],
+      "answer": "A common misconception about equilibrium: Balanced forces do not necessarily mean an object is stationary; it may move at constant velocity. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-equilibrium-application",
+      "title": "Equilibrium: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain equilibrium.",
+        "Help me understand equilibrium.",
+        "Real-world application for equilibrium."
+      ],
+      "keywords": [
+        "equilibrium",
+        "equilibrium",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "equilibrium",
+        "physics"
+      ],
+      "answer": "Equilibrium in context: Equilibrium is used to analyse structures and steady motion. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-equilibrium-practice",
+      "title": "Equilibrium: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain equilibrium.",
+        "Help me understand equilibrium.",
+        "Practice question for equilibrium."
+      ],
+      "keywords": [
+        "equilibrium",
+        "equilibrium",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "equilibrium",
+        "physics"
+      ],
+      "answer": "Check your understanding of equilibrium: What is the resultant force in translational equilibrium? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-gravitational-fields-concept",
+      "title": "Gravitational fields: Core concept",
+      "category": "physics",
+      "questions": [
+        "Explain gravitational fields.",
+        "Help me understand gravitational fields.",
+        "Core concept for gravitational fields."
+      ],
+      "keywords": [
+        "gravitational fields",
+        "gravitational",
+        "fields",
+        "core concept",
+        "physics"
+      ],
+      "concepts": [
+        "gravitational fields",
+        "physics"
+      ],
+      "answer": "Gravitational fields: A gravitational field is a region where a mass experiences a gravitational force. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-gravitational-fields-worked",
+      "title": "Gravitational fields: Worked example",
+      "category": "physics",
+      "questions": [
+        "Explain gravitational fields.",
+        "Help me understand gravitational fields.",
+        "Worked example for gravitational fields."
+      ],
+      "keywords": [
+        "gravitational fields",
+        "gravitational",
+        "fields",
+        "worked example",
+        "physics"
+      ],
+      "concepts": [
+        "gravitational fields",
+        "physics"
+      ],
+      "answer": "Gravitational fields worked example: Near Earth's surface, weight is approximated by W=mg. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-gravitational-fields-misconception",
+      "title": "Gravitational fields: Common misconception",
+      "category": "physics",
+      "questions": [
+        "Explain gravitational fields.",
+        "Help me understand gravitational fields.",
+        "Common misconception for gravitational fields."
+      ],
+      "keywords": [
+        "gravitational fields",
+        "gravitational",
+        "fields",
+        "common misconception",
+        "physics"
+      ],
+      "concepts": [
+        "gravitational fields",
+        "physics"
+      ],
+      "answer": "A common misconception about gravitational fields: Mass measures inertia; weight is a gravitational force. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-gravitational-fields-application",
+      "title": "Gravitational fields: Real-world application",
+      "category": "physics",
+      "questions": [
+        "Explain gravitational fields.",
+        "Help me understand gravitational fields.",
+        "Real-world application for gravitational fields."
+      ],
+      "keywords": [
+        "gravitational fields",
+        "gravitational",
+        "fields",
+        "real-world application",
+        "physics"
+      ],
+      "concepts": [
+        "gravitational fields",
+        "physics"
+      ],
+      "answer": "Gravitational fields in context: Gravitational fields describe falling objects and orbits. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-physics-gravitational-fields-practice",
+      "title": "Gravitational fields: Practice question",
+      "category": "physics",
+      "questions": [
+        "Explain gravitational fields.",
+        "Help me understand gravitational fields.",
+        "Practice question for gravitational fields."
+      ],
+      "keywords": [
+        "gravitational fields",
+        "gravitational",
+        "fields",
+        "practice question",
+        "physics"
+      ],
+      "concepts": [
+        "gravitational fields",
+        "physics"
+      ],
+      "answer": "Check your understanding of gravitational fields: Find the weight of a 2 kg mass where g=9.8 N/kg. State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-stoichiometry-concept",
+      "title": "Stoichiometry: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain stoichiometry.",
+        "Help me understand stoichiometry.",
+        "Core concept for stoichiometry."
+      ],
+      "keywords": [
+        "stoichiometry",
+        "stoichiometry",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "stoichiometry",
+        "chemistry"
+      ],
+      "answer": "Stoichiometry: Stoichiometry uses a balanced chemical equation to relate amounts of reactants and products. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-stoichiometry-worked",
+      "title": "Stoichiometry: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain stoichiometry.",
+        "Help me understand stoichiometry.",
+        "Worked example for stoichiometry."
+      ],
+      "keywords": [
+        "stoichiometry",
+        "stoichiometry",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "stoichiometry",
+        "chemistry"
+      ],
+      "answer": "Stoichiometry worked example: N₂+3H₂→2NH₃ gives a mole ratio of 1:3:2. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-stoichiometry-misconception",
+      "title": "Stoichiometry: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain stoichiometry.",
+        "Help me understand stoichiometry.",
+        "Common misconception for stoichiometry."
+      ],
+      "keywords": [
+        "stoichiometry",
+        "stoichiometry",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "stoichiometry",
+        "chemistry"
+      ],
+      "answer": "A common misconception about stoichiometry: Equation coefficients give mole ratios, not mass ratios directly. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-stoichiometry-application",
+      "title": "Stoichiometry: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain stoichiometry.",
+        "Help me understand stoichiometry.",
+        "Real-world application for stoichiometry."
+      ],
+      "keywords": [
+        "stoichiometry",
+        "stoichiometry",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "stoichiometry",
+        "chemistry"
+      ],
+      "answer": "Stoichiometry in context: Stoichiometry predicts reactant requirements and product yields. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-stoichiometry-practice",
+      "title": "Stoichiometry: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain stoichiometry.",
+        "Help me understand stoichiometry.",
+        "Practice question for stoichiometry."
+      ],
+      "keywords": [
+        "stoichiometry",
+        "stoichiometry",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "stoichiometry",
+        "chemistry"
+      ],
+      "answer": "Check your understanding of stoichiometry: How many moles of H₂ react with 2 mol N₂? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-gas-laws-concept",
+      "title": "Gas laws: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain gas laws.",
+        "Help me understand gas laws.",
+        "Core concept for gas laws."
+      ],
+      "keywords": [
+        "gas laws",
+        "gas",
+        "laws",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "gas laws",
+        "chemistry"
+      ],
+      "answer": "Gas laws: Gas laws relate pressure, volume and temperature for a fixed amount of gas under stated assumptions. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-gas-laws-worked",
+      "title": "Gas laws: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain gas laws.",
+        "Help me understand gas laws.",
+        "Worked example for gas laws."
+      ],
+      "keywords": [
+        "gas laws",
+        "gas",
+        "laws",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "gas laws",
+        "chemistry"
+      ],
+      "answer": "Gas laws worked example: At constant temperature, Boyle's law gives pV=constant. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-gas-laws-misconception",
+      "title": "Gas laws: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain gas laws.",
+        "Help me understand gas laws.",
+        "Common misconception for gas laws."
+      ],
+      "keywords": [
+        "gas laws",
+        "gas",
+        "laws",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "gas laws",
+        "chemistry"
+      ],
+      "answer": "A common misconception about gas laws: Use absolute temperature in kelvin in gas-law calculations. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-gas-laws-application",
+      "title": "Gas laws: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain gas laws.",
+        "Help me understand gas laws.",
+        "Real-world application for gas laws."
+      ],
+      "keywords": [
+        "gas laws",
+        "gas",
+        "laws",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "gas laws",
+        "chemistry"
+      ],
+      "answer": "Gas laws in context: Gas laws model gases in containers and laboratory systems. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-gas-laws-practice",
+      "title": "Gas laws: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain gas laws.",
+        "Help me understand gas laws.",
+        "Practice question for gas laws."
+      ],
+      "keywords": [
+        "gas laws",
+        "gas",
+        "laws",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "gas laws",
+        "chemistry"
+      ],
+      "answer": "Check your understanding of gas laws: If volume halves at constant temperature, what happens to pressure? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-enthalpy-changes-concept",
+      "title": "Enthalpy changes: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain enthalpy changes.",
+        "Help me understand enthalpy changes.",
+        "Core concept for enthalpy changes."
+      ],
+      "keywords": [
+        "enthalpy changes",
+        "enthalpy",
+        "changes",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "enthalpy changes",
+        "chemistry"
+      ],
+      "answer": "Enthalpy changes: Enthalpy change describes heat transferred at constant pressure; exothermic reactions release heat and have negative ΔH. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-enthalpy-changes-worked",
+      "title": "Enthalpy changes: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain enthalpy changes.",
+        "Help me understand enthalpy changes.",
+        "Worked example for enthalpy changes."
+      ],
+      "keywords": [
+        "enthalpy changes",
+        "enthalpy",
+        "changes",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "enthalpy changes",
+        "chemistry"
+      ],
+      "answer": "Enthalpy changes worked example: A reaction with ΔH=−120 kJ mol⁻¹ is exothermic. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-enthalpy-changes-misconception",
+      "title": "Enthalpy changes: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain enthalpy changes.",
+        "Help me understand enthalpy changes.",
+        "Common misconception for enthalpy changes."
+      ],
+      "keywords": [
+        "enthalpy changes",
+        "enthalpy",
+        "changes",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "enthalpy changes",
+        "chemistry"
+      ],
+      "answer": "A common misconception about enthalpy changes: A negative ΔH alone does not establish that a reaction is spontaneous in every condition. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-enthalpy-changes-application",
+      "title": "Enthalpy changes: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain enthalpy changes.",
+        "Help me understand enthalpy changes.",
+        "Real-world application for enthalpy changes."
+      ],
+      "keywords": [
+        "enthalpy changes",
+        "enthalpy",
+        "changes",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "enthalpy changes",
+        "chemistry"
+      ],
+      "answer": "Enthalpy changes in context: Energy profiles compare reaction pathways and energy changes. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-enthalpy-changes-practice",
+      "title": "Enthalpy changes: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain enthalpy changes.",
+        "Help me understand enthalpy changes.",
+        "Practice question for enthalpy changes."
+      ],
+      "keywords": [
+        "enthalpy changes",
+        "enthalpy",
+        "changes",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "enthalpy changes",
+        "chemistry"
+      ],
+      "answer": "Check your understanding of enthalpy changes: Is ΔH=+45 kJ mol⁻¹ endothermic or exothermic? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-collision-theory-and-reaction-rate-concept",
+      "title": "Collision theory and reaction rate: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain collision theory and reaction rate.",
+        "Help me understand collision theory and reaction rate.",
+        "Core concept for collision theory and reaction rate."
+      ],
+      "keywords": [
+        "collision theory and reaction rate",
+        "collision",
+        "theory",
+        "and",
+        "reaction",
+        "rate",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "collision theory and reaction rate",
+        "chemistry"
+      ],
+      "answer": "Collision theory and reaction rate: Reaction rate depends on successful collisions; more effective collisions per second generally increase rate. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-collision-theory-and-reaction-rate-worked",
+      "title": "Collision theory and reaction rate: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain collision theory and reaction rate.",
+        "Help me understand collision theory and reaction rate.",
+        "Worked example for collision theory and reaction rate."
+      ],
+      "keywords": [
+        "collision theory and reaction rate",
+        "collision",
+        "theory",
+        "and",
+        "reaction",
+        "rate",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "collision theory and reaction rate",
+        "chemistry"
+      ],
+      "answer": "Collision theory and reaction rate worked example: Increasing concentration can raise collision frequency in a suitable reaction. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-collision-theory-and-reaction-rate-misconception",
+      "title": "Collision theory and reaction rate: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain collision theory and reaction rate.",
+        "Help me understand collision theory and reaction rate.",
+        "Common misconception for collision theory and reaction rate."
+      ],
+      "keywords": [
+        "collision theory and reaction rate",
+        "collision",
+        "theory",
+        "and",
+        "reaction",
+        "rate",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "collision theory and reaction rate",
+        "chemistry"
+      ],
+      "answer": "A common misconception about collision theory and reaction rate: Not every collision reacts; particles need suitable orientation and sufficient energy. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-collision-theory-and-reaction-rate-application",
+      "title": "Collision theory and reaction rate: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain collision theory and reaction rate.",
+        "Help me understand collision theory and reaction rate.",
+        "Real-world application for collision theory and reaction rate."
+      ],
+      "keywords": [
+        "collision theory and reaction rate",
+        "collision",
+        "theory",
+        "and",
+        "reaction",
+        "rate",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "collision theory and reaction rate",
+        "chemistry"
+      ],
+      "answer": "Collision theory and reaction rate in context: Collision theory explains concentration, temperature and catalyst effects. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-collision-theory-and-reaction-rate-practice",
+      "title": "Collision theory and reaction rate: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain collision theory and reaction rate.",
+        "Help me understand collision theory and reaction rate.",
+        "Practice question for collision theory and reaction rate."
+      ],
+      "keywords": [
+        "collision theory and reaction rate",
+        "collision",
+        "theory",
+        "and",
+        "reaction",
+        "rate",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "collision theory and reaction rate",
+        "chemistry"
+      ],
+      "answer": "Check your understanding of collision theory and reaction rate: Why can increasing temperature increase reaction rate? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-equilibrium-constant-kc-concept",
+      "title": "Equilibrium constant Kc: Core concept",
+      "category": "chemistry",
+      "questions": [
+        "Explain equilibrium constant kc.",
+        "Help me understand equilibrium constant kc.",
+        "Core concept for equilibrium constant kc."
+      ],
+      "keywords": [
+        "equilibrium constant kc",
+        "equilibrium",
+        "constant",
+        "kc",
+        "core concept",
+        "chemistry"
+      ],
+      "concepts": [
+        "equilibrium constant kc",
+        "chemistry"
+      ],
+      "answer": "Equilibrium constant Kc: Kc expresses an equilibrium concentration ratio, with concentrations raised to their balanced-equation coefficients. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-equilibrium-constant-kc-worked",
+      "title": "Equilibrium constant Kc: Worked example",
+      "category": "chemistry",
+      "questions": [
+        "Explain equilibrium constant kc.",
+        "Help me understand equilibrium constant kc.",
+        "Worked example for equilibrium constant kc."
+      ],
+      "keywords": [
+        "equilibrium constant kc",
+        "equilibrium",
+        "constant",
+        "kc",
+        "worked example",
+        "chemistry"
+      ],
+      "concepts": [
+        "equilibrium constant kc",
+        "chemistry"
+      ],
+      "answer": "Equilibrium constant Kc worked example: For aA+bB⇌cC, Kc=[C]^c/([A]^a[B]^b) for the usual concentration expression. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-equilibrium-constant-kc-misconception",
+      "title": "Equilibrium constant Kc: Common misconception",
+      "category": "chemistry",
+      "questions": [
+        "Explain equilibrium constant kc.",
+        "Help me understand equilibrium constant kc.",
+        "Common misconception for equilibrium constant kc."
+      ],
+      "keywords": [
+        "equilibrium constant kc",
+        "equilibrium",
+        "constant",
+        "kc",
+        "common misconception",
+        "chemistry"
+      ],
+      "concepts": [
+        "equilibrium constant kc",
+        "chemistry"
+      ],
+      "answer": "A common misconception about equilibrium constant kc: Pure solids and pure liquids are omitted from the usual Kc expression. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-equilibrium-constant-kc-application",
+      "title": "Equilibrium constant Kc: Real-world application",
+      "category": "chemistry",
+      "questions": [
+        "Explain equilibrium constant kc.",
+        "Help me understand equilibrium constant kc.",
+        "Real-world application for equilibrium constant kc."
+      ],
+      "keywords": [
+        "equilibrium constant kc",
+        "equilibrium",
+        "constant",
+        "kc",
+        "real-world application",
+        "chemistry"
+      ],
+      "concepts": [
+        "equilibrium constant kc",
+        "chemistry"
+      ],
+      "answer": "Equilibrium constant Kc in context: Kc describes equilibrium composition at a particular temperature. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-chemistry-equilibrium-constant-kc-practice",
+      "title": "Equilibrium constant Kc: Practice question",
+      "category": "chemistry",
+      "questions": [
+        "Explain equilibrium constant kc.",
+        "Help me understand equilibrium constant kc.",
+        "Practice question for equilibrium constant kc."
+      ],
+      "keywords": [
+        "equilibrium constant kc",
+        "equilibrium",
+        "constant",
+        "kc",
+        "practice question",
+        "chemistry"
+      ],
+      "concepts": [
+        "equilibrium constant kc",
+        "chemistry"
+      ],
+      "answer": "Check your understanding of equilibrium constant kc: Which concentrations appear in the Kc expression for a gaseous equilibrium? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-microscopy-and-magnification-concept",
+      "title": "Microscopy and magnification: Core concept",
+      "category": "biology",
+      "questions": [
+        "Explain microscopy and magnification.",
+        "Help me understand microscopy and magnification.",
+        "Core concept for microscopy and magnification."
+      ],
+      "keywords": [
+        "microscopy and magnification",
+        "microscopy",
+        "and",
+        "magnification",
+        "core concept",
+        "biology"
+      ],
+      "concepts": [
+        "microscopy and magnification",
+        "biology"
+      ],
+      "answer": "Microscopy and magnification: Magnification is image size divided by actual size; resolution is the ability to distinguish nearby details. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-microscopy-and-magnification-worked",
+      "title": "Microscopy and magnification: Worked example",
+      "category": "biology",
+      "questions": [
+        "Explain microscopy and magnification.",
+        "Help me understand microscopy and magnification.",
+        "Worked example for microscopy and magnification."
+      ],
+      "keywords": [
+        "microscopy and magnification",
+        "microscopy",
+        "and",
+        "magnification",
+        "worked example",
+        "biology"
+      ],
+      "concepts": [
+        "microscopy and magnification",
+        "biology"
+      ],
+      "answer": "Microscopy and magnification worked example: An image 20 mm wide of a 0.1 mm object has magnification 200×. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-microscopy-and-magnification-misconception",
+      "title": "Microscopy and magnification: Common misconception",
+      "category": "biology",
+      "questions": [
+        "Explain microscopy and magnification.",
+        "Help me understand microscopy and magnification.",
+        "Common misconception for microscopy and magnification."
+      ],
+      "keywords": [
+        "microscopy and magnification",
+        "microscopy",
+        "and",
+        "magnification",
+        "common misconception",
+        "biology"
+      ],
+      "concepts": [
+        "microscopy and magnification",
+        "biology"
+      ],
+      "answer": "A common misconception about microscopy and magnification: Greater magnification does not automatically mean better resolution. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-microscopy-and-magnification-application",
+      "title": "Microscopy and magnification: Real-world application",
+      "category": "biology",
+      "questions": [
+        "Explain microscopy and magnification.",
+        "Help me understand microscopy and magnification.",
+        "Real-world application for microscopy and magnification."
+      ],
+      "keywords": [
+        "microscopy and magnification",
+        "microscopy",
+        "and",
+        "magnification",
+        "real-world application",
+        "biology"
+      ],
+      "concepts": [
+        "microscopy and magnification",
+        "biology"
+      ],
+      "answer": "Microscopy and magnification in context: Microscopy reveals cells and structures too small to see unaided. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-microscopy-and-magnification-practice",
+      "title": "Microscopy and magnification: Practice question",
+      "category": "biology",
+      "questions": [
+        "Explain microscopy and magnification.",
+        "Help me understand microscopy and magnification.",
+        "Practice question for microscopy and magnification."
+      ],
+      "keywords": [
+        "microscopy and magnification",
+        "microscopy",
+        "and",
+        "magnification",
+        "practice question",
+        "biology"
+      ],
+      "concepts": [
+        "microscopy and magnification",
+        "biology"
+      ],
+      "answer": "Check your understanding of microscopy and magnification: Find magnification for image size 15 mm and actual size 0.05 mm. State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-biological-molecules-concept",
+      "title": "Biological molecules: Core concept",
+      "category": "biology",
+      "questions": [
+        "Explain biological molecules.",
+        "Help me understand biological molecules.",
+        "Core concept for biological molecules."
+      ],
+      "keywords": [
+        "biological molecules",
+        "biological",
+        "molecules",
+        "core concept",
+        "biology"
+      ],
+      "concepts": [
+        "biological molecules",
+        "biology"
+      ],
+      "answer": "Biological molecules: Carbohydrates, lipids, proteins and nucleic acids are major biological molecule groups with different structures and roles. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-biological-molecules-worked",
+      "title": "Biological molecules: Worked example",
+      "category": "biology",
+      "questions": [
+        "Explain biological molecules.",
+        "Help me understand biological molecules.",
+        "Worked example for biological molecules."
+      ],
+      "keywords": [
+        "biological molecules",
+        "biological",
+        "molecules",
+        "worked example",
+        "biology"
+      ],
+      "concepts": [
+        "biological molecules",
+        "biology"
+      ],
+      "answer": "Biological molecules worked example: Proteins are polymers of amino acids joined by peptide bonds. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-biological-molecules-misconception",
+      "title": "Biological molecules: Common misconception",
+      "category": "biology",
+      "questions": [
+        "Explain biological molecules.",
+        "Help me understand biological molecules.",
+        "Common misconception for biological molecules."
+      ],
+      "keywords": [
+        "biological molecules",
+        "biological",
+        "molecules",
+        "common misconception",
+        "biology"
+      ],
+      "concepts": [
+        "biological molecules",
+        "biology"
+      ],
+      "answer": "A common misconception about biological molecules: Lipids are not built as repeating monomer chains in the same way as proteins and nucleic acids. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-biological-molecules-application",
+      "title": "Biological molecules: Real-world application",
+      "category": "biology",
+      "questions": [
+        "Explain biological molecules.",
+        "Help me understand biological molecules.",
+        "Real-world application for biological molecules."
+      ],
+      "keywords": [
+        "biological molecules",
+        "biological",
+        "molecules",
+        "real-world application",
+        "biology"
+      ],
+      "concepts": [
+        "biological molecules",
+        "biology"
+      ],
+      "answer": "Biological molecules in context: Molecular structure helps explain energy storage, membranes and enzymes. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-biological-molecules-practice",
+      "title": "Biological molecules: Practice question",
+      "category": "biology",
+      "questions": [
+        "Explain biological molecules.",
+        "Help me understand biological molecules.",
+        "Practice question for biological molecules."
+      ],
+      "keywords": [
+        "biological molecules",
+        "biological",
+        "molecules",
+        "practice question",
+        "biology"
+      ],
+      "concepts": [
+        "biological molecules",
+        "biology"
+      ],
+      "answer": "Check your understanding of biological molecules: Which monomers join to form proteins? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-protein-synthesis-concept",
+      "title": "Protein synthesis: Core concept",
+      "category": "biology",
+      "questions": [
+        "Explain protein synthesis.",
+        "Help me understand protein synthesis.",
+        "Core concept for protein synthesis."
+      ],
+      "keywords": [
+        "protein synthesis",
+        "protein",
+        "synthesis",
+        "core concept",
+        "biology"
+      ],
+      "concepts": [
+        "protein synthesis",
+        "biology"
+      ],
+      "answer": "Protein synthesis: Protein synthesis uses genetic information: transcription makes RNA from DNA, and translation uses codons to assemble amino acids. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-protein-synthesis-worked",
+      "title": "Protein synthesis: Worked example",
+      "category": "biology",
+      "questions": [
+        "Explain protein synthesis.",
+        "Help me understand protein synthesis.",
+        "Worked example for protein synthesis."
+      ],
+      "keywords": [
+        "protein synthesis",
+        "protein",
+        "synthesis",
+        "worked example",
+        "biology"
+      ],
+      "concepts": [
+        "protein synthesis",
+        "biology"
+      ],
+      "answer": "Protein synthesis worked example: A ribosome reads mRNA codons and links amino acids into a polypeptide. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-protein-synthesis-misconception",
+      "title": "Protein synthesis: Common misconception",
+      "category": "biology",
+      "questions": [
+        "Explain protein synthesis.",
+        "Help me understand protein synthesis.",
+        "Common misconception for protein synthesis."
+      ],
+      "keywords": [
+        "protein synthesis",
+        "protein",
+        "synthesis",
+        "common misconception",
+        "biology"
+      ],
+      "concepts": [
+        "protein synthesis",
+        "biology"
+      ],
+      "answer": "A common misconception about protein synthesis: Transcription and translation are distinct stages. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-protein-synthesis-application",
+      "title": "Protein synthesis: Real-world application",
+      "category": "biology",
+      "questions": [
+        "Explain protein synthesis.",
+        "Help me understand protein synthesis.",
+        "Real-world application for protein synthesis."
+      ],
+      "keywords": [
+        "protein synthesis",
+        "protein",
+        "synthesis",
+        "real-world application",
+        "biology"
+      ],
+      "concepts": [
+        "protein synthesis",
+        "biology"
+      ],
+      "answer": "Protein synthesis in context: Protein synthesis links genes to cell structures and functions. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-protein-synthesis-practice",
+      "title": "Protein synthesis: Practice question",
+      "category": "biology",
+      "questions": [
+        "Explain protein synthesis.",
+        "Help me understand protein synthesis.",
+        "Practice question for protein synthesis."
+      ],
+      "keywords": [
+        "protein synthesis",
+        "protein",
+        "synthesis",
+        "practice question",
+        "biology"
+      ],
+      "concepts": [
+        "protein synthesis",
+        "biology"
+      ],
+      "answer": "Check your understanding of protein synthesis: Which molecule carries codons to a ribosome? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-immune-response-concept",
+      "title": "Immune response: Core concept",
+      "category": "biology",
+      "questions": [
+        "Explain immune response.",
+        "Help me understand immune response.",
+        "Core concept for immune response."
+      ],
+      "keywords": [
+        "immune response",
+        "immune",
+        "response",
+        "core concept",
+        "biology"
+      ],
+      "concepts": [
+        "immune response",
+        "biology"
+      ],
+      "answer": "Immune response: The immune system detects and responds to pathogens through barriers, innate responses and adaptive responses. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-immune-response-worked",
+      "title": "Immune response: Worked example",
+      "category": "biology",
+      "questions": [
+        "Explain immune response.",
+        "Help me understand immune response.",
+        "Worked example for immune response."
+      ],
+      "keywords": [
+        "immune response",
+        "immune",
+        "response",
+        "worked example",
+        "biology"
+      ],
+      "concepts": [
+        "immune response",
+        "biology"
+      ],
+      "answer": "Immune response worked example: Antibodies bind specific antigens and help target pathogens. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-immune-response-misconception",
+      "title": "Immune response: Common misconception",
+      "category": "biology",
+      "questions": [
+        "Explain immune response.",
+        "Help me understand immune response.",
+        "Common misconception for immune response."
+      ],
+      "keywords": [
+        "immune response",
+        "immune",
+        "response",
+        "common misconception",
+        "biology"
+      ],
+      "concepts": [
+        "immune response",
+        "biology"
+      ],
+      "answer": "A common misconception about immune response: Antibodies work as part of a wider immune response; they do not independently destroy every pathogen. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-immune-response-application",
+      "title": "Immune response: Real-world application",
+      "category": "biology",
+      "questions": [
+        "Explain immune response.",
+        "Help me understand immune response.",
+        "Real-world application for immune response."
+      ],
+      "keywords": [
+        "immune response",
+        "immune",
+        "response",
+        "real-world application",
+        "biology"
+      ],
+      "concepts": [
+        "immune response",
+        "biology"
+      ],
+      "answer": "Immune response in context: Immunity supports health and informs vaccination science. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-immune-response-practice",
+      "title": "Immune response: Practice question",
+      "category": "biology",
+      "questions": [
+        "Explain immune response.",
+        "Help me understand immune response.",
+        "Practice question for immune response."
+      ],
+      "keywords": [
+        "immune response",
+        "immune",
+        "response",
+        "practice question",
+        "biology"
+      ],
+      "concepts": [
+        "immune response",
+        "biology"
+      ],
+      "answer": "Check your understanding of immune response: What is an antigen in the context of immunity? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-ecosystems-and-energy-flow-concept",
+      "title": "Ecosystems and energy flow: Core concept",
+      "category": "biology",
+      "questions": [
+        "Explain ecosystems and energy flow.",
+        "Help me understand ecosystems and energy flow.",
+        "Core concept for ecosystems and energy flow."
+      ],
+      "keywords": [
+        "ecosystems and energy flow",
+        "ecosystems",
+        "and",
+        "energy",
+        "flow",
+        "core concept",
+        "biology"
+      ],
+      "concepts": [
+        "ecosystems and energy flow",
+        "biology"
+      ],
+      "answer": "Ecosystems and energy flow: An ecosystem includes organisms and their physical environment; energy flows through food chains while matter cycles. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-ecosystems-and-energy-flow-worked",
+      "title": "Ecosystems and energy flow: Worked example",
+      "category": "biology",
+      "questions": [
+        "Explain ecosystems and energy flow.",
+        "Help me understand ecosystems and energy flow.",
+        "Worked example for ecosystems and energy flow."
+      ],
+      "keywords": [
+        "ecosystems and energy flow",
+        "ecosystems",
+        "and",
+        "energy",
+        "flow",
+        "worked example",
+        "biology"
+      ],
+      "concepts": [
+        "ecosystems and energy flow",
+        "biology"
+      ],
+      "answer": "Ecosystems and energy flow worked example: Producers capture energy, which passes through trophic levels with losses at each transfer. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-ecosystems-and-energy-flow-misconception",
+      "title": "Ecosystems and energy flow: Common misconception",
+      "category": "biology",
+      "questions": [
+        "Explain ecosystems and energy flow.",
+        "Help me understand ecosystems and energy flow.",
+        "Common misconception for ecosystems and energy flow."
+      ],
+      "keywords": [
+        "ecosystems and energy flow",
+        "ecosystems",
+        "and",
+        "energy",
+        "flow",
+        "common misconception",
+        "biology"
+      ],
+      "concepts": [
+        "ecosystems and energy flow",
+        "biology"
+      ],
+      "answer": "A common misconception about ecosystems and energy flow: Energy is not recycled in the same way as nutrients; much eventually dissipates as heat. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-ecosystems-and-energy-flow-application",
+      "title": "Ecosystems and energy flow: Real-world application",
+      "category": "biology",
+      "questions": [
+        "Explain ecosystems and energy flow.",
+        "Help me understand ecosystems and energy flow.",
+        "Real-world application for ecosystems and energy flow."
+      ],
+      "keywords": [
+        "ecosystems and energy flow",
+        "ecosystems",
+        "and",
+        "energy",
+        "flow",
+        "real-world application",
+        "biology"
+      ],
+      "concepts": [
+        "ecosystems and energy flow",
+        "biology"
+      ],
+      "answer": "Ecosystems and energy flow in context: Ecology explains food webs and population changes. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-biology-ecosystems-and-energy-flow-practice",
+      "title": "Ecosystems and energy flow: Practice question",
+      "category": "biology",
+      "questions": [
+        "Explain ecosystems and energy flow.",
+        "Help me understand ecosystems and energy flow.",
+        "Practice question for ecosystems and energy flow."
+      ],
+      "keywords": [
+        "ecosystems and energy flow",
+        "ecosystems",
+        "and",
+        "energy",
+        "flow",
+        "practice question",
+        "biology"
+      ],
+      "concepts": [
+        "ecosystems and energy flow",
+        "biology"
+      ],
+      "answer": "Check your understanding of ecosystems and energy flow: Why is less energy usually available at higher trophic levels? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-variables-and-data-types-concept",
+      "title": "Variables and data types: Core concept",
+      "category": "computer_science",
+      "questions": [
+        "Explain variables and data types.",
+        "Help me understand variables and data types.",
+        "Core concept for variables and data types."
+      ],
+      "keywords": [
+        "variables and data types",
+        "variables",
+        "and",
+        "data",
+        "types",
+        "core concept",
+        "computer_science"
+      ],
+      "concepts": [
+        "variables and data types",
+        "computer_science"
+      ],
+      "answer": "Variables and data types: A variable is a named reference to a value; a data type describes the kind of value and valid operations. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-variables-and-data-types-worked",
+      "title": "Variables and data types: Worked example",
+      "category": "computer_science",
+      "questions": [
+        "Explain variables and data types.",
+        "Help me understand variables and data types.",
+        "Worked example for variables and data types."
+      ],
+      "keywords": [
+        "variables and data types",
+        "variables",
+        "and",
+        "data",
+        "types",
+        "worked example",
+        "computer_science"
+      ],
+      "concepts": [
+        "variables and data types",
+        "computer_science"
+      ],
+      "answer": "Variables and data types worked example: A variable age may hold an integer while a name variable holds text. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-variables-and-data-types-misconception",
+      "title": "Variables and data types: Common misconception",
+      "category": "computer_science",
+      "questions": [
+        "Explain variables and data types.",
+        "Help me understand variables and data types.",
+        "Common misconception for variables and data types."
+      ],
+      "keywords": [
+        "variables and data types",
+        "variables",
+        "and",
+        "data",
+        "types",
+        "common misconception",
+        "computer_science"
+      ],
+      "concepts": [
+        "variables and data types",
+        "computer_science"
+      ],
+      "answer": "A common misconception about variables and data types: A numeric-looking string remains text until converted to a numeric type. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-variables-and-data-types-application",
+      "title": "Variables and data types: Real-world application",
+      "category": "computer_science",
+      "questions": [
+        "Explain variables and data types.",
+        "Help me understand variables and data types.",
+        "Real-world application for variables and data types."
+      ],
+      "keywords": [
+        "variables and data types",
+        "variables",
+        "and",
+        "data",
+        "types",
+        "real-world application",
+        "computer_science"
+      ],
+      "concepts": [
+        "variables and data types",
+        "computer_science"
+      ],
+      "answer": "Variables and data types in context: Data types clarify program intent and help prevent errors. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-variables-and-data-types-practice",
+      "title": "Variables and data types: Practice question",
+      "category": "computer_science",
+      "questions": [
+        "Explain variables and data types.",
+        "Help me understand variables and data types.",
+        "Practice question for variables and data types."
+      ],
+      "keywords": [
+        "variables and data types",
+        "variables",
+        "and",
+        "data",
+        "types",
+        "practice question",
+        "computer_science"
+      ],
+      "concepts": [
+        "variables and data types",
+        "computer_science"
+      ],
+      "answer": "Check your understanding of variables and data types: Why can adding strings \"2\" and \"3\" differ from adding integers 2 and 3? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-conditional-statements-concept",
+      "title": "Conditional statements: Core concept",
+      "category": "computer_science",
+      "questions": [
+        "Explain conditional statements.",
+        "Help me understand conditional statements.",
+        "Core concept for conditional statements."
+      ],
+      "keywords": [
+        "conditional statements",
+        "conditional",
+        "statements",
+        "core concept",
+        "computer_science"
+      ],
+      "concepts": [
+        "conditional statements",
+        "computer_science"
+      ],
+      "answer": "Conditional statements: A conditional chooses which instructions run based on whether a Boolean condition is true or false. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-conditional-statements-worked",
+      "title": "Conditional statements: Worked example",
+      "category": "computer_science",
+      "questions": [
+        "Explain conditional statements.",
+        "Help me understand conditional statements.",
+        "Worked example for conditional statements."
+      ],
+      "keywords": [
+        "conditional statements",
+        "conditional",
+        "statements",
+        "worked example",
+        "computer_science"
+      ],
+      "concepts": [
+        "conditional statements",
+        "computer_science"
+      ],
+      "answer": "Conditional statements worked example: An if statement can run one block when score>=50 and another otherwise. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-conditional-statements-misconception",
+      "title": "Conditional statements: Common misconception",
+      "category": "computer_science",
+      "questions": [
+        "Explain conditional statements.",
+        "Help me understand conditional statements.",
+        "Common misconception for conditional statements."
+      ],
+      "keywords": [
+        "conditional statements",
+        "conditional",
+        "statements",
+        "common misconception",
+        "computer_science"
+      ],
+      "concepts": [
+        "conditional statements",
+        "computer_science"
+      ],
+      "answer": "A common misconception about conditional statements: Boundary values such as exactly 50 should be tested carefully. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-conditional-statements-application",
+      "title": "Conditional statements: Real-world application",
+      "category": "computer_science",
+      "questions": [
+        "Explain conditional statements.",
+        "Help me understand conditional statements.",
+        "Real-world application for conditional statements."
+      ],
+      "keywords": [
+        "conditional statements",
+        "conditional",
+        "statements",
+        "real-world application",
+        "computer_science"
+      ],
+      "concepts": [
+        "conditional statements",
+        "computer_science"
+      ],
+      "answer": "Conditional statements in context: Conditionals implement decisions in algorithms and programs. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-conditional-statements-practice",
+      "title": "Conditional statements: Practice question",
+      "category": "computer_science",
+      "questions": [
+        "Explain conditional statements.",
+        "Help me understand conditional statements.",
+        "Practice question for conditional statements."
+      ],
+      "keywords": [
+        "conditional statements",
+        "conditional",
+        "statements",
+        "practice question",
+        "computer_science"
+      ],
+      "concepts": [
+        "conditional statements",
+        "computer_science"
+      ],
+      "answer": "Check your understanding of conditional statements: Which branch runs when an if condition is false and an else block exists? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-loops-and-iteration-concept",
+      "title": "Loops and iteration: Core concept",
+      "category": "computer_science",
+      "questions": [
+        "Explain loops and iteration.",
+        "Help me understand loops and iteration.",
+        "Core concept for loops and iteration."
+      ],
+      "keywords": [
+        "loops and iteration",
+        "loops",
+        "and",
+        "iteration",
+        "core concept",
+        "computer_science"
+      ],
+      "concepts": [
+        "loops and iteration",
+        "computer_science"
+      ],
+      "answer": "Loops and iteration: A loop repeats instructions while a condition holds or once for each item in a collection. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-loops-and-iteration-worked",
+      "title": "Loops and iteration: Worked example",
+      "category": "computer_science",
+      "questions": [
+        "Explain loops and iteration.",
+        "Help me understand loops and iteration.",
+        "Worked example for loops and iteration."
+      ],
+      "keywords": [
+        "loops and iteration",
+        "loops",
+        "and",
+        "iteration",
+        "worked example",
+        "computer_science"
+      ],
+      "concepts": [
+        "loops and iteration",
+        "computer_science"
+      ],
+      "answer": "Loops and iteration worked example: A for loop can process each item in a list once. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-loops-and-iteration-misconception",
+      "title": "Loops and iteration: Common misconception",
+      "category": "computer_science",
+      "questions": [
+        "Explain loops and iteration.",
+        "Help me understand loops and iteration.",
+        "Common misconception for loops and iteration."
+      ],
+      "keywords": [
+        "loops and iteration",
+        "loops",
+        "and",
+        "iteration",
+        "common misconception",
+        "computer_science"
+      ],
+      "concepts": [
+        "loops and iteration",
+        "computer_science"
+      ],
+      "answer": "A common misconception about loops and iteration: Incorrect bounds or missing exit conditions can skip values or create an infinite loop. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-loops-and-iteration-application",
+      "title": "Loops and iteration: Real-world application",
+      "category": "computer_science",
+      "questions": [
+        "Explain loops and iteration.",
+        "Help me understand loops and iteration.",
+        "Real-world application for loops and iteration."
+      ],
+      "keywords": [
+        "loops and iteration",
+        "loops",
+        "and",
+        "iteration",
+        "real-world application",
+        "computer_science"
+      ],
+      "concepts": [
+        "loops and iteration",
+        "computer_science"
+      ],
+      "answer": "Loops and iteration in context: Iteration processes collections and repeated tasks efficiently. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-loops-and-iteration-practice",
+      "title": "Loops and iteration: Practice question",
+      "category": "computer_science",
+      "questions": [
+        "Explain loops and iteration.",
+        "Help me understand loops and iteration.",
+        "Practice question for loops and iteration."
+      ],
+      "keywords": [
+        "loops and iteration",
+        "loops",
+        "and",
+        "iteration",
+        "practice question",
+        "computer_science"
+      ],
+      "concepts": [
+        "loops and iteration",
+        "computer_science"
+      ],
+      "answer": "Check your understanding of loops and iteration: What is one difference between count-controlled and condition-controlled loops? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-functions-and-parameters-concept",
+      "title": "Functions and parameters: Core concept",
+      "category": "computer_science",
+      "questions": [
+        "Explain functions and parameters.",
+        "Help me understand functions and parameters.",
+        "Core concept for functions and parameters."
+      ],
+      "keywords": [
+        "functions and parameters",
+        "functions",
+        "and",
+        "parameters",
+        "core concept",
+        "computer_science"
+      ],
+      "concepts": [
+        "functions and parameters",
+        "computer_science"
+      ],
+      "answer": "Functions and parameters: A function is a reusable unit of code; parameters are inputs and a return value is the result supplied to its caller. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-functions-and-parameters-worked",
+      "title": "Functions and parameters: Worked example",
+      "category": "computer_science",
+      "questions": [
+        "Explain functions and parameters.",
+        "Help me understand functions and parameters.",
+        "Worked example for functions and parameters."
+      ],
+      "keywords": [
+        "functions and parameters",
+        "functions",
+        "and",
+        "parameters",
+        "worked example",
+        "computer_science"
+      ],
+      "concepts": [
+        "functions and parameters",
+        "computer_science"
+      ],
+      "answer": "Functions and parameters worked example: A function area(width,height) can return width*height. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-functions-and-parameters-misconception",
+      "title": "Functions and parameters: Common misconception",
+      "category": "computer_science",
+      "questions": [
+        "Explain functions and parameters.",
+        "Help me understand functions and parameters.",
+        "Common misconception for functions and parameters."
+      ],
+      "keywords": [
+        "functions and parameters",
+        "functions",
+        "and",
+        "parameters",
+        "common misconception",
+        "computer_science"
+      ],
+      "concepts": [
+        "functions and parameters",
+        "computer_science"
+      ],
+      "answer": "A common misconception about functions and parameters: Printing a value and returning a value are different operations. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-functions-and-parameters-application",
+      "title": "Functions and parameters: Real-world application",
+      "category": "computer_science",
+      "questions": [
+        "Explain functions and parameters.",
+        "Help me understand functions and parameters.",
+        "Real-world application for functions and parameters."
+      ],
+      "keywords": [
+        "functions and parameters",
+        "functions",
+        "and",
+        "parameters",
+        "real-world application",
+        "computer_science"
+      ],
+      "concepts": [
+        "functions and parameters",
+        "computer_science"
+      ],
+      "answer": "Functions and parameters in context: Functions improve modularity, testing and reuse. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-functions-and-parameters-practice",
+      "title": "Functions and parameters: Practice question",
+      "category": "computer_science",
+      "questions": [
+        "Explain functions and parameters.",
+        "Help me understand functions and parameters.",
+        "Practice question for functions and parameters."
+      ],
+      "keywords": [
+        "functions and parameters",
+        "functions",
+        "and",
+        "parameters",
+        "practice question",
+        "computer_science"
+      ],
+      "concepts": [
+        "functions and parameters",
+        "computer_science"
+      ],
+      "answer": "Check your understanding of functions and parameters: What is the purpose of a return statement? State the principle you will use, work carefully and check your answer against the definition or units.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-network-protocols-concept",
+      "title": "Network protocols: Core concept",
+      "category": "computer_science",
+      "questions": [
+        "Explain network protocols.",
+        "Help me understand network protocols.",
+        "Core concept for network protocols."
+      ],
+      "keywords": [
+        "network protocols",
+        "network",
+        "protocols",
+        "core concept",
+        "computer_science"
+      ],
+      "concepts": [
+        "network protocols",
+        "computer_science"
+      ],
+      "answer": "Network protocols: A network protocol defines agreed rules for exchanging data between devices. Begin by identifying the key quantities, structures or assumptions, then connect the definition to the question.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-network-protocols-worked",
+      "title": "Network protocols: Worked example",
+      "category": "computer_science",
+      "questions": [
+        "Explain network protocols.",
+        "Help me understand network protocols.",
+        "Worked example for network protocols."
+      ],
+      "keywords": [
+        "network protocols",
+        "network",
+        "protocols",
+        "worked example",
+        "computer_science"
+      ],
+      "concepts": [
+        "network protocols",
+        "computer_science"
+      ],
+      "answer": "Network protocols worked example: HTTP defines request and response conventions used by web applications. Method: identify the governing idea, organise the given information, show each step and check the result.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-network-protocols-misconception",
+      "title": "Network protocols: Common misconception",
+      "category": "computer_science",
+      "questions": [
+        "Explain network protocols.",
+        "Help me understand network protocols.",
+        "Common misconception for network protocols."
+      ],
+      "keywords": [
+        "network protocols",
+        "network",
+        "protocols",
+        "common misconception",
+        "computer_science"
+      ],
+      "concepts": [
+        "network protocols",
+        "computer_science"
+      ],
+      "answer": "A common misconception about network protocols: A protocol is a rule set, not a physical cable or device. Correct understanding: return to the definition and check the conditions under which the rule applies.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-network-protocols-application",
+      "title": "Network protocols: Real-world application",
+      "category": "computer_science",
+      "questions": [
+        "Explain network protocols.",
+        "Help me understand network protocols.",
+        "Real-world application for network protocols."
+      ],
+      "keywords": [
+        "network protocols",
+        "network",
+        "protocols",
+        "real-world application",
+        "computer_science"
+      ],
+      "concepts": [
+        "network protocols",
+        "computer_science"
+      ],
+      "answer": "Network protocols in context: Protocols enable interoperable communication across networks. Transfer the idea to a new situation by identifying the relevant variables, constraints and relationships.",
+      "review_status": "editorial_review_pending",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08",
+      "related_topics": []
+    },
+    {
+      "id": "curriculum2-computer_science-network-protocols-practice",
+      "title": "Network protocols: Practice question",
+      "category": "computer_science",
+      "questions": [
+        "Explain network protocols.",
+        "Help me understand network protocols.",
+        "Practice question for network protocols."
+      ],
+      "keywords": [
+        "network protocols",
+        "network",
+        "protocols",
+        "practice question",
+        "computer_science"
+      ],
+      "concepts": [
+        "network protocols",
+        "computer_science"
+      ],
+      "answer": "Check your understanding of network protocols: What does a protocol standardise between communicating devices? State the principle you will use, work carefully and check your answer against the definition or units.",
       "review_status": "editorial_review_pending",
       "content_scope": "general_education",
       "updated_at": "2026-12-08",
