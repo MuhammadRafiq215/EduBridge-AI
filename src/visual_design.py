@@ -429,6 +429,92 @@ def apply_visual_identity() -> None:
           }
         }
 
+
+        /* Phase 32 — dashboard hierarchy and research-grade data presentation. */
+        .dash-kicker {
+          display:inline-flex;align-items:center;gap:8px;padding:7px 11px;
+          border-radius:999px;background:#eeefff;border:1px solid #dfe0ff;
+          color:#4d55c9 !important;font-size:10px !important;letter-spacing:1.45px;
+        }
+        .dash-heading {
+          font-size:clamp(27px,3.4vw,40px) !important;line-height:1.08 !important;
+          letter-spacing:-.055em !important;color:#15213d !important;
+          text-wrap:balance;
+        }
+        .dash-subheading {
+          max-width:760px;color:#63718a !important;font-size:14px !important;
+          line-height:1.75 !important;
+        }
+        .dash-divider {
+          height:1px !important;margin:30px 0 !important;
+          background:linear-gradient(90deg,rgba(78,91,224,.25),#e5eaf2 58%,transparent) !important;
+        }
+        .dash-card {
+          position:relative;isolation:isolate;overflow:hidden;
+          min-height:164px;padding:22px !important;
+          background:linear-gradient(145deg,#fff 0%,#fbfcff 100%) !important;
+          border:1px solid #e2e8f2 !important;border-radius:21px !important;
+          box-shadow:0 9px 28px rgba(18,31,61,.045) !important;
+        }
+        .dash-card:before {
+          content:"";position:absolute;left:0;top:20px;bottom:20px;width:3px;
+          border-radius:0 5px 5px 0;
+          background:linear-gradient(180deg,#5965e8,#20b7b0) !important;
+        }
+        .dash-card:after {
+          content:"";position:absolute;right:-62px;bottom:-75px;width:160px;height:160px;
+          border-radius:50%;background:radial-gradient(circle,rgba(85,100,230,.10),transparent 70%);
+          z-index:-1;pointer-events:none;
+        }
+        .dash-card .card-icon {
+          width:44px !important;height:44px !important;border-radius:15px !important;
+          background:linear-gradient(145deg,#eef0ff,#e8faf8) !important;
+          color:#4c5bd3 !important;box-shadow:inset 0 0 0 1px rgba(81,96,207,.07);
+        }
+        .dash-card h3 {font-size:18px !important;color:#172440 !important;letter-spacing:-.035em !important}
+        .dash-card p {color:#66738b !important;font-size:13px !important;line-height:1.7 !important}
+        .dash-card .card-meta {background:#f0f2ff !important;color:#4c58c9 !important}
+        .dash-band {
+          position:relative;overflow:hidden;border-radius:22px !important;padding:23px 25px !important;
+          background:linear-gradient(110deg,#eef0ff 0%,#eaf8f7 100%) !important;
+          border:1px solid #dfe7f3 !important;
+        }
+        .dash-band:after {
+          content:"";position:absolute;right:-50px;top:-100px;width:220px;height:220px;
+          border:1px solid rgba(71,91,190,.15);border-radius:50%;
+          box-shadow:0 0 0 24px rgba(71,91,190,.035),0 0 0 50px rgba(71,91,190,.025);
+        }
+        div[data-testid="stMetric"] {
+          position:relative;overflow:hidden;border-radius:19px !important;
+          border:1px solid #e2e8f2 !important;
+          background:linear-gradient(145deg,#fff,#f8faff) !important;
+          box-shadow:0 8px 24px rgba(18,31,61,.045) !important;
+        }
+        div[data-testid="stMetric"]:after {
+          content:"";position:absolute;right:-28px;top:-42px;width:90px;height:90px;
+          border-radius:50%;background:radial-gradient(circle,rgba(82,101,225,.12),transparent 72%);
+          pointer-events:none;
+        }
+        div[data-testid="stMetricLabel"] p {
+          color:#66738b !important;font-size:10px !important;letter-spacing:1.1px !important;
+          font-weight:800 !important;text-transform:uppercase;
+        }
+        div[data-testid="stMetricValue"] {
+          color:#182542 !important;font-size:clamp(22px,2.2vw,30px) !important;
+          letter-spacing:-.04em;font-weight:750 !important;
+        }
+        .stPlotlyChart {border:1px solid #e5eaf3;border-radius:19px;padding:9px;background:rgba(255,255,255,.7)}
+        .stApp [data-testid="stVerticalBlockBorderWrapper"] {
+          background:rgba(255,255,255,.82) !important;
+          border-color:#e4eaf3 !important;border-radius:18px !important;
+        }
+        @media(max-width:700px){
+          .dash-card{min-height:0;padding:17px !important}
+          .dash-divider{margin:22px 0 !important}
+          .dash-band{padding:18px !important}
+          div[data-testid="stMetric"]{min-height:90px !important;padding:12px !important}
+        }
+
 </style>
         """,
         unsafe_allow_html=True,
