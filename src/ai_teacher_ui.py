@@ -286,11 +286,26 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
                 # The configured provider is accepted only if EduBridge has its
                 # tested input/output moderation path enabled.
                 if navigator_generation_ready:
+                    learning_reference = _offline_navigator_engine().answer(
+                        question,
+                        jurisdiction=snapshot.get("country"),
+                        qualification=snapshot.get("qualification"),
+                        subject=focus_subject or spec_query.subject,
+                    )
+                    grounded_evidence = evidence
+                    if learning_reference.get("status") == "answered":
+                        grounded_evidence += (
+                            "\\n\\nCURATED EDUBridge LEARNING NOTE (NOT AN OFFICIAL EXAM-BOARD SOURCE):\\n"
+                            f"Card ID: {learning_reference.get('card_id', 'not recorded')}\\n"
+                            f"Subject area: {learning_reference.get('category', 'general')}\\n"
+                            f"Title: {learning_reference.get('title', 'Learning note')}\\n"
+                            f"Reviewed explanation: {learning_reference.get('answer', '')}"
+                        )
                     with st.spinner("Preparing a step-by-step explanation…"):
                         response = navigator_provider.answer(
                             nav_messages[-13:],
                             profile_context=None,
-                            knowledge_context=evidence,
+                            knowledge_context=grounded_evidence,
                         )
                     source_lines = []
                     for record in records:
