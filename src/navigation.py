@@ -36,26 +36,36 @@ def render_page_sidebar(active_page: str) -> None:
     from src.account_store import clear_auth_session, get_supabase_client, restore_auth_session
 
     with st.sidebar:
-        st.markdown("## 🎓 EduBridge AI")
-        st.caption("YOUR LEARNING & CAREER COMPANION")
+    st.markdown("""
+        <div class="eb-sidebar-brand">
+          <div class="eb-sidebar-cover" role="img" aria-label="Students learning together"></div>
+          <div class="eb-sidebar-brand-row">
+            <span class="eb-sidebar-mark">EB</span>
+            <span class="eb-sidebar-brand-copy"><strong>EduBridge AI</strong><small>LEARN · EXPLORE · GROW</small></span>
+            <span class="eb-sidebar-studio">STUDIO</span>
+          </div>
+        </div>
+        """, unsafe_allow_html=True)
 
         icons = {name: icon for name, icon, _ in WORKSPACES}
+        st.markdown('<div class="eb-sidebar-section">YOUR LEARNING SPACE</div>', unsafe_allow_html=True)
         st.radio(
             "WORKSPACE",
             list(icons),
             format_func=lambda workspace: f"{icons[workspace]}  {workspace}",
-            label_visibility="visible",
+            label_visibility="collapsed",
             key="workspace",
             on_change=_switch_to_main_workspace,
         )
 
         st.divider()
-        st.markdown("**EXPLORE TOOLS**")
+        st.markdown('<div class="eb-sidebar-section">EXPLORE THE WORLD</div>', unsafe_allow_html=True)
         st.page_link("pages/1_Global_Knowledge_Hub.py", label="Global Knowledge Hub", icon="🌍")
         st.page_link("pages/2_Academic_Profile_Analyzer.py", label="Academic Profile Analyzer", icon="📊")
         st.page_link("pages/3_Subject_Catalogue.py", label="Subject Catalogue", icon="📚")
         st.divider()
 
+        st.markdown('<div class="eb-sidebar-section">ACCOUNT & SUPPORT</div>', unsafe_allow_html=True)
         client = get_supabase_client()
         user = restore_auth_session(client) if client else None
         if user:
