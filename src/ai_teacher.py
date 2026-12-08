@@ -77,7 +77,7 @@ def build_system_prompt(
         "identity numbers, addresses or private records. Keep responses age-appropriate. Do not provide sexual "
         "content, self-harm details or instructions for dangerous activities. For safety concerns, respond "
         "supportively and encourage speaking with a trusted adult. Encourage independent learning, academic "
-        "honesty and checking important results.\\n"
+        "honesty and checking important results.\n"
         f"Learner education context (user-provided profile fields): {profile_text}"
     )
     if knowledge_context:
@@ -293,7 +293,7 @@ class OpenAIResponsesProvider:
                             if isinstance(text, str) and text.strip():
                                 parts.append(text.strip())
         if parts:
-            return "\\n".join(parts)
+            return "\n".join(parts)
         raise ValueError("The AI provider returned an empty or unexpected Responses API output.")
 
     def answer(self, messages: list[dict[str, Any]], profile_context: dict[str, Any] | None = None,
@@ -390,7 +390,7 @@ class LocalModelProvider:
                         url = part.get("image_url", {}).get("url", "")
                         if isinstance(url, str) and url.startswith("data:") and "," in url:
                             images.append(url.split(",", 1)[1])
-                row["content"] = "\\n".join(texts)
+                row["content"] = "\n".join(texts)
                 if images:
                     row["images"] = images
             local_messages.append(row)
