@@ -1453,7 +1453,7 @@ elif page == "About EduBridge":
             st.image(photo, use_container_width=True)
             st.markdown(f"#### {title}")
             st.write(description)
-            st.page_link(path, label=label, icon="↗")
+            st.page_link(path, label=label, icon="📖")
 
     st.markdown('<div class="eb-about-section"><span class="eb-about-kicker">04 · HOW TO USE EDUBRIDGE</span></div>', unsafe_allow_html=True)
     st.subheader("A simple five-step learning rhythm")
