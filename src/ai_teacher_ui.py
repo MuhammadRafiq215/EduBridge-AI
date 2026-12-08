@@ -930,15 +930,12 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
     with st.expander("Privacy and safety"):
         st.caption("Profile details are shared only when you opt in. Chat history is saved only when you enable it. Never share passwords, identity numbers or private records. Check important exam facts against official sources.")
     uploaded = None
-    if getattr(provider, "supports_vision", False):
+    if provider is not None and getattr(provider, "supports_vision", False):
         uploaded = st.file_uploader(
             "Attach a question screenshot (PNG, JPEG or WebP; maximum 5 MB)",
             type=["png", "jpg", "jpeg", "webp"],
             key=f"ai_teacher_image_{chat_owner}",
         )
-    else:
-        st.caption("Screenshot input is hidden because image support is not enabled for this configured model.")
-
     question = st.chat_input("Ask your AI Teacher anything about learning...", max_chars=4000)
     if not question:
         question = pending_question
