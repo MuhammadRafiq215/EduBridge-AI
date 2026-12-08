@@ -82,6 +82,7 @@ class LearningIntelligenceEngine:
         *,
         subject: str | None = None,
         level: str | None = None,
+        confidence: int | None = None,
         top_k: int = 4,
     ) -> dict[str, Any]:
         query = _clean(question, 800)
@@ -92,6 +93,11 @@ class LearningIntelligenceEngine:
 
         vector = self.vectorizer.transform([query])
         scores = cosine_similarity(vector, self.matrix).ravel()
+        if confidence is not None and (isinstance(confidence, bool) or not 1 <= int(confidence) <= 5):
+            raise ValueError("Self-reported confidence must be between 1 and 5.")
+        recommended_difficulty = None
+        if confidence is not None:
+            recommended_difficulty = "Foundations" if confidence <= 2 else ("Developing" if confidence == 3 else "Challenge")
         subject_text = _clean(subject, 80).casefold()
         subject_category = SUBJECT_ALIASES.get(subject_text)
         if not subject_category:
@@ -144,6 +150,8 @@ class LearningIntelligenceEngine:
             "subject": _clean(subject, 80),
             "learner_level": _clean(level, 80),
             "teaching_guidance": self.level_guidance(level),
+            "recommended_difficulty": recommended_difficulty,
+            "adaptation_basis": "learner_self_reported_confidence" if confidence is not None else "learner_selected_level",
             "lessons": selected,
             "primary_lesson_id": primary["id"] if primary else None,
             "explicit_prerequisites": primary["prerequisites"] if primary else [],
@@ -187,7 +195,7 @@ class LearningIntelligenceEngine:
         if result.get("status") != "grounded":
             raise ValueError("Retrieve a relevant lesson before generating grounded practice.")
         allowed_difficulty = {"Foundations", "Developing", "Challenge"}
-        allowed_formats = {"Mixed practice", "Recall and explain", "Apply a method", "Find and fix an error"}
+        allowed_formats = {"Mixed practice", "Recall and explain", "Apply a method", "Find and fix an error", "Multiple choice", "Coding exercise", "Step-by-step worked practice"}
         if difficulty not in allowed_difficulty or practice_format not in allowed_formats:
             raise ValueError("Choose a supported practice difficulty and format.")
         return (
@@ -196,7 +204,7 @@ class LearningIntelligenceEngine:
             f"Topic: {result['lessons'][0]['title']}\n"
             f"Level: {result.get('learner_level') or 'not specified'}\n"
             f"Difficulty: {difficulty}\nFormat: {practice_format}\n"
-            "Progress from understanding to application. Give one small hint per question, but do not reveal answers. "
+            "Progress from understanding to application. For Multiple choice, provide four plausible options and one unambiguous best answer but keep the key hidden. For Coding exercise, state the task, input/output expectations and one small hint without unsafe code. For Step-by-step worked practice, ask the learner to complete one step at a time. Give one small hint per question, but do not reveal answers. "
             "Do not invent syllabus alignment, citations or facts outside the supplied context. If the context is "
             "insufficient for a question, choose a safer question that tests only supported material.\n\n"
             + self.format_context(result)
