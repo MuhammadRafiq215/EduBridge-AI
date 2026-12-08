@@ -841,9 +841,79 @@ elif page == "Career pathways":
         "Architecture & Design": ("🎨", "Shape spaces, products and digital experiences around people."),
     }
     icon, tagline = pathway_art.get(selected, ("✨", "Explore a field through curiosity and practical learning."))
+    career_visuals = {
+        "Engineering": "photo-1581091226825-a6a2a5aee158",
+        "Computer Science & AI": "photo-1518770660439-4636190af475",
+        "Medicine & Health Sciences": "photo-1576091160399-112ba8d25d1d",
+        "Economics & Business": "photo-1460925895917-afdab827c52f",
+        "Natural Sciences & Biotechnology": "photo-1532094349884-543bc11b234d",
+        "Social Sciences & Education": "photo-1524178232363-1b5f8f0a0d5f",
+        "Architecture & Design": "photo-1511818966892-d7d671e672a2",
+    }
+    visual_id = career_visuals.get(selected, "photo-1451187580459-43490279c0fa")
     st.markdown(
-        f'<div class="pathway-banner"><div class="pathway-icon">{icon}</div>'
-        f'<h2>{selected}</h2><p>{tagline}</p></div>',
+        """
+        <style>
+        .eb-career-hero {
+          position:relative;isolation:isolate;overflow:hidden;min-height:285px;
+          display:flex;align-items:center;padding:clamp(25px,4vw,43px);
+          margin:12px 0 25px;border-radius:26px;color:#fff;
+          background-position:center,center;background-size:cover;
+          border:1px solid rgba(255,255,255,.22);
+          box-shadow:0 24px 58px rgba(23,39,82,.17);
+          transition:background-position .45s ease,box-shadow .3s ease;
+        }
+        .eb-career-hero:hover {background-position:center,54% center;box-shadow:0 29px 68px rgba(23,39,82,.23)}
+        .eb-career-hero:before {
+          content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+          background:radial-gradient(circle at 82% 20%,rgba(119,239,222,.27),transparent 28%);
+          animation:ebCareerGlow 7s ease-in-out infinite alternate;
+        }
+        .eb-career-hero:after {
+          content:"";position:absolute;z-index:-1;right:8%;top:17%;width:160px;height:160px;
+          border:1px solid rgba(255,255,255,.34);border-radius:50%;
+          box-shadow:0 0 0 22px rgba(255,255,255,.06),0 0 0 46px rgba(255,255,255,.035);
+          animation:ebCareerOrbit 34s linear infinite;
+        }
+        .eb-career-copy{position:relative;z-index:1;max-width:720px}
+        .eb-career-kicker{display:inline-flex;align-items:center;gap:8px;padding:7px 11px;
+          border-radius:999px;border:1px solid rgba(219,255,180,.34);
+          background:rgba(219,255,180,.11);color:#e5ffb4;font-size:10px;
+          font-weight:850;letter-spacing:1.55px}
+        .eb-career-hero h2{color:#fff!important;font-size:clamp(32px,4.2vw,48px)!important;
+          line-height:1.05!important;letter-spacing:-.055em!important;margin:16px 0 10px!important}
+        .eb-career-hero p{color:#e9efff!important;font-size:14px;line-height:1.75;
+          max-width:620px;margin:0}
+        .eb-career-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}
+        .eb-career-tags span{padding:7px 11px;border-radius:999px;
+          border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.12);
+          color:#fff;font-size:10px;font-weight:750;backdrop-filter:blur(10px)}
+        .eb-career-note{padding:15px 18px;margin:0 0 20px;border-radius:16px;
+          border:1px solid #dfe7f3;background:linear-gradient(110deg,#f0f2ff,#eaf9f7);
+          color:#52617d;font-size:13px;line-height:1.7}
+        .eb-career-note strong{color:#283c77}
+        @keyframes ebCareerGlow{from{opacity:.5;transform:translateX(-.5%)}to{opacity:1;transform:translateX(.5%)}}
+        @keyframes ebCareerOrbit{to{transform:rotate(360deg)}}
+        @media(max-width:700px){
+          .eb-career-hero{min-height:235px;padding:23px 19px;border-radius:20px;background-position:center,62% center}
+          .eb-career-hero:after{right:-80px;opacity:.55}
+          .eb-career-hero h2{font-size:clamp(29px,8vw,38px)!important}
+        }
+        @media(prefers-reduced-motion:reduce){
+          .eb-career-hero:before,.eb-career-hero:after{animation:none!important}
+          .eb-career-hero{transition:none!important}
+        }
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+    st.markdown(
+        f'<section class="eb-career-hero" style="background-image:linear-gradient(105deg,rgba(13,22,52,.96),rgba(37,53,113,.84) 58%,rgba(13,126,132,.56)),url(https://images.unsplash.com/{visual_id}?auto=format&fit=crop&w=2000&q=88)">'
+        f'<div class="eb-career-copy"><span class="eb-career-kicker">✦ CAREER DISCOVERY · EXPLORE WITHOUT PRESSURE</span>'
+        f'<h2>{icon} {selected}</h2><p>{tagline} Explore the possibilities, build useful foundations and choose a small next step at your own pace.</p>'
+        f'<div class="eb-career-tags"><span>◎ Subject connections</span><span>↗ Degree directions</span><span>✦ Starter projects</span></div>'
+        f'</div></section>'
+        '<div class="eb-career-note"><strong>There is no single “right” path.</strong> Use these ideas to explore and ask better questions—not as a suitability score, a promise of admission or a fixed career recommendation. Requirements vary, so verify details with official institutions.</div>',
         unsafe_allow_html=True,
     )
     st.markdown("### Your field at a glance")
