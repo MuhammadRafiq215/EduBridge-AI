@@ -20,7 +20,7 @@ from src.specification_engine import (
 from src.student_navigator import build_navigation_plan, build_student_snapshot
 from src.offline_navigator import OfflineNavigator
 from src.global_education import get_subject_options
-from src.guided_practice import (build_offline_practice_scaffold, build_practice_generation_prompt, normalise_practice_attempt, normalise_practice_request)
+from src.guided_practice import (build_offline_practice_scaffold, build_practice_generation_prompt, build_practice_feedback_prompt, normalise_practice_attempt, normalise_practice_request)
 
 
 
@@ -630,11 +630,8 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
                         [
                             {"role": "user", "content": build_practice_generation_prompt(request)},
                             {"role": "assistant", "content": active["question_set"]},
-                            {"role": "user", "content": (
-                                "Here is my attempt. Give supportive, age-appropriate formative feedback. "
-                                "Identify what is clear, explain one improvement, show a worked correction only "
-                                "where justified, and give one small next question. Do not assign a formal grade.\n\n"
-                                + attempt["answer"]
+                            {"role": "user", "content": build_practice_feedback_prompt(
+                                request, active["question_set"], attempt["answer"]
                             )},
                         ],
                         knowledge_context=active.get("evidence"),
