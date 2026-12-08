@@ -36,6 +36,56 @@ def _learning_intelligence_engine() -> LearningIntelligenceEngine:
     return LearningIntelligenceEngine(_offline_navigator_engine())
 
 
+def _render_learning_map(result: dict) -> None:
+    """Render a compact, responsive visual map of retrieved lesson connections."""
+    lessons = result.get("lessons", []) if isinstance(result, dict) else []
+    if not lessons:
+        return
+    cards = []
+    for index, lesson in enumerate(lessons[:4]):
+        title = html.escape(str(lesson.get("title", "Learning note")))
+        category = html.escape(str(lesson.get("category", "general")).replace("_", " ").title())
+        concepts = lesson.get("concepts", [])[:3]
+        tags = "".join(
+            f'<span class="eb-li-tag">{html.escape(str(item))}</span>' for item in concepts
+        )
+        primary = "Primary match" if index == 0 else "Related lesson"
+        cards.append(
+            f'<article class="eb-li-node"><div class="eb-li-meta">{primary} · {category}</div>'
+            f'<h4>{title}</h4><div class="eb-li-tags">{tags or "<span class=\'eb-li-tag\'>Concept details not recorded</span>"}</div></article>'
+        )
+    st.markdown(
+        """
+        <style>
+        .eb-li-map{margin:12px 0 18px;padding:17px;border:1px solid rgba(116,133,190,.22);
+          border-radius:20px;background:linear-gradient(135deg,rgba(99,102,241,.055),rgba(20,184,166,.055))}
+        .eb-li-heading{font-size:13px;font-weight:800;letter-spacing:.02em;margin:0 0 12px;color:inherit}
+        .eb-li-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+        .eb-li-node{min-width:0;padding:14px;border-radius:14px;border:1px solid rgba(125,139,185,.24);
+          background:rgba(255,255,255,.78);animation:ebLiRise .45s ease both}
+        .eb-li-node:nth-child(2){animation-delay:.06s}.eb-li-node:nth-child(3){animation-delay:.12s}
+        .eb-li-node:nth-child(4){animation-delay:.18s}
+        .eb-li-meta{font-size:10px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;
+          color:#5967a7;margin-bottom:7px}
+        .eb-li-node h4{font-size:14px;line-height:1.35;margin:0 0 10px;color:#172044}
+        .eb-li-tags{display:flex;flex-wrap:wrap;gap:5px}
+        .eb-li-tag{font-size:10px;padding:4px 7px;border-radius:999px;background:#edf1ff;color:#394b83}
+        @keyframes ebLiRise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+        @media(prefers-reduced-motion:reduce){.eb-li-node{animation:none}}
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+    st.markdown(
+        '<section class="eb-li-map"><div class="eb-li-heading">Learning connections · Local knowledge library</div>'
+        f'<div class="eb-li-grid">{"".join(cards)}</div></section>',
+        unsafe_allow_html=True,
+    )
+    prerequisites = result.get("explicit_prerequisites", [])
+    if prerequisites:
+        st.caption("Prerequisites explicitly recorded in the library: " + ", ".join(map(str, prerequisites)))
+
+
 def _build_subject_options(profile_subjects=None) -> list[str]:
     """Combine the international subject catalogue with a learner's own subjects."""
     personal = profile_subjects if isinstance(profile_subjects, list) else []
@@ -297,6 +347,7 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
                     top_k=4,
                 )
                 learning_context = learning_engine.format_context(learning_retrieval)
+                _render_learning_map(learning_retrieval)
                 # The configured provider is accepted only if EduBridge has its
                 # tested input/output moderation path enabled.
                 if navigator_generation_ready:
@@ -317,13 +368,6 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
                             f"Title: {learning_reference.get('title', 'Learning note')}\n"
                             f"Reviewed explanation: {learning_reference.get('answer', '')}"
                         )
-                    if learning_retrieval.get("lessons"):
-                        with st.expander("Explore connected lessons", expanded=False):
-                            st.caption("These are related library matches. A prerequisite is shown only when it is explicitly recorded.")
-                            for lesson in learning_retrieval["lessons"]:
-                                st.markdown(f"**{html.escape(lesson['title'])}** · {html.escape(lesson['category'].replace('_', ' ').title())}")
-                            if learning_retrieval.get("explicit_prerequisites"):
-                                st.caption("Recorded prerequisites: " + ", ".join(learning_retrieval["explicit_prerequisites"]))
                     with st.spinner("Preparing a step-by-step explanation…"):
                         response = navigator_provider.answer(
                             nav_messages[-13:],
@@ -1029,6 +1073,7 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                         top_k=4,
                     )
                     learning_context = learning_engine.format_context(learning_retrieval)
+                    _render_learning_map(learning_retrieval)
 
                     if provider is None:
                         exam_terms = (
@@ -1124,13 +1169,6 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                                             f"Reviewed {record.get('reviewed_on', 'date not recorded')}  \n"
                                             f"[Open official source]({source_url})"
                                         )
-                    if learning_retrieval.get("lessons"):
-                        with st.expander("Explore connected lessons", expanded=False):
-                            st.caption("Related matches from the local learning library; these are not automatically official prerequisites.")
-                            for lesson in learning_retrieval["lessons"]:
-                                st.markdown(f"**{html.escape(lesson['title'])}** · {html.escape(lesson['category'].replace('_', ' ').title())}")
-                            if learning_retrieval.get("explicit_prerequisites"):
-                                st.caption("Recorded prerequisites: " + ", ".join(learning_retrieval["explicit_prerequisites"]))
                     st.session_state.ai_teacher_messages.append({"role": "assistant", "content": answer})
                     if persist_history and supabase and user_id:
                         try:
