@@ -11,7 +11,7 @@ class TestOfflineNavigator(unittest.TestCase):
     def test_trains_a_broader_local_knowledge_library(self):
         metadata = self.engine.metadata
         self.assertEqual(metadata["runtime"], "local_only")
-        self.assertGreaterEqual(metadata["knowledge_cards"], 75)
+        self.assertGreaterEqual(metadata["knowledge_cards"], 82)
         self.assertGreaterEqual(metadata["training_examples"], 250)
         self.assertGreaterEqual(metadata["intent_categories"], 10)
         self.assertGreaterEqual(len(metadata["knowledge_categories"]), 12)
@@ -42,6 +42,14 @@ class TestOfflineNavigator(unittest.TestCase):
         self.assertEqual(self.engine.answer("  ")["status"], "needs_question")
         self.assertEqual(self.engine.answer("x" * 801)["status"], "too_long")
 
+
+
+    def test_quadratic_functions_have_a_dedicated_explanation(self):
+        result = self.engine.answer("Explain quadratic functions in simple words")
+        self.assertEqual(result["status"], "answered", result)
+        self.assertEqual(result["category"], "mathematics")
+        self.assertIn("parabola", result["answer"].lower())
+        self.assertIn("vertex", result["answer"].lower())
 
 if __name__ == "__main__":
     unittest.main()

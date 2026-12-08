@@ -156,120 +156,194 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
     session_entries = st.session_state.setdefault("topic_progress_session", [])
     combined_entries = (saved_entries + session_entries)[-300:]
 
-    focus_options = ["Let EduBridge choose"] + _build_subject_options(snapshot["subjects"])
-    focus = st.selectbox(
-        "Choose a subject to focus on",
-        focus_options,
-        key=f"navigator_focus_subject_{topic_owner}",
-        help="Search the catalogue or choose a subject you added to your profile.",
-    )
-    focus_subject = None if focus == "Let EduBridge choose" else focus
-    intent = st.radio(
-        "What would help you most right now?",
-        ["Understand a concept", "Practise questions", "Review a topic", "Explore careers"],
-        horizontal=True,
-        key=f"navigator_intent_{topic_owner}",
-    )
-    available_time = st.selectbox(
-        "Time available today",
-        ["10 minutes", "20 minutes", "30 minutes", "45 minutes", "1 hour"],
-        index=2,
-        key=f"navigator_time_{topic_owner}",
-    )
+    # Keep personal planning controls secondary so the learning conversation is the main event.
+    with st.expander("Personalise this learning session", expanded=False):
+        focus_options = ["Let EduBridge choose"] + _build_subject_options(snapshot["subjects"])
+        focus = st.selectbox(
+            "Choose a subject to focus on",
+            focus_options,
+            key=f"navigator_focus_subject_{topic_owner}",
+            help="Search the catalogue or choose a subject you added to your profile.",
+        )
+        focus_subject = None if focus == "Let EduBridge choose" else focus
+        intent = st.radio(
+            "What would help you most right now?",
+            ["Understand a concept", "Practise questions", "Review a topic", "Explore careers"],
+            horizontal=True,
+            key=f"navigator_intent_{topic_owner}",
+        )
+        available_time = st.selectbox(
+            "Time available today",
+            ["10 minutes", "20 minutes", "30 minutes", "45 minutes", "1 hour"],
+            index=2,
+            key=f"navigator_time_{topic_owner}",
+        )
+    if "focus_subject" not in locals():
+        focus_subject = None
+        intent = "Understand a concept"
+        available_time = "30 minutes"
 
-    # A unified learning-library surface with clear visual hierarchy and calmer colours.
     st.markdown("""
     <style>
-    .eb-nav-library{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:20px 0 17px}
-    .eb-nav-library-card{min-height:142px;display:flex;flex-direction:column;justify-content:flex-end;padding:16px;border:1px solid #e4e7f0;border-radius:17px;overflow:hidden;
-      background-position:center;background-size:cover;box-shadow:0 8px 22px rgba(28,38,70,.07);position:relative;isolation:isolate}
-    .eb-nav-library-card:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(15,24,48,.82),rgba(15,24,48,.03) 85%)}
-    .eb-nav-library-card strong{color:#fff;font-size:14px;letter-spacing:-.01em}
-    .eb-nav-library-card span{color:#e7edf9;font-size:11px;line-height:1.5;margin-top:3px}
-    .eb-nav-question-panel{padding:18px 19px 14px;margin:7px 0 12px;border:1px solid #e1e5ef;border-radius:18px;background:linear-gradient(145deg,#fbfbff 0%,#f4f7fb 100%);box-shadow:0 8px 22px rgba(30,42,75,.045)}
-    .eb-nav-question-panel h3{margin:0 0 5px!important;font-size:20px!important;color:#202b48!important}
-    .eb-nav-question-panel p{margin:0;color:#68748b;font-size:12px;line-height:1.65}
-    .eb-offline-answer{padding:20px 22px;margin:13px 0 16px;border:1px solid #dce5e8;border-radius:17px;
-      background:linear-gradient(145deg,#f7fbfa 0%,#f7f8ff 100%);box-shadow:0 9px 25px rgba(23,39,82,.045)}
-    .eb-offline-answer h4{margin:7px 0 9px!important;color:#24315c!important;font-size:19px!important}
-    .eb-offline-answer p{margin:0;color:#4f5e78;line-height:1.8;font-size:13px;white-space:normal}
-    .eb-nav-answer-label{font-size:10px;letter-spacing:1.2px;text-transform:uppercase;font-weight:850;color:#5d61b8}
-    .stApp [data-testid="stTextInput"] input{background:#fff!important;border:1px solid #d8deea!important;color:#202b48!important;min-height:48px}
-    .stApp [data-testid="stTextInput"] input:focus{border-color:#7d83ce!important;box-shadow:0 0 0 3px rgba(125,131,206,.12)!important}
-    @media(max-width:760px){.eb-nav-library{grid-template-columns:1fr}.eb-nav-library-card{min-height:112px}}
+    .eb-nav-chat-shell{max-width:980px;margin:18px auto 12px;padding:clamp(15px,2.5vw,25px);
+      border:1px solid #e2e7f0;border-radius:22px;background:linear-gradient(145deg,#fff 0%,#fbfcff 70%,#f4fbfa 100%);
+      box-shadow:0 14px 38px rgba(27,39,75,.06)}
+    .eb-nav-chat-heading{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+    .eb-nav-chat-avatar{width:42px;height:42px;display:grid;place-items:center;border-radius:14px;
+      background:linear-gradient(145deg,#e9eaff,#ddf7f1);color:#3c479e;font-size:20px;font-weight:900}
+    .eb-nav-chat-heading strong{display:block;color:#202b48;font-size:15px}
+    .eb-nav-chat-heading small{display:block;color:#718097;font-size:11px;margin-top:2px}
+    .eb-nav-source-strip{margin:10px auto 17px;max-width:980px;padding:13px 16px;border:1px solid #dce5ee;
+      border-radius:15px;background:#f7fafc;color:#53647b}
+    .eb-nav-source-strip strong{display:block;color:#273650;font-size:12px;margin-bottom:4px}
+    .eb-nav-source-strip p{margin:0;font-size:11px;line-height:1.6}
+    div[data-testid="stChatMessage"]{max-width:980px;margin-inline:auto;border:1px solid #e6eaf2;
+      border-radius:18px;padding:15px 18px;background:#fff;box-shadow:0 7px 20px rgba(26,38,70,.035)}
+    div[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"]{line-height:1.78;color:#33415a}
+    div[data-testid="stChatInput"]{max-width:980px;margin:12px auto 20px;border:1px solid #ccd5e5;
+      border-radius:18px;background:#fff;box-shadow:0 10px 28px rgba(28,41,78,.065)}
+    div[data-testid="stChatInput"] textarea{color:#25334c!important}
+    .eb-nav-suggestion{padding:12px 13px;border:1px solid #e4e8f0;border-radius:14px;background:#fff;
+      color:#46556c;font-size:11px;line-height:1.5}
+    @media(max-width:700px){div[data-testid="stChatMessage"]{padding:11px 12px}.eb-nav-chat-shell{border-radius:17px}}
     </style>
-    <div class="eb-nav-library">
-      <div class="eb-nav-library-card" style="background-image:url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=82')"><strong>Understand concepts</strong><span>Build foundations across core subjects</span></div>
-      <div class="eb-nav-library-card" style="background-image:url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=82')"><strong>Study with purpose</strong><span>Plan, recall, practise and reflect</span></div>
-      <div class="eb-nav-library-card" style="background-image:url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=82')"><strong>Explore technology</strong><span>Computer science, data and digital skills</span></div>
-    </div>
-    <section class="eb-nav-question-panel">
-      <h3>Ask your learning question</h3>
-      <p>Use a complete question and include the subject or topic when it helps. EduBridge searches its bundled learning library and reviewed local exam records.</p>
+    <section class="eb-nav-chat-shell">
+      <div class="eb-nav-chat-heading"><div class="eb-nav-chat-avatar">✦</div>
+      <div><strong>EduBridge Learning Assistant</strong><small>Ask a question, explore an idea or continue a lesson</small></div></div>
     </section>
     """, unsafe_allow_html=True)
 
-    try:
-        offline_engine = _offline_navigator_engine()
-        engine_meta = offline_engine.metadata
-        st.caption(
-            f"Knowledge library · {engine_meta['knowledge_cards']} curated cards · "
-            f"{engine_meta['training_examples']} training phrases · "
-            f"{engine_meta['intent_categories']} subject and learning categories · local retrieval"
-        )
-    except (OSError, ValueError, TypeError) as exc:
-        offline_engine = None
-        st.warning(f"The built-in Navigator library could not be loaded: {exc}")
+    navigator_provider = _configured_provider()
+    navigator_generation_ready = (
+        navigator_provider is not None
+        and getattr(navigator_provider, "moderation_enabled", False) is True
+    )
+    if navigator_generation_ready:
+        st.caption("Generative tutor connected · reviewed input and output moderation enabled.")
+    else:
+        st.caption("Curated local explanations are available now. Generative tutoring stays paused until an authorised adult configures an eligible provider with tested safety screening.")
 
-    with st.form(f"offline_navigator_form_{topic_owner}", clear_on_submit=False):
-        offline_question = st.text_input(
-            "Your question",
-            max_chars=800,
-            placeholder="For example: Explain Newton's second law with a simple example",
-            key=f"offline_navigator_input_{topic_owner}",
-        )
-        offline_submit = st.form_submit_button("Search the learning library  →", type="primary", use_container_width=True)
-    result_key = f"offline_navigator_result_{topic_owner}"
-    if offline_submit:
-        if not offline_question.strip():
-            st.warning("Enter a question first.")
-        elif offline_engine is None:
-            st.error("The offline answer engine is not available in this session.")
-        else:
-            with st.spinner("Finding the closest reviewed learning explanation..."):
-                st.session_state[result_key] = offline_engine.answer(
-                    offline_question,
+    st.markdown(
+        f'<section class="eb-nav-source-strip"><strong>📚 Trusted study sources</strong>'
+        f'<p>{html.escape(str(coverage.get("coverage_warning", "Source coverage varies by qualification and subject.")))} '
+        f'{coverage.get("specification_verified", 0)} verified specifications · {coverage.get("source_records", 0)} source records. '
+        'Official records are used for exam-specific claims; general explanations are clearly distinguished from verified syllabus rules.</p></section>',
+        unsafe_allow_html=True,
+    )
+
+    nav_messages_key = f"student_navigator_messages_{topic_owner}"
+    nav_owner_key = "student_navigator_owner"
+    if st.session_state.get(nav_owner_key) != topic_owner:
+        st.session_state[nav_messages_key] = []
+        st.session_state[nav_owner_key] = topic_owner
+    nav_messages = st.session_state.setdefault(nav_messages_key, [])
+
+    prompt_cols = st.columns(3)
+    starter_prompts = [
+        ("Explain a concept", "Explain quadratic functions in simple words, with a worked example."),
+        ("Show me an example", "Teach me one concept step by step and show a worked example."),
+        ("Test my understanding", "Give me one short question on a topic I am learning. Wait for my answer before explaining."),
+    ]
+    for idx, (label, prompt) in enumerate(starter_prompts):
+        with prompt_cols[idx]:
+            if st.button(label, key=f"navigator_starter_{topic_owner}_{idx}", use_container_width=True):
+                st.session_state[f"navigator_pending_{topic_owner}"] = prompt
+                st.rerun()
+
+    for message in nav_messages:
+        if message.get("role") in {"user", "assistant"}:
+            with st.chat_message(message["role"]):
+                st.markdown(message.get("content", ""))
+
+    pending_question = st.session_state.pop(f"navigator_pending_{topic_owner}", None)
+    question = st.chat_input("Message EduBridge… ask about any subject or topic", key=f"navigator_chat_input_{topic_owner}", max_chars=4000)
+    if not question:
+        question = pending_question
+
+    if question:
+        user_message = {"role": "user", "content": question}
+        nav_messages.append(user_message)
+        with st.chat_message("user"):
+            st.markdown(question)
+        with st.chat_message("assistant"):
+            try:
+                spec_query = SpecificationQuery(
+                    question=question,
                     jurisdiction=snapshot.get("country"),
                     qualification=snapshot.get("qualification"),
-                    subject=focus_subject,
+                    awarding_body=snapshot.get("board"),
+                    subject=focus_subject or (snapshot.get("subjects") or [None])[0],
+                    exam_year=snapshot.get("exam_year"),
+                    exam_series=snapshot.get("exam_series"),
                 )
-    offline_result = st.session_state.get(result_key)
-    if isinstance(offline_result, dict):
-        status = offline_result.get("status")
-        if status == "answered":
-            st.markdown(
-                f'<section class="eb-offline-answer"><div class="eb-nav-answer-label">LEARNING LIBRARY · {html.escape(str(offline_result.get("category", "learning")).replace("_", " ").upper())}</div>'
-                f'<h4>{html.escape(str(offline_result.get("title", "Learning guidance")))}</h4>'
-                f'<p>{html.escape(str(offline_result.get("answer", "")))}</p></section>',
-                unsafe_allow_html=True,
-            )
-            st.caption("Answer retrieved from a curated local knowledge card. It is not a live generated response; check subject-specific requirements against your current course materials.")
-        elif status == "official_records":
-            st.info(offline_result.get("answer", "Local source records found."))
-            for record in offline_result.get("sources", []):
-                with st.expander(str(record.get("title", "Source record"))):
-                    st.caption(f"{record.get('publisher', 'Publisher not recorded')} · {record.get('jurisdiction', 'Jurisdiction not recorded')} · {record.get('qualification', 'Qualification not recorded')}")
-                    for note in record.get("matched_notes", record.get("verified_notes", [])):
-                        st.markdown(f"- {note}")
-                    source_url = str(record.get("source_url", ""))
-                    if source_url.startswith("https://"):
-                        st.markdown(f"[Open the official source]({source_url})")
-            st.caption("These are locally stored source excerpts, not a generated lesson. Verify the exact qualification and exam session.")
-        else:
-            st.warning(offline_result.get("answer", "No reliable match was found."))
-        if st.button("Clear answer", key=f"clear_offline_navigator_{topic_owner}"):
-            st.session_state.pop(result_key, None)
-            st.rerun()
+                records = retrieve_specifications(spec_query)
+                catalogue = find_subject_catalogue(
+                    spec_query.subject or "",
+                    jurisdiction=spec_query.jurisdiction,
+                    qualification=spec_query.qualification,
+                ) if spec_query.subject else []
+                evidence = build_specification_context(records, spec_query, catalogue)
+                # The configured provider is accepted only if EduBridge has its
+                # tested input/output moderation path enabled.
+                if navigator_generation_ready:
+                    with st.spinner("Preparing a step-by-step explanation…"):
+                        response = navigator_provider.answer(
+                            nav_messages[-13:],
+                            profile_context=None,
+                            knowledge_context=evidence,
+                        )
+                    source_lines = []
+                    for record in records:
+                        source_url = str(record.get("source_url", ""))
+                        if source_url.startswith("https://"):
+                            source_lines.append(f"- [{record.get('title', 'Official source')}]({source_url})")
+                    if source_lines:
+                        response += "\n\n**Trusted sources**\n" + "\n".join(source_lines)
+                    st.markdown(response)
+                    nav_messages.append({"role": "assistant", "content": response})
+                else:
+                    with st.spinner("Searching the reviewed learning library…"):
+                        local_result = _offline_navigator_engine().answer(
+                            question,
+                            jurisdiction=snapshot.get("country"),
+                            qualification=snapshot.get("qualification"),
+                            subject=focus_subject or spec_query.subject,
+                        )
+                    if local_result.get("status") == "answered":
+                        response = (
+                            f"### {local_result.get('title', 'Learning explanation')}\n\n"
+                            f"{local_result.get('answer', '')}\n\n"
+                            "_This explanation comes from EduBridge's reviewed local learning library. "
+                            "Live generative tutoring is not connected in this deployment yet._"
+                        )
+                    elif records:
+                        response = "**I found relevant trusted study records, but not a ready-made lesson.**\n\n"
+                        for record in records:
+                            response += (
+                                f"- **{record.get('title', 'Official source')}** — "
+                                f"{record.get('publisher', 'Publisher not recorded')} · "
+                                f"{record.get('qualification', 'Qualification not recorded')}\n"
+                            )
+                            url = str(record.get("source_url", ""))
+                            if url.startswith("https://"):
+                                response += f"  [Open source]({url})\n"
+                    else:
+                        response = (
+                            "I couldn't find a sufficiently close explanation in the local learning library, "
+                            "so I won't guess. Try adding the subject or a key term. "
+                            "Generative tutoring becomes available when an eligible, adult-supervised provider "
+                            "with tested input and output safety screening is configured."
+                        )
+                    st.markdown(response)
+                    nav_messages.append({"role": "assistant", "content": response})
+            except (RuntimeError, ValueError, OSError, KeyError, TypeError) as exc:
+                st.error(f"EduBridge could not complete that request: {exc}")
+                nav_messages.append({"role": "assistant", "content": "I couldn't complete that request. Please try again later or check the trusted study sources above."})
+        st.rerun()
+
+    if nav_messages and st.button("Clear this conversation", key=f"clear_navigator_chat_{topic_owner}"):
+        st.session_state[nav_messages_key] = []
+        st.rerun()
 
     planning_snapshot = dict(snapshot)
     if focus_subject and focus_subject not in planning_snapshot["subjects"]:
@@ -815,13 +889,18 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                 st.markdown(message.get("content", ""))
 
     provider = _configured_provider()
+    if provider is not None and getattr(provider, "moderation_enabled", False) is not True:
+        st.session_state["ai_provider_configuration_error"] = (
+            "Student-facing generation is paused for this provider until tested input and output safety screening is available."
+        )
+        provider = None
     provider_error = st.session_state.pop("ai_provider_configuration_error", None)
     if provider is None:
         if provider_error:
             st.error(f"AI provider configuration needs attention: {provider_error}")
         st.info("Study tools are available. Live AI tutoring is not connected yet.")
-        st.markdown("### 📚 Search trusted study sources")
-        st.caption("Find reviewed exam and qualification information. This mode does not generate AI answers.")
+        st.markdown("### 📚 Trusted study sources")
+        st.caption("Reviewed examination and qualification records appear here when a close match exists. General learning explanations are available from the local learning library.")
         offline_question = st.chat_input("Search reviewed exam and qualification information...", max_chars=4000)
         if offline_question:
             st.session_state.ai_teacher_messages.append({"role": "user", "content": offline_question})
@@ -867,21 +946,33 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                                     f"[Open official source]({record.get('source_url', '')})",
                                 ])
                             answer = "\n".join(reply_lines)
-                        elif offline_catalogue:
-                            answer = (
-                                "**A subject catalogue mention was found, but no reviewed specification matched.**\n\n"
-                                + "\n".join(
-                                    f"- {item.get('system')} · {item.get('qualification')} · {item.get('status')} — {item.get('note')}"
-                                    for item in offline_catalogue
-                                )
-                                + "\n\nA catalogue entry is not a full syllabus or proof of current assessment rules."
-                            )
                         else:
-                            answer = (
-                                "I couldn't find a matching reviewed source in the current EduBridge registry. "
-                                "Try adding the awarding body, qualification, subject and exam session above. "
-                                "This offline mode cannot provide a generated lesson; a configured model is required for conversational tutoring."
+                            local_lesson = _offline_navigator_engine().answer(
+                                offline_question,
+                                jurisdiction=context.get("country"),
+                                qualification=context.get("qualification"),
+                                subject=context.get("subject"),
                             )
+                            if local_lesson.get("status") == "answered":
+                                answer = (
+                                    f"**{local_lesson.get('title', 'Learning explanation')}**\n\n"
+                                    f"{local_lesson.get('answer', '')}\n\n"
+                                    "_This is a curated local explanation, not an exam-board ruling or a live generated response._"
+                                )
+                            elif offline_catalogue:
+                                answer = (
+                                    "**A subject catalogue mention was found, but no reviewed specification matched.**\n\n"
+                                    + "\n".join(
+                                        f"- {item.get('system')} · {item.get('qualification')} · {item.get('status')} — {item.get('note')}"
+                                        for item in offline_catalogue
+                                    )
+                                    + "\n\nA catalogue entry is not a full syllabus or proof of current assessment rules."
+                                )
+                            else:
+                                answer = (
+                                    "No matching reviewed exam source or sufficiently close local learning explanation was found. "
+                                    "Try adding a subject or key concept. Exam-specific requirements should always be checked against the awarding body's current official documents."
+                                )
                         st.markdown(answer)
                         st.session_state.ai_teacher_messages.append({"role": "assistant", "content": answer})
                         if persist_history and supabase and user_id:
@@ -892,8 +983,6 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                     except (RuntimeError, ValueError, OSError, KeyError) as exc:
                         st.error(f"Offline source search could not be completed: {exc}")
             st.rerun()
-        with st.expander("How this study mode works"):
-            st.write("This workspace can search reviewed examination records and official links. The local source helper retrieves stored evidence; it does not claim to generate a full lesson. The built-in Student Navigator separately provides curated explanations across its learning library.")
         st.caption("Keep passwords, identity numbers and private records out of learning questions. Check important examination requirements against the relevant official source.")
         return
 

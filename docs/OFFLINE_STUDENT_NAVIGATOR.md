@@ -1,8 +1,12 @@
 # Offline Student Navigator
 
+## How the Navigator works
+
+The Student Navigator now presents a conversational chat interface. If an adult-configured hosted provider has EduBridge's reviewed input-and-output moderation path enabled, the chat can generate original step-by-step explanations and use recent conversation turns as context. Without that approved provider, it falls back to the curated local library below. The UI never describes a retrieved card as a generated answer.
+
 ## What runs locally
 
-The Student Navigator's built-in Q&A path uses two small scikit-learn components trained or indexed from files shipped in this repository:
+The local fallback uses two small scikit-learn components trained or indexed from files shipped in this repository:
 
 1. A TF-IDF + Logistic Regression intent classifier is fitted from the phrase examples in `data/navigator/offline_knowledge.json` when the process first loads the engine.
 2. A TF-IDF retrieval index is fitted over the curated knowledge cards in that same file. The best matching card supplies a pre-written explanation; the system does not ask a hosted model to write an answer.
@@ -13,13 +17,13 @@ No API key, hosted model, internet request or external inference service is requ
 
 ## Current starter dataset
 
-- 81 curated knowledge cards.
+- 82 curated knowledge cards.
 - 264 labelled example phrases used to fit the intent classifier.
 - 14 learning categories: study planning, active learning, exam revision, concept learning, computer science, career exploration, mathematics, physics, chemistry, biology, data science, research skills, English language and digital literacy.
 - Original explanations covering core concepts, study methods, source evaluation, responsible AI use and portfolio planning.
 - Source-registry retrieval for exam-specific questions when a sufficiently relevant reviewed record exists.
 
-The expanded library is a broader general-education reference, not a complete school curriculum, a full set of exam-board specifications, or a generative tutor. More cards improve topic coverage, but they do not automatically guarantee correctness; answers still require editorial review and subject-specific verification. Similarity scores measure text overlap, not answer accuracy. The classifier's predicted intent is a routing signal, not a validated psychological or academic assessment.
+The expanded library is a broader general-education reference, not a complete school curriculum or a full set of exam-board specifications. More cards improve topic coverage, but they do not automatically guarantee correctness; answers still require editorial review and subject-specific verification. The generative chat is a separate capability and remains unavailable until an eligible adult-supervised provider with tested input/output screening is configured. Similarity scores measure text overlap, not answer accuracy. The classifier's predicted intent is a routing signal, not a validated psychological or academic assessment.
 
 ## Answer policy
 
@@ -43,10 +47,10 @@ Do not scrape or copy complete copyrighted textbooks, exam papers, paid course m
 
 ## Interface and answer experience
 
-The Student Navigator now uses a consistent learning-studio palette, a clearer question panel, subject imagery, and answer cards that distinguish curated explanations from locally retrieved official records. The sidebar includes a wider workspace selector and a contextual image for the selected workspace. The Welcome page introduces AI Teacher as a learning space without foregrounding provider implementation details; the Dashboard includes additional learning imagery.
+The Student Navigator now uses a modern conversational layout with chat bubbles, a persistent conversation within the browser session, suggested learning prompts, a clear message composer, and a trusted-study-sources panel above the conversation. It distinguishes generated responses from curated local explanations and retrieved official records. The sidebar includes a wider workspace selector and a contextual image for the selected workspace. The Welcome page introduces AI Teacher as a learning space without foregrounding provider implementation details; the Dashboard includes additional learning imagery.
 
 The AI Teacher page no longer displays a copy-paste local provider configuration snippet or a visible 120-second timeout setting. Provider configuration remains a deployment concern rather than a student-facing task.
 
 ## Limitations and future work
 
-This is an explainable retrieval prototype, not a locally trained foundation model. To support broader open-ended explanations without an API, a separate local language model would need to run on the same machine or server and would bring hardware, latency, safety and maintenance requirements. The Streamlit Cloud deployment cannot access a model running on a learner's own laptop through localhost. The current offline Navigator intentionally stays small, deterministic and transparent.
+The bundled fallback remains an explainable retrieval system, not a locally trained foundation model. Generative answers depend on a separately configured provider. Student-facing generation is gated on the provider's reviewed input/output moderation capability; generic OpenAI-compatible endpoints and local models without that screening are deliberately not enabled. Provider credentials must be managed by an authorised adult in deployment secrets, never by students in source code or chat. The Streamlit Cloud deployment cannot access a model running on a learner's own laptop through localhost.
