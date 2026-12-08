@@ -43,5 +43,13 @@ class TestOfflineNavigator(unittest.TestCase):
         self.assertEqual(self.engine.answer("x" * 801)["status"], "too_long")
 
 
+
+    def test_quadratic_functions_have_a_dedicated_explanation(self):
+        result = self.engine.answer("Explain quadratic functions in simple words")
+        self.assertEqual(result["status"], "answered", result)
+        self.assertEqual(result["category"], "mathematics")
+        self.assertIn("parabola", result["answer"].lower())
+        self.assertIn("vertex", result["answer"].lower())
+
 if __name__ == "__main__":
     unittest.main()
