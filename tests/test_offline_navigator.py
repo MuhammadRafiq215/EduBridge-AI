@@ -62,7 +62,7 @@ class TestOfflineNavigator(unittest.TestCase):
             ("What is negative feedback in homeostasis?", "biology", "receptors"),
             ("How does a left join work in SQL?", "computer_science", "left join"),
             ("Why do I need cross validation?", "data_science", "cross-validation"),
-            ("How do I reference sources and avoid plagiarism?", "research_skills", "attribution"),
+            ("How do I reference sources and avoid plagiarism?", "research_skills", "acknowledging"),
             ("How do I make an argument with a thesis statement?", "english_language", "thesis"),
             ("How do I check if online information is true?", "digital_literacy", "source"),
             ("How do I build a good GitHub portfolio?", "career_exploration", "readme"),
