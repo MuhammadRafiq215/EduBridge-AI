@@ -12,8 +12,8 @@ class TestOfflineNavigator(unittest.TestCase):
         metadata = self.engine.metadata
         self.assertEqual(metadata["runtime"], "local_only")
         self.assertEqual(metadata["retrieval_strategy"], "focused_plus_full_text_and_character_ngrams")
-        self.assertGreaterEqual(metadata["knowledge_cards"], 620)
-        self.assertGreaterEqual(metadata["training_examples"], 1470)
+        self.assertGreaterEqual(metadata["knowledge_cards"], 720)
+        self.assertGreaterEqual(metadata["training_examples"], 1510)
         self.assertGreaterEqual(metadata["intent_categories"], 10)
         self.assertGreaterEqual(len(metadata["knowledge_categories"]), 12)
 
@@ -143,6 +143,24 @@ class TestOfflineNavigator(unittest.TestCase):
         self.assertEqual(result["category"], "mathematics")
         self.assertIn("parabola", result["answer"].lower())
         self.assertIn("vertex", result["answer"].lower())
+
+
+
+    def test_third_subject_expansion_retrieves_new_foundation_topics(self):
+        cases = [
+            ("What does log base 2 of 8 mean?", "mathematics", "exponent"),
+            ("A wave has frequency and wavelength; how do I find its speed?", "physics", "frequency"),
+            ("What happens when magnesium reacts with copper ions in a redox reaction?", "chemistry", "electrons"),
+            ("Why do enzymes stop working properly at high temperatures?", "biology", "active site"),
+            ("What is the difference between an inner join and a left join?", "computer_science", "left join"),
+        ]
+        for question, category, expected in cases:
+            with self.subTest(question=question):
+                result = self.engine.answer(question)
+                self.assertEqual(result["status"], "answered", result)
+                self.assertEqual(result["category"], category, result)
+                self.assertIn(expected, result["answer"].lower())
+
 
 if __name__ == "__main__":
     unittest.main()
