@@ -574,7 +574,22 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
             request = normalise_practice_request(custom_practice_subject.strip() or practice_subject, practice_topic, difficulty, practice_format)
             provider = _configured_provider()
             if provider is not None:
+                learning_engine = _learning_intelligence_engine()
+                learning_retrieval = learning_engine.retrieve(
+                    request["topic"],
+                    subject=request["subject"],
+                    level=(profile or {}).get("level") or (profile or {}).get("qualification"),
+                    top_k=4,
+                )
                 question = build_practice_generation_prompt(request)
+                learning_context = ""
+                if learning_retrieval.get("status") == "grounded":
+                    question = learning_engine.build_practice_prompt(
+                        learning_retrieval,
+                        difficulty=request["difficulty"],
+                        practice_format=request["practice_format"],
+                    ) + "\\n\\n" + question
+                    learning_context = learning_engine.format_context(learning_retrieval)
                 qualification = profile.get("qualification") or profile.get("custom_qualification")
                 board = profile.get("board")
                 country = profile.get("country")
@@ -586,11 +601,15 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
                     subject=request["subject"],
                 )
                 records = retrieve_specifications(query)
-                evidence = build_specification_context(records, query) if records else None
+                evidence = build_specification_context(records, query) if records else ""
+                if learning_context:
+                    evidence = (evidence + "\\n\\n" + learning_context).strip()
+                evidence = evidence or None
                 generated = provider.answer([{"role": "user", "content": question}], knowledge_context=evidence)
                 st.session_state["guided_practice_active"] = {
                     "request": request, "mode": "ai_generated", "question_set": generated,
                     "evidence": evidence, "records": records,
+                    "learning_retrieval": learning_retrieval,
                 }
             else:
                 scaffold = build_offline_practice_scaffold(request)
@@ -1002,6 +1021,14 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                         qualification=spec_query.qualification,
                     ) if spec_query.subject else []
                     evidence = build_specification_context(records, spec_query, catalogue)
+                    learning_engine = _learning_intelligence_engine()
+                    learning_retrieval = learning_engine.retrieve(
+                        question,
+                        subject=context.get("subject"),
+                        level=context.get("level") or context.get("qualification"),
+                        top_k=4,
+                    )
+                    learning_context = learning_engine.format_context(learning_retrieval)
 
                     if provider is None:
                         exam_terms = (
@@ -1069,6 +1096,8 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                             subject=context.get("subject"),
                         )
                         grounded_evidence = evidence
+                        if learning_retrieval.get("status") == "grounded":
+                            grounded_evidence = (grounded_evidence + "\\n\\n" + learning_context).strip()
                         if learning_reference.get("status") == "answered":
                             grounded_evidence += (
                                 "\n\nCURATED EDUBridge LEARNING NOTE (NOT AN OFFICIAL EXAM-BOARD SOURCE):\n"
