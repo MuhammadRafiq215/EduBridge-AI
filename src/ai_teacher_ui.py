@@ -125,8 +125,8 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
     st.markdown("""
     <style>
     .eb-nav-hero{
-      position:relative;isolation:isolate;overflow:hidden;min-height:300px;
-      display:flex;align-items:center;padding:clamp(25px,4vw,46px);
+      position:relative;isolation:isolate;overflow:hidden;min-height:250px;
+      display:flex;align-items:center;padding:clamp(22px,3.4vw,38px);
       border-radius:27px;margin:4px 0 19px;color:#fff;
       background:
         linear-gradient(105deg,rgba(14,22,54,.96) 0%,rgba(43,47,119,.88) 54%,rgba(19,132,139,.57) 100%),
