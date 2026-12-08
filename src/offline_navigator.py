@@ -42,8 +42,11 @@ class OfflineNavigator:
         self.cards = payload.get("knowledge_cards", [])
         if len(examples) < 12 or len(self.cards) < 5:
             raise ValueError("The offline Navigator dataset is too small to initialise.")
-        if any(not isinstance(row, dict) or not row.get("id") or not row.get("answer") for row in self.cards):
-            raise ValueError("Every offline knowledge card needs an ID and an answer.")
+        if any(not isinstance(row, dict) or not row.get("id") or not row.get("answer") or not row.get("category") for row in self.cards):
+            raise ValueError("Every offline knowledge card needs an ID, category and answer.")
+        card_ids = [str(card["id"]) for card in self.cards]
+        if len(card_ids) != len(set(card_ids)):
+            raise ValueError("Offline knowledge card IDs must be unique.")
         self.dataset_name = str(payload.get("dataset_name", "EduBridge Offline Learning Library"))
         self.dataset_version = str(payload.get("dataset_version", "unknown"))
         self.training_examples = examples
@@ -68,6 +71,8 @@ class OfflineNavigator:
                 str(card.get("category", "")),
                 " ".join(map(str, card.get("questions", []))),
                 " ".join(map(str, card.get("keywords", []))),
+                " ".join(map(str, card.get("examples", []))),
+                " ".join(map(str, card.get("concepts", []))),
                 str(card.get("answer", "")),
             ]))
             for card in self.cards
@@ -82,6 +87,7 @@ class OfflineNavigator:
             "knowledge_cards": len(self.cards),
             "training_examples": len(self.training_examples),
             "intent_categories": len(self.intent_labels),
+            "knowledge_categories": sorted({str(card.get("category", "general")) for card in self.cards}),
             "intent_labels": list(self.intent_labels),
             "runtime": "local_only",
         }
@@ -139,7 +145,9 @@ class OfflineNavigator:
             except (OSError, ValueError, KeyError, TypeError):
                 pass
 
-        if best_score >= 0.105 and raw_similarity >= 0.085:
+        runner_up_score = ranked[1][0] if len(ranked) > 1 else 0.0
+        ambiguous_match = (best_score - runner_up_score) < 0.008 and raw_similarity < 0.16
+        if best_score >= 0.105 and raw_similarity >= 0.085 and not ambiguous_match:
             return {
                 "status": "answered",
                 "title": str(best_card.get("title", "Learning guidance")),
@@ -156,7 +164,7 @@ class OfflineNavigator:
         return {
             "status": "no_match",
             "title": "I don't have a reliable match yet",
-            "answer": "I couldn't find a close enough answer in the offline learning library. I won't guess. Try asking about a specific study skill, revision method, learning plan, computer-science foundation or career exploration topic. You can also suggest a topic for the next EduBridge knowledge update.",
+            "answer": "I couldn't find a close enough answer in the offline learning library. I won't guess. Try adding the subject, topic or key term, or split a multi-part question into smaller questions. The library covers study skills, mathematics, physics, chemistry, biology, computer science, data science, research, English and digital literacy. You can also suggest a topic for the next EduBridge knowledge update.",
             "intent": predicted_intent,
             "intent_confidence": round(intent_confidence, 3),
             "score": round(best_score, 3),
