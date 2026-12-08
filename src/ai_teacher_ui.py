@@ -177,36 +177,35 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
         key=f"navigator_time_{topic_owner}",
     )
 
-    # A self-contained Q&A layer: local classifier + retrieval over bundled learning data.
+    # A unified learning-library surface with clear visual hierarchy and calmer colours.
     st.markdown("""
     <style>
-    .eb-offline-engine{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:174px;
-      padding:22px 24px;margin:22px 0 14px;border-radius:21px;border:1px solid #dfe6f2;color:#fff;
-      background:linear-gradient(100deg,rgba(15,26,57,.97) 0%,rgba(39,57,117,.88) 55%,rgba(16,132,139,.50) 100%),
-      url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85") center 46%/cover;
-      box-shadow:0 17px 40px rgba(23,39,82,.13)}
-    .eb-offline-engine-copy{max-width:680px;position:relative;z-index:1}
-    .eb-offline-engine-kicker{display:inline-flex;padding:6px 10px;border-radius:999px;color:#e2f79a;background:rgba(215,243,106,.12);
-      border:1px solid rgba(215,243,106,.24);font-size:9px;font-weight:900;letter-spacing:1.45px}
-    .eb-offline-engine h3{color:#fff!important;font-size:clamp(21px,2.6vw,28px)!important;margin:10px 0 6px!important}
-    .eb-offline-engine p{color:#e5edff!important;font-size:12px;line-height:1.65;margin:0;max-width:580px}
-    .eb-offline-engine-glow{position:absolute;right:6%;top:-55px;width:180px;height:180px;border:1px solid rgba(255,255,255,.22);
-      border-radius:50%;box-shadow:0 0 0 22px rgba(255,255,255,.04),0 0 0 44px rgba(255,255,255,.025);animation:ebOfflineOrbit 38s linear infinite}
-    .eb-offline-answer{padding:19px 21px;margin:12px 0 18px;border:1px solid #dce5f1;border-radius:17px;
-      background:linear-gradient(145deg,#fff,#f7f9ff 72%,#effaf8);box-shadow:0 9px 25px rgba(23,39,82,.05)}
-    .eb-offline-answer h4{margin:0 0 9px!important;color:#24315c!important}
-    .eb-offline-answer p{margin:0;color:#4f5e78;line-height:1.75;font-size:13px}
-    @keyframes ebOfflineOrbit{to{transform:rotate(360deg)}}
-    @media(max-width:650px){.eb-offline-engine{min-height:0;padding:20px 18px;border-radius:18px}.eb-offline-engine-glow{right:-95px;opacity:.6}}
-    @media(prefers-reduced-motion:reduce){.eb-offline-engine-glow{animation:none!important}}
+    .eb-nav-library{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:20px 0 17px}
+    .eb-nav-library-card{min-height:142px;display:flex;flex-direction:column;justify-content:flex-end;padding:16px;border:1px solid #e4e7f0;border-radius:17px;overflow:hidden;
+      background-position:center;background-size:cover;box-shadow:0 8px 22px rgba(28,38,70,.07);position:relative;isolation:isolate}
+    .eb-nav-library-card:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(15,24,48,.82),rgba(15,24,48,.03) 85%)}
+    .eb-nav-library-card strong{color:#fff;font-size:14px;letter-spacing:-.01em}
+    .eb-nav-library-card span{color:#e7edf9;font-size:11px;line-height:1.5;margin-top:3px}
+    .eb-nav-question-panel{padding:18px 19px 14px;margin:7px 0 12px;border:1px solid #e1e5ef;border-radius:18px;background:linear-gradient(145deg,#fbfbff 0%,#f4f7fb 100%);box-shadow:0 8px 22px rgba(30,42,75,.045)}
+    .eb-nav-question-panel h3{margin:0 0 5px!important;font-size:20px!important;color:#202b48!important}
+    .eb-nav-question-panel p{margin:0;color:#68748b;font-size:12px;line-height:1.65}
+    .eb-offline-answer{padding:20px 22px;margin:13px 0 16px;border:1px solid #dce5e8;border-radius:17px;
+      background:linear-gradient(145deg,#f7fbfa 0%,#f7f8ff 100%);box-shadow:0 9px 25px rgba(23,39,82,.045)}
+    .eb-offline-answer h4{margin:7px 0 9px!important;color:#24315c!important;font-size:19px!important}
+    .eb-offline-answer p{margin:0;color:#4f5e78;line-height:1.8;font-size:13px;white-space:normal}
+    .eb-nav-answer-label{font-size:10px;letter-spacing:1.2px;text-transform:uppercase;font-weight:850;color:#5d61b8}
+    .stApp [data-testid="stTextInput"] input{background:#fff!important;border:1px solid #d8deea!important;color:#202b48!important;min-height:48px}
+    .stApp [data-testid="stTextInput"] input:focus{border-color:#7d83ce!important;box-shadow:0 0 0 3px rgba(125,131,206,.12)!important}
+    @media(max-width:760px){.eb-nav-library{grid-template-columns:1fr}.eb-nav-library-card{min-height:112px}}
     </style>
-    <section class="eb-offline-engine">
-      <div class="eb-offline-engine-copy">
-        <span class="eb-offline-engine-kicker">✦ BUILT-IN · OFFLINE · NO EXTERNAL AI API</span>
-        <h3>Ask EduBridge. Get an answer from its own library.</h3>
-        <p>A locally trained intent classifier finds the topic, then a retrieval engine selects a matching explanation from knowledge cards bundled with this project. Unsupported questions are not guessed.</p>
-      </div>
-      <div class="eb-offline-engine-glow" aria-hidden="true"></div>
+    <div class="eb-nav-library">
+      <div class="eb-nav-library-card" style="background-image:url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=82')"><strong>Understand concepts</strong><span>Build foundations across core subjects</span></div>
+      <div class="eb-nav-library-card" style="background-image:url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=82')"><strong>Study with purpose</strong><span>Plan, recall, practise and reflect</span></div>
+      <div class="eb-nav-library-card" style="background-image:url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=82')"><strong>Explore technology</strong><span>Computer science, data and digital skills</span></div>
+    </div>
+    <section class="eb-nav-question-panel">
+      <h3>Ask your learning question</h3>
+      <p>Use a complete question and include the subject or topic when it helps. EduBridge searches its bundled learning library and reviewed local exam records.</p>
     </section>
     """, unsafe_allow_html=True)
 
@@ -214,9 +213,9 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
         offline_engine = _offline_navigator_engine()
         engine_meta = offline_engine.metadata
         st.caption(
-            f"Offline library: {engine_meta['knowledge_cards']} learning cards · "
+            f"Knowledge library · {engine_meta['knowledge_cards']} curated cards · "
             f"{engine_meta['training_examples']} training phrases · "
-            f"{engine_meta['intent_categories']} intent categories · runs locally in the app"
+            f"{engine_meta['intent_categories']} subject and learning categories · local retrieval"
         )
     except (OSError, ValueError, TypeError) as exc:
         offline_engine = None
@@ -224,12 +223,12 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
 
     with st.form(f"offline_navigator_form_{topic_owner}", clear_on_submit=False):
         offline_question = st.text_input(
-            "Ask a learning question",
+            "Your question",
             max_chars=800,
-            placeholder="e.g. Explain recursion, help me plan revision, or how do I use active recall?",
+            placeholder="For example: Explain Newton's second law with a simple example",
             key=f"offline_navigator_input_{topic_owner}",
         )
-        offline_submit = st.form_submit_button("Find an answer  →", type="primary", use_container_width=True)
+        offline_submit = st.form_submit_button("Search the learning library  →", type="primary", use_container_width=True)
     result_key = f"offline_navigator_result_{topic_owner}"
     if offline_submit:
         if not offline_question.strip():
@@ -237,7 +236,7 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
         elif offline_engine is None:
             st.error("The offline answer engine is not available in this session.")
         else:
-            with st.spinner("Searching the built-in learning library..."):
+            with st.spinner("Finding the closest reviewed learning explanation..."):
                 st.session_state[result_key] = offline_engine.answer(
                     offline_question,
                     jurisdiction=snapshot.get("country"),
@@ -249,12 +248,12 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
         status = offline_result.get("status")
         if status == "answered":
             st.markdown(
-                f'<section class="eb-offline-answer"><div class="eb-nav-label">BUILT-IN ANSWER · {html.escape(str(offline_result.get("category", "learning")).replace("_", " ").upper())}</div>'
+                f'<section class="eb-offline-answer"><div class="eb-nav-answer-label">LEARNING LIBRARY · {html.escape(str(offline_result.get("category", "learning")).replace("_", " ").upper())}</div>'
                 f'<h4>{html.escape(str(offline_result.get("title", "Learning guidance")))}</h4>'
                 f'<p>{html.escape(str(offline_result.get("answer", "")))}</p></section>',
                 unsafe_allow_html=True,
             )
-            st.caption(f"Local retrieval match score: {offline_result.get('score', 0):.3f} · Similarity score, not an accuracy rating.")
+            st.caption("Answer retrieved from a curated local knowledge card. It is not a live generated response; check subject-specific requirements against your current course materials.")
         elif status == "official_records":
             st.info(offline_result.get("answer", "Local source records found."))
             for record in offline_result.get("sources", []):
@@ -268,7 +267,7 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
             st.caption("These are locally stored source excerpts, not a generated lesson. Verify the exact qualification and exam session.")
         else:
             st.warning(offline_result.get("answer", "No reliable match was found."))
-        if st.button("Clear offline answer", key=f"clear_offline_navigator_{topic_owner}"):
+        if st.button("Clear answer", key=f"clear_offline_navigator_{topic_owner}"):
             st.session_state.pop(result_key, None)
             st.rerun()
 
@@ -894,13 +893,8 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                         st.error(f"Offline source search could not be completed: {exc}")
             st.rerun()
         with st.expander("How this study mode works"):
-            st.write("Searches reviewed examination records and official links. Generated explanations and conversational tutoring require a separately configured model.")
-        st.code(
-            '[ai]\nprovider = "local"\nmodel = "YOUR_INSTALLED_MODEL_NAME"\nbase_url = "http://127.0.0.1:11434"\ntimeout = 120\nsupports_vision = false',
-            language="toml",
-        )
-        st.caption("Important: local mode works when Streamlit and the model server run on the same computer. A Streamlit Cloud app cannot reach localhost on your laptop. For cloud hosting, use an external provider only when its account, age, privacy and service terms permit that deployment.")
-        st.caption("Never paste API keys or passwords into this chat or commit them to GitHub.")
+            st.write("This workspace can search reviewed examination records and official links. The local source helper retrieves stored evidence; it does not claim to generate a full lesson. The built-in Student Navigator separately provides curated explanations across its learning library.")
+        st.caption("Keep passwords, identity numbers and private records out of learning questions. Check important examination requirements against the relevant official source.")
         return
 
     is_local = isinstance(provider, LocalModelProvider)
