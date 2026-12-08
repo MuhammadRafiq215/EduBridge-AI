@@ -213,6 +213,16 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
     </section>
     """, unsafe_allow_html=True)
 
+    navigator_provider = _configured_provider()
+    navigator_generation_ready = (
+        navigator_provider is not None
+        and getattr(navigator_provider, "moderation_enabled", False) is True
+    )
+    if navigator_generation_ready:
+        st.caption("Generative tutor connected · reviewed input and output moderation enabled.")
+    else:
+        st.caption("Curated local explanations are available now. Generative tutoring stays paused until an authorised adult configures an eligible provider with tested safety screening.")
+
     st.markdown(
         f'<section class="eb-nav-source-strip"><strong>📚 Trusted study sources</strong>'
         f'<p>{html.escape(str(coverage.get("coverage_warning", "Source coverage varies by qualification and subject.")))} '
@@ -273,13 +283,11 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
                     qualification=spec_query.qualification,
                 ) if spec_query.subject else []
                 evidence = build_specification_context(records, spec_query, catalogue)
-                provider = _configured_provider()
-                # Student-facing generation is enabled only for the provider path with
-                # input/output moderation already implemented and enabled.
-                generation_ready = provider is not None and getattr(provider, "moderation_enabled", False) is True
-                if generation_ready:
+                # The configured provider is accepted only if EduBridge has its
+                # tested input/output moderation path enabled.
+                if navigator_generation_ready:
                     with st.spinner("Preparing a step-by-step explanation…"):
-                        response = provider.answer(
+                        response = navigator_provider.answer(
                             nav_messages[-13:],
                             profile_context=None,
                             knowledge_context=evidence,
