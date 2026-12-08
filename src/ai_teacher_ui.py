@@ -590,8 +590,8 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
                 with st.expander("Official source context for this practice set"):
                     for record in active["records"]:
                         st.markdown(
-                            f"**[{record.get('source_id', 'Source')}] {record.get('title', 'Official source')}**  \\n"
-                            f"{record.get('system', '')} · {record.get('status', '')}  \\n"
+                            f"**[{record.get('source_id', 'Source')}] {record.get('title', 'Official source')}**  \n"
+                            f"{record.get('system', '')} · {record.get('status', '')}  \n"
                             f"[Open official source]({record.get('source_url', '')})"
                         )
         else:
@@ -1070,9 +1070,9 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                                     source_url = str(record.get("source_url", ""))
                                     if source_url.startswith("https://"):
                                         st.markdown(
-                                            f"**[{record.get('source_id', 'Source')}] {record.get('title', 'Official source')}**  \\n"
+                                            f"**[{record.get('source_id', 'Source')}] {record.get('title', 'Official source')}**  \n"
                                             f"{record.get('system', '')} · {record.get('status', '')} · "
-                                            f"Reviewed {record.get('reviewed_on', 'date not recorded')}  \\n"
+                                            f"Reviewed {record.get('reviewed_on', 'date not recorded')}  \n"
                                             f"[Open official source]({source_url})"
                                         )
                     st.session_state.ai_teacher_messages.append({"role": "assistant", "content": answer})
