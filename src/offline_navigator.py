@@ -62,7 +62,7 @@ class OfflineNavigator:
         self.intent_labels = tuple(self.intent_model.classes_)
 
         self.retrieval_vectorizer = TfidfVectorizer(
-            lowercase=True, strip_accents="unicode", ngram_range=(1, 2), stop_words="english",
+            lowercase=True, strip_accents="unicode", ngram_range=(1, 3),
             sublinear_tf=True, token_pattern=r"(?u)\b\w+\b",
         )
         self.card_texts = [
