@@ -122,12 +122,9 @@ class OfflineNavigator:
             try:
                 from src.knowledge_base import EducationalKnowledgeBase
                 kb = EducationalKnowledgeBase()
-                official = kb.search(
-                    query,
-                    jurisdiction=jurisdiction if jurisdiction and jurisdiction != "Not specified" else None,
-                    qualification=qualification if qualification and qualification != "Not specified" else None,
-                    top_k=3,
-                )
+                # Search broadly: a learner's country or shorthand profile label must not
+                # hide a globally applicable awarding-body source from the local registry.
+                official = kb.search(query, top_k=3)
                 if official and float(official[0].get("relevance_score", 0)) >= 0.075:
                     return {
                         "status": "official_records",
