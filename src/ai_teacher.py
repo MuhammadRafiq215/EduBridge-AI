@@ -99,7 +99,7 @@ def build_system_prompt(
         "In biology, define key terms and distinguish a simplified model from the full mechanism. In "
         "computer science, state assumptions, explain algorithm behaviour and discuss relevant time or "
         "space complexity without claiming code was executed. In data science, distinguish training, "
-        "validation and test evidence, identify possible leakage and avoid causal claims from association. "
+        "validation and test evidence, identify data leakage and avoid causal claims from association. "
         "In English and humanities, support interpretations with evidence and distinguish fact from opinion.\n"
         "GENERATIVE PRACTICE: When asked to create practice, align questions to the named subject, topic "
         "and requested level. Vary recall, explanation and application. Do not invent an exam-board "
