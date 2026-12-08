@@ -1,7 +1,7 @@
 import unittest
 from unittest.mock import patch
 
-from src.ai_teacher import (OpenAICompatibleProvider, LocalModelProvider, build_provider_from_settings, build_profile_context, build_request_messages, build_system_prompt, extract_response_text, validate_hosted_base_url, validate_image)
+from src.ai_teacher import (OpenAICompatibleProvider, OpenAIResponsesProvider, LocalModelProvider, build_provider_from_settings, build_profile_context, build_request_messages, build_system_prompt, extract_response_text, validate_hosted_base_url, validate_image)
 
 
 class AITeacherTests(unittest.TestCase):
@@ -153,6 +153,62 @@ class AITeacherTests(unittest.TestCase):
         })
         self.assertFalse(provider.supports_vision)
         self.assertTrue(provider.moderation_enabled)
+
+    def test_responses_provider_uses_inline_moderation_and_disables_storage(self):
+        class FakeResponse:
+            def __enter__(self): return self
+            def __exit__(self, *args): return False
+            def read(self):
+                return b'{"moderation":{"input":{"type":"moderation_result","flagged":false},"output":{"type":"moderation_result","flagged":false}},"output":[{"type":"message","role":"assistant","content":[{"type":"output_text","text":"A clear learning answer."}]}]}'
+        with patch("src.ai_teacher.urllib.request.urlopen", return_value=FakeResponse()) as mocked:
+            provider = OpenAIResponsesProvider("test-key", "gpt-6.2-sol")
+            answer = provider.answer([{"role": "user", "content": "Explain quadratic functions"}])
+        request = mocked.call_args.args[0]
+        body = __import__("json").loads(request.data.decode("utf-8"))
+        self.assertEqual(answer, "A clear learning answer.")
+        self.assertTrue(provider.moderation_enabled)
+        self.assertFalse(provider.supports_vision)
+        self.assertEqual(request.full_url, "https://api.openai.com/v1/responses")
+        self.assertEqual(body["moderation"]["model"], "omni-moderation-latest")
+        self.assertFalse(body["store"])
+        self.assertEqual(body["reasoning"]["effort"], "medium")
+
+    def test_responses_provider_blocks_flagged_input(self):
+        class FakeResponse:
+            def __enter__(self): return self
+            def __exit__(self, *args): return False
+            def read(self):
+                return b'{"moderation":{"input":{"type":"moderation_result","flagged":true},"output":{"type":"moderation_result","flagged":false}},"output":[]}'
+        with patch("src.ai_teacher.urllib.request.urlopen", return_value=FakeResponse()):
+            provider = OpenAIResponsesProvider("test-key", "gpt-6.2-sol")
+            answer = provider.answer([{"role": "user", "content": "flagged input"}])
+        self.assertIn("trusted adult", answer)
+
+    def test_responses_provider_fails_closed_if_moderation_is_missing(self):
+        class FakeResponse:
+            def __enter__(self): return self
+            def __exit__(self, *args): return False
+            def read(self):
+                return b'{"output":[{"type":"message","role":"assistant","content":[{"type":"output_text","text":"Unscreened answer"}]}]}'
+        with patch("src.ai_teacher.urllib.request.urlopen", return_value=FakeResponse()):
+            provider = OpenAIResponsesProvider("test-key", "gpt-6.2-sol")
+            with self.assertRaisesRegex(RuntimeError, "omitted moderation"):
+                provider.answer([{"role": "user", "content": "Explain fractions"}])
+
+    def test_responses_provider_configuration_is_official_endpoint_only(self):
+        provider = build_provider_from_settings({
+            "enabled": True, "provider": "openai_responses",
+            "model": "gpt-6.2-sol", "api_key": "test-key",
+            "base_url": "https://api.openai.com/v1", "reasoning_effort": "medium",
+        })
+        self.assertIsInstance(provider, OpenAIResponsesProvider)
+        self.assertTrue(provider.moderation_enabled)
+        with self.assertRaisesRegex(ValueError, "official OpenAI"):
+            build_provider_from_settings({
+                "enabled": True, "provider": "openai_responses",
+                "model": "demo", "api_key": "test-key",
+                "base_url": "https://provider.example/v1",
+            })
 
     def test_local_provider_can_be_configured_without_an_api_key(self):
         provider = build_provider_from_settings({
