@@ -68,8 +68,6 @@ class LearningIntelligenceTests(unittest.TestCase):
             self.engine.build_practice_prompt(empty)
 
 
-if __class__ if False else False:
-    pass
 
 
 if __name__ == "__main__":
