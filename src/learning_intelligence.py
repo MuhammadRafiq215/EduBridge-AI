@@ -34,7 +34,7 @@ LEVEL_GUIDANCE = {
 
 
 def _clean(value: Any, limit: int = 240) -> str:
-    return re.sub(r"\\s+", " ", str(value or "")).strip()[:limit]
+    return re.sub(r"\s+", " ", str(value or "")).strip()[:limit]
 
 
 def _terms(values: Any) -> set[str]:
@@ -64,7 +64,7 @@ class LearningIntelligenceEngine:
             ]))
         self.vectorizer = TfidfVectorizer(
             lowercase=True, strip_accents="unicode", ngram_range=(1, 2),
-            sublinear_tf=True, token_pattern=r"(?u)\\b\\w+\\b",
+            sublinear_tf=True, token_pattern=r"(?u)\b\w+\b",
         )
         self.matrix = self.vectorizer.fit_transform(self.documents)
 
@@ -93,7 +93,12 @@ class LearningIntelligenceEngine:
         vector = self.vectorizer.transform([query])
         scores = cosine_similarity(vector, self.matrix).ravel()
         subject_text = _clean(subject, 80).casefold()
-        subject_category = SUBJECT_ALIASES.get(subject_text, subject_text.replace(" ", "_"))
+        subject_category = SUBJECT_ALIASES.get(subject_text)
+        if not subject_category:
+            subject_category = next(
+                (category for alias, category in SUBJECT_ALIASES.items() if alias in subject_text),
+                subject_text.replace(" ", "_"),
+            )
         ranked = []
         for index, raw_score in enumerate(scores):
             card = self.cards[index]
@@ -170,7 +175,7 @@ class LearningIntelligenceEngine:
                 f"Recorded related topics: {', '.join(lesson['related_topics'][:8]) or 'not recorded'}",
             ])
         lines.append("Only call a topic a prerequisite when the record explicitly lists it as one.")
-        return "\\n".join(lines)[:max_chars]
+        return "\n".join(lines)[:max_chars]
 
     def build_practice_prompt(
         self,
@@ -186,13 +191,13 @@ class LearningIntelligenceEngine:
         if difficulty not in allowed_difficulty or practice_format not in allowed_formats:
             raise ValueError("Choose a supported practice difficulty and format.")
         return (
-            "Create exactly three age-appropriate practice questions using the retrieved lesson context below.\\n"
-            f"Subject: {result.get('subject') or 'the retrieved subject area'}\\n"
-            f"Topic: {result['lessons'][0]['title']}\\n"
-            f"Level: {result.get('learner_level') or 'not specified'}\\n"
-            f"Difficulty: {difficulty}\\nFormat: {practice_format}\\n"
+            "Create exactly three age-appropriate practice questions using the retrieved lesson context below.\n"
+            f"Subject: {result.get('subject') or 'the retrieved subject area'}\n"
+            f"Topic: {result['lessons'][0]['title']}\n"
+            f"Level: {result.get('learner_level') or 'not specified'}\n"
+            f"Difficulty: {difficulty}\nFormat: {practice_format}\n"
             "Progress from understanding to application. Give one small hint per question, but do not reveal answers. "
             "Do not invent syllabus alignment, citations or facts outside the supplied context. If the context is "
-            "insufficient for a question, choose a safer question that tests only supported material.\\n\\n"
+            "insufficient for a question, choose a safer question that tests only supported material.\n\n"
             + self.format_context(result)
         )
