@@ -219,7 +219,7 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
         and getattr(navigator_provider, "moderation_enabled", False) is True
     )
     if navigator_generation_ready:
-        st.caption("Generative tutor connected · reviewed input and output moderation enabled.")
+        st.caption("Generative tutor configured · input and output moderation are checked for each response.")
     else:
         st.caption("Curated local explanations are available now. Generative tutoring stays paused until an authorised adult configures an eligible provider with tested safety screening.")
 
@@ -286,11 +286,26 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
                 # The configured provider is accepted only if EduBridge has its
                 # tested input/output moderation path enabled.
                 if navigator_generation_ready:
+                    learning_reference = _offline_navigator_engine().answer(
+                        question,
+                        jurisdiction=snapshot.get("country"),
+                        qualification=snapshot.get("qualification"),
+                        subject=focus_subject or spec_query.subject,
+                    )
+                    grounded_evidence = evidence
+                    if learning_reference.get("status") == "answered":
+                        grounded_evidence += (
+                            "\n\nCURATED EDUBridge LEARNING NOTE (NOT AN OFFICIAL EXAM-BOARD SOURCE):\n"
+                            f"Card ID: {learning_reference.get('card_id', 'not recorded')}\n"
+                            f"Subject area: {learning_reference.get('category', 'general')}\n"
+                            f"Title: {learning_reference.get('title', 'Learning note')}\n"
+                            f"Reviewed explanation: {learning_reference.get('answer', '')}"
+                        )
                     with st.spinner("Preparing a step-by-step explanation…"):
                         response = navigator_provider.answer(
                             nav_messages[-13:],
                             profile_context=None,
-                            knowledge_context=evidence,
+                            knowledge_context=grounded_evidence,
                         )
                     source_lines = []
                     for record in records:
@@ -575,8 +590,8 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
                 with st.expander("Official source context for this practice set"):
                     for record in active["records"]:
                         st.markdown(
-                            f"**[{record.get('source_id', 'Source')}] {record.get('title', 'Official source')}**  \\n"
-                            f"{record.get('system', '')} · {record.get('status', '')}  \\n"
+                            f"**[{record.get('source_id', 'Source')}] {record.get('title', 'Official source')}**  \n"
+                            f"{record.get('system', '')} · {record.get('status', '')}  \n"
                             f"[Open official source]({record.get('source_url', '')})"
                         )
         else:
@@ -901,108 +916,17 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
     provider_error = st.session_state.pop("ai_provider_configuration_error", None)
     if provider is None:
         if provider_error:
-            st.error(f"AI provider configuration needs attention: {provider_error}")
-        st.info("Study tools are available. Live AI tutoring is not connected yet.")
+            st.caption(f"Provider configuration needs adult review: {provider_error}")
+        st.caption("Offline learning mode · You can still ask questions from the reviewed local learning library.")
         st.markdown("### 📚 Trusted study sources")
-        st.caption("Reviewed examination and qualification records appear here when a close match exists. General learning explanations are available from the local learning library.")
-        offline_question = st.chat_input("Search reviewed exam and qualification information...", max_chars=4000)
-        if offline_question:
-            st.session_state.ai_teacher_messages.append({"role": "user", "content": offline_question})
-            with st.chat_message("user"):
-                st.markdown(offline_question)
-            with st.chat_message("assistant"):
-                with st.spinner("Searching reviewed EduBridge records..."):
-                    try:
-                        offline_query = SpecificationQuery(
-                            question=offline_question,
-                            jurisdiction=context.get("country"),
-                            qualification=context.get("qualification"),
-                            awarding_body=context.get("board"),
-                            subject=context.get("subject"),
-                            exam_year=context.get("exam_year"),
-                            exam_series=context.get("exam_series"),
-                        )
-                        offline_records = retrieve_specifications(offline_query)
-                        offline_catalogue = find_subject_catalogue(
-                            offline_query.subject or "",
-                            jurisdiction=offline_query.jurisdiction,
-                            qualification=offline_query.qualification,
-                        ) if offline_query.subject else []
-                        exam_terms = (
-                            "syllabus", "specification", "exam board", "awarding body",
-                            "grade threshold", "paper 1", "paper 2", "paper 3", "paper 4",
-                            "examination session", "qualification code", "exam year",
-                        )
-                        exam_specific_question = any(term in offline_question.casefold() for term in exam_terms)
-                        if offline_records and exam_specific_question:
-                            reply_lines = [
-                                "**Offline source search results**",
-                                "",
-                                "These are retrieved records, not AI-generated teaching. Check that the jurisdiction, qualification, subject and examination session match your question.",
-                            ]
-                            for record in offline_records:
-                                reply_lines.extend([
-                                    "",
-                                    f"**{record.get('title', 'Official source')}**",
-                                    f"{record.get('publisher', record.get('system', 'Publisher not recorded'))} · {record.get('jurisdiction', 'Jurisdiction not recorded')} · {record.get('qualification', 'Qualification not recorded')}",
-                                    f"Status: `{record.get('status', 'not recorded')}` · Reviewed: {record.get('reviewed_on', 'date not recorded')}",
-                                ])
-                                notes = record.get("matched_notes", record.get("verified_notes", []))
-                                if notes:
-                                    reply_lines.extend(["", "Reviewed notes:"] + [f"- {note}" for note in notes])
-                                reply_lines.extend([
-                                    "",
-                                    f"Limits: {record.get('limits', 'Check the exact official document before relying on this information.')}",
-                                    f"[Open official source]({record.get('source_url', '')})",
-                                ])
-                            answer = "\n".join(reply_lines)
-                        else:
-                            local_lesson = _offline_navigator_engine().answer(
-                                offline_question,
-                                jurisdiction=context.get("country"),
-                                qualification=context.get("qualification"),
-                                subject=context.get("subject"),
-                            )
-                            if local_lesson.get("status") == "answered":
-                                answer = (
-                                    f"**{local_lesson.get('title', 'Learning explanation')}**\n\n"
-                                    f"{local_lesson.get('answer', '')}\n\n"
-                                    "_This is a curated local explanation, not an exam-board ruling or a live generated response._"
-                                )
-                            elif offline_catalogue:
-                                answer = (
-                                    "**A subject catalogue mention was found, but no reviewed specification matched.**\n\n"
-                                    + "\n".join(
-                                        f"- {item.get('system')} · {item.get('qualification')} · {item.get('status')} — {item.get('note')}"
-                                        for item in offline_catalogue
-                                    )
-                                    + "\n\nA catalogue entry is not a full syllabus or proof of current assessment rules."
-                                )
-                            else:
-                                answer = (
-                                    "No matching reviewed exam source or sufficiently close local learning explanation was found. "
-                                    "Try adding a subject or key concept. Exam-specific requirements should always be checked against the awarding body's current official documents."
-                                )
-                        st.markdown(answer)
-                        st.session_state.ai_teacher_messages.append({"role": "assistant", "content": answer})
-                        if persist_history and supabase and user_id:
-                            try:
-                                save_chat_history(supabase, user_id, st.session_state.ai_teacher_messages)
-                            except Exception:
-                                st.warning("The source results were shown, but chat history could not be saved.")
-                    except (RuntimeError, ValueError, OSError, KeyError) as exc:
-                        st.error(f"Offline source search could not be completed: {exc}")
-            # Keep the newly rendered user/assistant turn in place; a second rerun can
-            # jump the viewport and make the answer feel detached from its question.
-        st.caption("Keep passwords, identity numbers and private records out of learning questions. Check important examination requirements against the relevant official source.")
-        return
-
-    is_local = isinstance(provider, LocalModelProvider)
-    st.success(f"AI runtime connected: {getattr(provider, 'provider_name', 'Configured AI provider')} · {provider.model}")
-    if is_local:
-        st.caption("Local mode: prompts are sent to the model server on this same machine. A cloud deployment would need a separately configured hosted runtime.")
+        st.caption("Reviewed examination and qualification records are shown when your question explicitly asks about exam requirements. General learning questions use the local lesson library.")
     else:
-        st.caption("Hosted mode: the latest 12 conversation messages and any enabled screenshot are sent to the configured provider. Review that provider's privacy and retention terms.")
+        is_local = isinstance(provider, LocalModelProvider)
+        st.success(f"AI runtime configured: {getattr(provider, 'provider_name', 'Configured AI provider')} · {provider.model}")
+        if is_local:
+            st.caption("Local mode: prompts are sent to a model server on this same computer.")
+        else:
+            st.caption("Supervised hosted mode: recent conversation text is sent to the configured provider. Review its privacy and retention terms.")
 
     prompt_cols = st.columns(3)
     subject_hint = context.get("subject") or "my subject"
@@ -1021,15 +945,12 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
     with st.expander("Privacy and safety"):
         st.caption("Profile details are shared only when you opt in. Chat history is saved only when you enable it. Never share passwords, identity numbers or private records. Check important exam facts against official sources.")
     uploaded = None
-    if getattr(provider, "supports_vision", False):
+    if provider is not None and getattr(provider, "supports_vision", False):
         uploaded = st.file_uploader(
             "Attach a question screenshot (PNG, JPEG or WebP; maximum 5 MB)",
             type=["png", "jpg", "jpeg", "webp"],
             key=f"ai_teacher_image_{chat_owner}",
         )
-    else:
-        st.caption("Screenshot input is hidden because image support is not enabled for this configured model.")
-
     question = st.chat_input("Ask your AI Teacher anything about learning...", max_chars=4000)
     if not question:
         question = pending_question
@@ -1043,7 +964,7 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
             if uploaded is not None:
                 st.image(uploaded, caption="Attached question", use_container_width=True)
         with st.chat_message("assistant"):
-            with st.spinner("Checking the official-source registry and preparing your explanation..."):
+            with st.spinner("Preparing your learning response…"):
                 try:
                     spec_query = SpecificationQuery(
                         question=question,
@@ -1061,34 +982,111 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                         qualification=spec_query.qualification,
                     ) if spec_query.subject else []
                     evidence = build_specification_context(records, spec_query, catalogue)
-                    if not records:
-                        st.info("No matching reviewed source was found for this exact context. The answer will distinguish general teaching from verified board-specific rules.")
-                    answer = provider.answer(
-                        st.session_state.ai_teacher_messages[:-1] + [user_message],
-                        profile_context=context if use_profile else None,
-                        image=image,
-                        knowledge_context=evidence,
-                    )
-                    st.markdown(answer)
-                    if records:
-                        with st.expander("📚 Official sources used"):
+
+                    if provider is None:
+                        exam_terms = (
+                            "syllabus", "specification", "exam board", "awarding body",
+                            "grade threshold", "paper 1", "paper 2", "paper 3", "paper 4",
+                            "examination session", "qualification code", "exam year",
+                        )
+                        exam_specific = any(term in question.casefold() for term in exam_terms)
+                        if records and exam_specific:
+                            reply_lines = [
+                                "**Reviewed examination sources**",
+                                "",
+                                "These are source records, not generated teaching. Check that the qualification, subject and examination session match your question.",
+                            ]
                             for record in records:
-                                st.markdown(
-                                    f"**[{record['source_id']}] {record.get('title', 'Official source')}**  \n"
-                                    f"{record.get('system', '')} · {record.get('status', '')} · "
-                                    f"Reviewed {record.get('reviewed_on', 'date not recorded')}  \n"
-                                    f"[Open official source]({record['source_url']})"
+                                reply_lines.extend([
+                                    "",
+                                    f"**{record.get('title', 'Official source')}**",
+                                    f"{record.get('publisher', record.get('system', 'Publisher not recorded'))} · {record.get('jurisdiction', 'Jurisdiction not recorded')} · {record.get('qualification', 'Qualification not recorded')}",
+                                    f"Status: `{record.get('status', 'not recorded')}` · Reviewed: {record.get('reviewed_on', 'date not recorded')}",
+                                ])
+                                notes = record.get("matched_notes", record.get("verified_notes", []))
+                                if notes:
+                                    reply_lines.extend(["", "Reviewed notes:"] + [f"- {note}" for note in notes])
+                                source_url = str(record.get("source_url", ""))
+                                if source_url.startswith("https://"):
+                                    reply_lines.extend(["", f"[Open official source]({source_url})"])
+                            answer = "\n".join(reply_lines)
+                        else:
+                            local_lesson = _offline_navigator_engine().answer(
+                                question,
+                                jurisdiction=context.get("country"),
+                                qualification=context.get("qualification"),
+                                subject=context.get("subject"),
+                            )
+                            if local_lesson.get("status") == "answered":
+                                answer = (
+                                    f"### {local_lesson.get('title', 'Learning explanation')}\n\n"
+                                    f"{local_lesson.get('answer', '')}\n\n"
+                                    "_This is a curated local explanation, not a live generated response._"
                                 )
+                            elif catalogue:
+                                answer = (
+                                    "**A subject catalogue reference was found, but no reviewed lesson matched.**\n\n"
+                                    + "\n".join(
+                                        f"- {item.get('system')} · {item.get('qualification')} · {item.get('status')} — {item.get('note')}"
+                                        for item in catalogue
+                                    )
+                                    + "\n\nA catalogue entry is not a full syllabus or proof of current assessment rules."
+                                )
+                            else:
+                                answer = (
+                                    "I couldn't find a sufficiently close explanation in the local learning library, "
+                                    "so I won't guess. Try adding the subject or a key term. Live generative tutoring "
+                                    "is not connected in this deployment yet."
+                                )
+                        st.markdown(answer)
+                    else:
+                        if not records:
+                            st.caption("No matching reviewed examination source was found for this exact context. The explanation will distinguish general teaching from verified board-specific rules.")
+                        learning_reference = _offline_navigator_engine().answer(
+                            question,
+                            jurisdiction=context.get("country"),
+                            qualification=context.get("qualification"),
+                            subject=context.get("subject"),
+                        )
+                        grounded_evidence = evidence
+                        if learning_reference.get("status") == "answered":
+                            grounded_evidence += (
+                                "\n\nCURATED EDUBridge LEARNING NOTE (NOT AN OFFICIAL EXAM-BOARD SOURCE):\n"
+                                f"Card ID: {learning_reference.get('card_id', 'not recorded')}\n"
+                                f"Subject area: {learning_reference.get('category', 'general')}\n"
+                                f"Title: {learning_reference.get('title', 'Learning note')}\n"
+                                f"Reviewed explanation: {learning_reference.get('answer', '')}"
+                            )
+                        answer = provider.answer(
+                            st.session_state.ai_teacher_messages[:-1] + [user_message],
+                            profile_context=context if use_profile else None,
+                            image=image,
+                            knowledge_context=grounded_evidence,
+                        )
+                        st.markdown(answer)
+                        if records:
+                            with st.expander("📚 Official sources used"):
+                                for record in records:
+                                    source_url = str(record.get("source_url", ""))
+                                    if source_url.startswith("https://"):
+                                        st.markdown(
+                                            f"**[{record.get('source_id', 'Source')}] {record.get('title', 'Official source')}**  \n"
+                                            f"{record.get('system', '')} · {record.get('status', '')} · "
+                                            f"Reviewed {record.get('reviewed_on', 'date not recorded')}  \n"
+                                            f"[Open official source]({source_url})"
+                                        )
                     st.session_state.ai_teacher_messages.append({"role": "assistant", "content": answer})
                     if persist_history and supabase and user_id:
                         try:
                             save_chat_history(supabase, user_id, st.session_state.ai_teacher_messages)
                         except Exception:
-                            st.warning("Your answer was generated, but it could not be saved. Check the Phase 7 database migration.")
-                except (RuntimeError, ValueError, OSError) as exc:
+                            st.warning("Your answer was shown, but it could not be saved. Check the account history setup.")
+                except (RuntimeError, ValueError, OSError, KeyError, TypeError) as exc:
                     st.error(str(exc))
-        # The user and assistant messages have already been rendered in sequence.
-        # Avoid a second rerun so the viewport stays beside the newest answer.
+                    st.session_state.ai_teacher_messages.append({
+                        "role": "assistant",
+                        "content": "I couldn't complete that response. Please try again later or check the trusted study sources above.",
+                    })
 
     if st.session_state.ai_teacher_messages:
         if st.button("Clear this browser session", key="clear_ai_teacher_session"):

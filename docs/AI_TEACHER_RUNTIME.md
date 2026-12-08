@@ -2,10 +2,11 @@
 
 ## Supported runtime modes
 
-EduBridge supports two explicitly configured modes:
+EduBridge supports three explicitly configured modes:
 
 1. **Local model server** — sends prompts to a local Ollama-compatible service on the same computer as Streamlit. No hosted AI account or API key is required for this mode.
-2. **Hosted OpenAI-compatible provider** — requires an API key, model name, provider endpoint and confirmation that the account, deployment and data handling comply with the provider's terms.
+2. **Supervised OpenAI Responses API** — uses the official Responses API with inline input/output moderation, no response storage requested, and a text-only student experience. It requires an adult-managed account, API key, model selection and explicit approval of current terms, under-18 safeguards, privacy and billing.
+3. **Hosted OpenAI-compatible provider** — requires an API key, model name, provider endpoint and confirmation that the account, deployment and data handling comply with the provider's terms. Generic compatible endpoints are not trusted as moderated for student-facing generation.
 
 EduBridge does not ask learners for a date of birth or age in its student profile. External model providers and hosting platforms can still have their own terms. Do not bypass account requirements or use another person's credentials without permission.
 
@@ -34,7 +35,7 @@ The local adapter calls the native `/api/chat` endpoint with streaming disabled.
 
 A Streamlit Community Cloud app runs on Streamlit's server. Its `localhost` is the cloud server, not your Windows laptop. Therefore, the local mode above is for running EduBridge and the local model runtime on the same computer. It does not make the deployed public app reach your laptop.
 
-For a hosted deployment, an authorised adult must configure an eligible hosted provider through Streamlit Secrets only after its terms, account eligibility, privacy, retention and pricing are confirmed. Student-facing generation currently requires the implemented input-and-output moderation path; a generic OpenAI-compatible endpoint without that screening remains disabled. Example shape:
+For a hosted deployment, an authorised adult must configure an eligible provider through Streamlit Secrets only after its terms, account eligibility, privacy, retention and pricing are confirmed. The recommended supervised integration is documented in [SUPERVISED_GENERATIVE_TUTOR.md](SUPERVISED_GENERATIVE_TUTOR.md). It uses the official Responses API and verifies inline input/output moderation before showing a complete response. A generic OpenAI-compatible endpoint without the reviewed moderation path remains disabled. Example shape:
 
 ```toml
 [ai]
@@ -61,7 +62,8 @@ Never commit secrets to GitHub, place them in source code, or paste them into th
 
 - A local model's answer quality and speed depend on the chosen model and the computer's hardware.
 - The local provider is not a cloud-hosted service and cannot serve the Streamlit Cloud deployment through the laptop's loopback address.
-- A hosted provider is not active unless valid settings are supplied in Streamlit Secrets. Student-facing generation also remains disabled unless the provider exposes the reviewed moderation path used by EduBridge.
+- A hosted provider is not active unless valid settings are supplied in Streamlit Secrets. The Responses API integration is text-only and fails closed if either inline moderation result is missing or erroneous.
+- API `store=false` does not mean zero data retention. Review the provider's current abuse-monitoring and application-state policies before activation.
 - Vision support is model-dependent and must be explicitly enabled.
 - Retrieved official sources help ground exam-board answers but do not guarantee complete global syllabus coverage or perfect answers.
 

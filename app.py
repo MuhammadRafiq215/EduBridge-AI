@@ -510,8 +510,8 @@ if page == "Welcome":
     <style>
     .eb-welcome {
       position:relative;isolation:isolate;overflow:hidden;
-      padding:clamp(34px,5.8vw,78px);border-radius:32px;color:#fff;
-      margin:8px 0 34px;min-height:440px;display:flex;align-items:center;
+      width:100%;padding:clamp(38px,6vw,88px);border-radius:32px;color:#fff;
+      margin:8px 0 34px;min-height:480px;display:flex;align-items:center;
       background:
         linear-gradient(100deg,rgba(10,19,43,.96) 0%,rgba(20,34,82,.86) 48%,rgba(20,116,128,.42) 100%),
         url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=2200&q=88") center 48%/cover;
@@ -520,7 +520,7 @@ if page == "Welcome":
     .eb-welcome:before,.eb-welcome:after{content:"";position:absolute;pointer-events:none;z-index:-1}
     .eb-welcome:before{width:390px;height:390px;right:-100px;top:-210px;border:1px solid #ffffff45;border-radius:50%;box-shadow:0 0 0 32px #ffffff10,0 0 0 68px #ffffff08}
     .eb-welcome:after{width:320px;height:320px;right:13%;bottom:-245px;border-radius:50%;background:radial-gradient(circle,#42dfd0a0,transparent 68%)}
-    .eb-welcome-copy{max-width:820px;position:relative;z-index:1}
+    .eb-welcome-copy{max-width:900px;position:relative;z-index:1}
     .eb-welcome-kicker{display:inline-flex;align-items:center;gap:9px;font-size:11px;letter-spacing:2.2px;font-weight:850;color:#d9ff91;text-transform:uppercase;padding:9px 13px;border:1px solid #d9ff9140;background:#d9ff9114;border-radius:999px}
     .eb-welcome h1{color:#fff!important;font-size:clamp(44px,6.4vw,82px)!important;max-width:820px;margin:23px 0 17px;line-height:.99!important;letter-spacing:-.065em!important;text-wrap:balance}
     .eb-welcome h1 em{font-style:normal;color:#83e6dc}

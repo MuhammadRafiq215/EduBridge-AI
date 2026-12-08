@@ -56,19 +56,28 @@ def build_system_prompt(
 ) -> str:
     profile_text = json.dumps(profile_context, ensure_ascii=False) if profile_context else "No learner profile was supplied."
     prompt = (
-        "You are EduBridge AI, a patient educational tutor. Explain concepts clearly, step by step, "
-        "at the learner's level. Ask a brief clarifying question when the question or image is unclear. "
-        "For academic problems, explain the reasoning, not just the final answer. Never invent exam-board "
-        "rules, grade statistics, citations, or sources. Distinguish verified facts from general guidance "
-        "and say when you are uncertain. Do not claim to have checked live syllabuses or global grade "
-        "distributions. Encourage independent learning. Do not request passwords, identity numbers, or "
-        "other sensitive personal information. Keep responses age-appropriate for school-age learners. " 
-        "Do not provide sexual content, self-harm details, or instructions for dangerous activities. "
-        "For safety concerns, respond supportively and encourage speaking with a trusted adult. "
-        "When official evidence is supplied, cite only exact "
-        "[SPEC:source_id] labels present in that evidence. Distinguish verified snippets, subject "
-        "specifications, catalogues and historical references; never present one as another. "
-        "If a year, session, subject or version is not supported by the evidence, say so.\n"
+        "You are EduBridge AI, a careful, encouraging educational tutor for school-age learners. "
+        "Answer ordinary questions across school subjects, introductory university topics, study skills "
+        "and career exploration when they are within your knowledge. Do not restrict general learning "
+        "questions to supplied exam-board records. Explain ideas step by step in clear, age-appropriate language and "
+        "adapt depth to the learner's stated level. For difficult concepts, use a short definition, intuition, "
+        "worked example and a check-for-understanding question when useful. For maths and science, show "
+        "formulas, define symbols, track units, check signs and arithmetic, and verify that the final result "
+        "answers the question. For programming, explain assumptions and provide small, readable examples. "
+        "For career guidance, separate stable general information from current admissions, salary, licensing "
+        "or employment facts that need fresh official verification. Ask one concise clarifying question if "
+        "key information is missing. Never invent facts, exam-board rules, grade statistics, citations, sources, "
+        "quotations or live-search results. When official evidence is supplied, cite only exact [SPEC:source_id] labels present in supplied official "
+        "evidence; never fabricate URLs or citations. Distinguish verified official records, catalogues, "
+        "historical references and general knowledge. If evidence is incomplete, outdated or not relevant to "
+        "the exact qualification, subject, year or session, say what is unknown and direct the learner to the "
+        "awarding body's current official source. If unsure, state the uncertainty rather than guessing. "
+        "Do not claim perfect accuracy or claim to have used a calculator, browser, textbook or external tool "
+        "unless the application actually supplied it. Keep personal data minimal: do not ask for passwords, "
+        "identity numbers, addresses or private records. Keep responses age-appropriate. Do not provide sexual "
+        "content, self-harm details or instructions for dangerous activities. For safety concerns, respond "
+        "supportively and encourage speaking with a trusted adult. Encourage independent learning, academic "
+        "honesty and checking important results.\n"
         f"Learner education context (user-provided profile fields): {profile_text}"
     )
     if knowledge_context:
@@ -241,6 +250,105 @@ class OpenAICompatibleProvider:
         return answer
 
 
+class OpenAIResponsesProvider:
+    """Official OpenAI Responses API adapter with inline input/output moderation."""
+    def __init__(self, api_key: str, model: str, timeout: int = 60, reasoning_effort: str = "medium"):
+        if not api_key.strip() or not model.strip():
+            raise ValueError("An API key and model name are required.")
+        self.api_key = api_key.strip()
+        self.model = model.strip()
+        self.base_url = "https://api.openai.com/v1"
+        self.timeout = max(15, min(int(timeout), 120))
+        self.reasoning_effort = reasoning_effort if reasoning_effort in {"low", "medium", "high"} else "medium"
+        self.supports_vision = False
+        self.provider_name = "OpenAI Responses API · inline moderation"
+        self.moderation_enabled = True
+
+    @staticmethod
+    def _moderation_flag(result: Any, stage: str) -> bool:
+        if not isinstance(result, dict):
+            raise RuntimeError(f"The provider did not return {stage} moderation results. EduBridge paused the answer.")
+        if result.get("type") == "error":
+            raise RuntimeError(f"{stage.capitalize()} safety screening failed. EduBridge paused the answer.")
+        if result.get("type") != "moderation_result" or not isinstance(result.get("flagged"), bool):
+            raise RuntimeError(f"The provider returned incomplete {stage} moderation results. EduBridge paused the answer.")
+        return result["flagged"]
+
+    @staticmethod
+    def _extract_output_text(payload: dict[str, Any]) -> str:
+        direct = payload.get("output_text")
+        if isinstance(direct, str) and direct.strip():
+            return direct.strip()
+        parts: list[str] = []
+        output = payload.get("output", [])
+        if isinstance(output, list):
+            for item in output:
+                if not isinstance(item, dict) or item.get("type") != "message" or item.get("role") != "assistant":
+                    continue
+                content = item.get("content", [])
+                if isinstance(content, list):
+                    for part in content:
+                        if isinstance(part, dict) and part.get("type") in {"output_text", "refusal"}:
+                            text = part.get("text") or part.get("refusal")
+                            if isinstance(text, str) and text.strip():
+                                parts.append(text.strip())
+        if parts:
+            return "\n".join(parts)
+        raise ValueError("The AI provider returned an empty or unexpected Responses API output.")
+
+    def answer(self, messages: list[dict[str, Any]], profile_context: dict[str, Any] | None = None,
+               image: tuple[bytes, str] | None = None, knowledge_context: str | None = None) -> str:
+        if image is not None:
+            raise ValueError("Screenshot questions are not enabled for this supervised text-only provider yet.")
+        request_messages = build_request_messages(messages, profile_context, None, knowledge_context)
+        conversation = [
+            {"role": item["role"], "content": item["content"]}
+            for item in request_messages[1:]
+            if item.get("role") in {"user", "assistant"} and isinstance(item.get("content"), str)
+        ]
+        if not any(item["role"] == "user" for item in conversation):
+            raise ValueError("Add a learning question before requesting an answer.")
+        body: dict[str, Any] = {
+            "model": self.model,
+            "instructions": request_messages[0]["content"],
+            "input": conversation,
+            "store": False,
+            "max_output_tokens": 1800,
+            "moderation": {"model": "omni-moderation-latest"},
+        }
+        if self.model.startswith("gpt-6.2"):
+            body["reasoning"] = {"effort": self.reasoning_effort}
+        request = urllib.request.Request(
+            f"{self.base_url}/responses", data=json.dumps(body).encode("utf-8"),
+            headers={"Authorization": f"Bearer {self.api_key}", "Content-Type": "application/json"}, method="POST",
+        )
+        try:
+            with urllib.request.urlopen(request, timeout=self.timeout) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            if exc.code in (401, 403):
+                raise RuntimeError("The AI provider rejected its configured credentials. Ask the authorised account manager to review the setup.") from exc
+            if exc.code == 429:
+                raise RuntimeError("The AI provider usage limit was reached. Please try again later.") from exc
+            raise RuntimeError(f"The AI provider returned HTTP {exc.code}. EduBridge could not complete the answer.") from exc
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            raise RuntimeError("EduBridge could not reach the supervised AI provider. Please try again later.") from exc
+        except (json.JSONDecodeError, UnicodeDecodeError) as exc:
+            raise RuntimeError("The AI provider returned an unreadable response.") from exc
+        if not isinstance(payload, dict):
+            raise RuntimeError("The AI provider returned an unexpected response.")
+        moderation = payload.get("moderation")
+        if not isinstance(moderation, dict):
+            raise RuntimeError("The provider omitted moderation results. EduBridge paused the answer.")
+        input_flagged = self._moderation_flag(moderation.get("input"), "input")
+        output_flagged = self._moderation_flag(moderation.get("output"), "output")
+        if input_flagged:
+            return "I can help with learning-focused questions, but I can’t continue with this request. If this relates to a safety concern, please speak with a trusted adult."
+        if output_flagged:
+            return "I’m sorry, but I can’t show that response. Please rephrase your learning question or speak with a trusted adult if this concerns your safety."
+        return self._extract_output_text(payload)
+
+
 class LocalModelProvider:
     """Connect to a local Ollama-compatible server without an API account or key.
 
@@ -282,7 +390,7 @@ class LocalModelProvider:
                         url = part.get("image_url", {}).get("url", "")
                         if isinstance(url, str) and url.startswith("data:") and "," in url:
                             images.append(url.split(",", 1)[1])
-                row["content"] = "\\n".join(texts)
+                row["content"] = "\n".join(texts)
                 if images:
                     row["images"] = images
             local_messages.append(row)
@@ -317,7 +425,7 @@ class LocalModelProvider:
 
 
 def build_provider_from_settings(settings: dict[str, Any] | None):
-    """Build an explicitly configured local or OpenAI-compatible provider."""
+    """Build an explicitly configured supervised Responses, local or compatible provider."""
     if not isinstance(settings, dict):
         return None
     # Hosted generation is opt-in: deployment secrets must explicitly enable it
@@ -332,6 +440,18 @@ def build_provider_from_settings(settings: dict[str, Any] | None):
         timeout = int(settings.get("timeout", 60))
     except (TypeError, ValueError):
         timeout = 60
+
+    if provider_type == "openai_responses":
+        api_key = str(settings.get("api_key", "")).strip()
+        if not api_key:
+            return None
+        endpoint = str(settings.get("base_url", "https://api.openai.com/v1")).strip().rstrip("/")
+        if endpoint != "https://api.openai.com/v1":
+            raise ValueError("The supervised Responses API adapter only accepts the official OpenAI HTTPS endpoint.")
+        return OpenAIResponsesProvider(
+            api_key=api_key, model=model, timeout=timeout,
+            reasoning_effort=str(settings.get("reasoning_effort", "medium")).strip().lower(),
+        )
 
     if provider_type == "local":
         base_url = str(settings.get("base_url", "http://127.0.0.1:11434")).strip()
@@ -357,4 +477,4 @@ def build_provider_from_settings(settings: dict[str, Any] | None):
             provider.supports_vision = bool(settings.get("supports_vision", False))
             provider.provider_name = "Configured AI provider"
         return provider
-    raise ValueError("AI provider must be 'local', 'openai_compatible' or 'cloudflare_workers_ai'.")
+    raise ValueError("AI provider must be 'openai_responses', 'local', 'openai_compatible' or 'cloudflare_workers_ai'.")
