@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "dataset_name": "EduBridge Offline Learning Library",
-  "dataset_version": "2.5.0",
-  "description": "Expanded reviewed original educational reference, version 2.5.0, with 215+ concise lessons and representative intent phrases across 14 learning categories. Includes secondary-school foundations, introductory university concepts, practical computing/data skills, research literacy, English and study strategies. Not a complete curriculum or substitute for exact official qualification specifications.",
+  "dataset_version": "2.6.0",
+  "description": "Expanded reviewed original educational reference, version 2.5.0, with 215+ concise lessons and representative intent phrases across 14 learning categories. Includes secondary-school foundations, introductory university concepts, practical computing/data skills, research literacy, English and study strategies. Not a complete curriculum or substitute for exact official qualification specifications. Includes an introductory definition of chemistry and stronger baseline question coverage.",
   "training_examples": [
     [
       "Help me make a realistic study timetable",
@@ -2707,9 +2707,54 @@
     [
       "Difference between debugging and testing",
       "computer_science"
+    ],
+    [
+      "What is chemistry?",
+      "chemistry"
+    ],
+    [
+      "Define chemistry in simple words",
+      "chemistry"
+    ],
+    [
+      "What does chemistry study",
+      "chemistry"
     ]
   ],
   "knowledge_cards": [
+    {
+      "id": "chem-introduction",
+      "title": "What is chemistry?",
+      "category": "chemistry",
+      "questions": [
+        "What is chemistry?",
+        "Can you define chemistry in simple words?",
+        "What does chemistry study?",
+        "Why is chemistry important?"
+      ],
+      "keywords": [
+        "chemistry",
+        "matter",
+        "substances",
+        "atoms",
+        "molecules",
+        "composition",
+        "structure",
+        "properties",
+        "reactions"
+      ],
+      "concepts": [
+        "matter",
+        "atoms",
+        "molecules",
+        "chemical change",
+        "chemical properties"
+      ],
+      "answer": "Chemistry is the branch of science that studies matter: what substances are made of, how their particles are arranged, what properties they have, and how they change during chemical reactions. Matter includes the materials around us, such as water, air, metals, food and medicines. Chemists study atoms, molecules and ions to explain why substances behave in particular ways. Major areas include organic chemistry (many carbon compounds), inorganic chemistry (many other substances and materials), physical chemistry (energy and the behaviour of chemical systems), analytical chemistry (identifying and measuring substances) and biochemistry (chemical processes in living things). Chemistry helps us understand medicines, batteries, clean water, agriculture, materials and environmental processes. In short: chemistry explains the composition, properties and transformations of matter.",
+      "review_status": "editorial_reviewed",
+      "content_scope": "general_education",
+      "updated_at": "2026-12-08"
+    },
     {
       "id": "weekly-plan",
       "title": "Build a realistic weekly study plan",
