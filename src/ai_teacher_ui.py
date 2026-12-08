@@ -295,10 +295,10 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
                     grounded_evidence = evidence
                     if learning_reference.get("status") == "answered":
                         grounded_evidence += (
-                            "\\n\\nCURATED EDUBridge LEARNING NOTE (NOT AN OFFICIAL EXAM-BOARD SOURCE):\\n"
-                            f"Card ID: {learning_reference.get('card_id', 'not recorded')}\\n"
-                            f"Subject area: {learning_reference.get('category', 'general')}\\n"
-                            f"Title: {learning_reference.get('title', 'Learning note')}\\n"
+                            "\n\nCURATED EDUBridge LEARNING NOTE (NOT AN OFFICIAL EXAM-BOARD SOURCE):\n"
+                            f"Card ID: {learning_reference.get('card_id', 'not recorded')}\n"
+                            f"Subject area: {learning_reference.get('category', 'general')}\n"
+                            f"Title: {learning_reference.get('title', 'Learning note')}\n"
                             f"Reviewed explanation: {learning_reference.get('answer', '')}"
                         )
                     with st.spinner("Preparing a step-by-step explanation…"):
@@ -761,10 +761,10 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
                         grounded_evidence = evidence
                         if learning_reference.get("status") == "answered":
                             grounded_evidence += (
-                                "\\n\\nCURATED EDUBridge LEARNING NOTE (NOT AN OFFICIAL EXAM-BOARD SOURCE):\\n"
-                                f"Card ID: {learning_reference.get('card_id', 'not recorded')}\\n"
-                                f"Subject area: {learning_reference.get('category', 'general')}\\n"
-                                f"Title: {learning_reference.get('title', 'Learning note')}\\n"
+                                "\n\nCURATED EDUBridge LEARNING NOTE (NOT AN OFFICIAL EXAM-BOARD SOURCE):\n"
+                                f"Card ID: {learning_reference.get('card_id', 'not recorded')}\n"
+                                f"Subject area: {learning_reference.get('category', 'general')}\n"
+                                f"Title: {learning_reference.get('title', 'Learning note')}\n"
                                 f"Reviewed explanation: {learning_reference.get('answer', '')}"
                             )
                         answer = provider.answer(
