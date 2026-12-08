@@ -78,6 +78,13 @@ class OfflineNavigator:
             for card in self.cards
         ]
         self.card_matrix = self.retrieval_vectorizer.fit_transform(self.card_texts)
+        # Character n-grams make retrieval more forgiving of everyday spelling mistakes
+        # without silently rewriting the learner's question or requiring an external API.
+        self.spelling_vectorizer = TfidfVectorizer(
+            analyzer="char_wb", ngram_range=(3, 5), min_df=1,
+            max_features=120000, sublinear_tf=True,
+        )
+        self.spelling_matrix = self.spelling_vectorizer.fit_transform(self.card_texts)
 
     @property
     def metadata(self) -> dict[str, Any]:
@@ -90,6 +97,7 @@ class OfflineNavigator:
             "knowledge_categories": sorted({str(card.get("category", "general")) for card in self.cards}),
             "intent_labels": list(self.intent_labels),
             "runtime": "local_only",
+            "spelling_tolerant_retrieval": True,
         }
 
     def answer(
@@ -111,7 +119,11 @@ class OfflineNavigator:
         predicted_intent = str(self.intent_model.classes_[best_intent_index])
         intent_confidence = float(probabilities[best_intent_index])
         query_vector = self.retrieval_vectorizer.transform([query])
-        similarities = cosine_similarity(query_vector, self.card_matrix).ravel()
+        word_similarities = cosine_similarity(query_vector, self.card_matrix).ravel()
+        character_vector = self.spelling_vectorizer.transform([query])
+        character_similarities = cosine_similarity(character_vector, self.spelling_matrix).ravel()
+        # Word matching keeps topic meaning central; character matching recovers common typos.
+        similarities = (0.68 * word_similarities) + (0.32 * character_similarities)
         ranked = []
         for index, similarity in enumerate(similarities):
             card = self.cards[index]
