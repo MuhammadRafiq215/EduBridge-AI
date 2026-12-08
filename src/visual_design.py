@@ -634,6 +634,23 @@ def apply_visual_identity() -> None:
           .stApp .eb-ai-prompt:hover { transform:none !important; }
         }
 
+
+        /* Subtle, low-contrast photographic atmosphere behind every workspace. */
+        .stApp {
+          background:
+            radial-gradient(ellipse at 88% 4%,rgba(79,92,246,.11),transparent 27%),
+            radial-gradient(ellipse at 4% 48%,rgba(20,169,159,.08),transparent 25%),
+            radial-gradient(ellipse at 80% 76%,rgba(244,124,98,.045),transparent 24%),
+            linear-gradient(rgba(247,248,252,.925),rgba(241,245,250,.925)),
+            url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=2200&q=85") center/cover no-repeat !important;
+          background-attachment:fixed,fixed,fixed,fixed,fixed !important;
+        }
+        .main .block-container { position:relative; }
+        @media(max-width:700px) {
+          .stApp {
+            background-attachment:scroll,scroll,scroll,scroll,scroll !important;
+          }
+        }
 </style>
         """,
         unsafe_allow_html=True,
