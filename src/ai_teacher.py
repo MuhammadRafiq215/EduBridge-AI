@@ -288,8 +288,8 @@ class OpenAIResponsesProvider:
                 content = item.get("content", [])
                 if isinstance(content, list):
                     for part in content:
-                        if isinstance(part, dict) and part.get("type") == "output_text":
-                            text = part.get("text")
+                        if isinstance(part, dict) and part.get("type") in {"output_text", "refusal"}:
+                            text = part.get("text") or part.get("refusal")
                             if isinstance(text, str) and text.strip():
                                 parts.append(text.strip())
         if parts:
@@ -425,7 +425,7 @@ class LocalModelProvider:
 
 
 def build_provider_from_settings(settings: dict[str, Any] | None):
-    """Build an explicitly configured local or OpenAI-compatible provider."""
+    """Build an explicitly configured supervised Responses, local or compatible provider."""
     if not isinstance(settings, dict):
         return None
     # Hosted generation is opt-in: deployment secrets must explicitly enable it
