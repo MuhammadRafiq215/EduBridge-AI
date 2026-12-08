@@ -95,7 +95,7 @@ class OfflineNavigator:
         ]
         self.focused_vectorizer = TfidfVectorizer(
             lowercase=True, strip_accents="unicode", ngram_range=(1, 3),
-            sublinear_tf=True, token_pattern=r"(?u)\\b\\w+\\b",
+            sublinear_tf=True, token_pattern=r"(?u)\b\w+\b",
         )
         self.focused_matrix = self.focused_vectorizer.fit_transform(self.focused_texts)
         self.vocabulary = {
