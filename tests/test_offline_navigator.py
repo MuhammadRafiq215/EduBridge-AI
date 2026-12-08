@@ -12,8 +12,8 @@ class TestOfflineNavigator(unittest.TestCase):
         metadata = self.engine.metadata
         self.assertEqual(metadata["runtime"], "local_only")
         self.assertEqual(metadata["retrieval_strategy"], "focused_plus_full_text_and_character_ngrams")
-        self.assertGreaterEqual(metadata["knowledge_cards"], 175)
-        self.assertGreaterEqual(metadata["training_examples"], 590)
+        self.assertGreaterEqual(metadata["knowledge_cards"], 490)
+        self.assertGreaterEqual(metadata["training_examples"], 1200)
         self.assertGreaterEqual(metadata["intent_categories"], 10)
         self.assertGreaterEqual(len(metadata["knowledge_categories"]), 12)
 
@@ -87,6 +87,29 @@ class TestOfflineNavigator(unittest.TestCase):
         self.assertEqual(result["status"], "answered", result)
         self.assertEqual(result["category"], "mathematics", result)
         self.assertIn("parabola", result["answer"].lower())
+
+
+    def test_core_subject_library_is_balanced_and_doubled(self):
+        counts = {}
+        for card in self.engine.cards:
+            counts[card["category"]] = counts.get(card["category"], 0) + 1
+        for category in ("mathematics", "physics", "chemistry", "biology", "computer_science"):
+            with self.subTest(category=category):
+                self.assertGreaterEqual(counts.get(category, 0), 55)
+
+    def test_new_core_subject_foundations_are_retrievable(self):
+        cases = [
+            ("Explain logarithms in simple words", "mathematics"),
+            ("What is Newton's third law?", "physics"),
+            ("What are isotopes?", "chemistry"),
+            ("Explain osmosis", "biology"),
+            ("What is binary representation?", "computer_science"),
+        ]
+        for question, category in cases:
+            with self.subTest(question=question):
+                result = self.engine.answer(question)
+                self.assertEqual(result["status"], "answered", result)
+                self.assertEqual(result["category"], category, result)
 
     def test_does_not_invent_answers_for_unknown_questions(self):
         result = self.engine.answer("What is the capital of a fictional planet called Zorblax?")
