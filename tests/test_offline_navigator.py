@@ -144,8 +144,6 @@ class TestOfflineNavigator(unittest.TestCase):
         self.assertIn("parabola", result["answer"].lower())
         self.assertIn("vertex", result["answer"].lower())
 
-if __name__ == "__main__":
-    unittest.main()
 
 
     def test_third_subject_expansion_retrieves_new_foundation_topics(self):
@@ -162,3 +160,7 @@ if __name__ == "__main__":
                 self.assertEqual(result["status"], "answered", result)
                 self.assertEqual(result["category"], category, result)
                 self.assertIn(expected, result["answer"].lower())
+
+
+if __name__ == "__main__":
+    unittest.main()
