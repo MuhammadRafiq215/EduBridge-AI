@@ -420,35 +420,101 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
 def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None = None) -> None:
     st.markdown("""
     <style>
-    .eb-ai-hero{position:relative;overflow:hidden;padding:30px 32px;border-radius:26px;background:linear-gradient(118deg,#171a35 0%,#343579 58%,#168d9a 100%);color:#fff;margin:2px 0 18px;box-shadow:0 18px 42px rgba(39,39,105,.16)}
-    .eb-ai-hero:after{content:"";position:absolute;width:230px;height:230px;right:-65px;top:-135px;border:1px solid rgba(255,255,255,.22);border-radius:50%;box-shadow:0 0 0 25px rgba(255,255,255,.045),0 0 0 52px rgba(255,255,255,.03)}
-    .eb-ai-kicker{font-size:10px;font-weight:800;letter-spacing:1.8px;color:#d8fa83;text-transform:uppercase}
-    .eb-ai-hero h1{color:#fff!important;font-size:clamp(27px,3.8vw,42px);line-height:1.08;margin:10px 0}
-    .eb-ai-hero p{color:#e5e8ff;max-width:760px;line-height:1.6;margin:0;font-size:14px}
-    .eb-ai-pill{display:inline-block;padding:7px 11px;margin:14px 6px 0 0;border:1px solid rgba(255,255,255,.2);border-radius:999px;background:rgba(255,255,255,.1);color:#f5f6ff;font-size:11px;font-weight:700}
-    .eb-ai-prompt{height:100%;min-height:94px;padding:14px 15px;border:1px solid #e5e7f5;border-radius:16px;background:linear-gradient(145deg,#fff,#f8f8ff);box-shadow:0 6px 18px rgba(36,39,85,.04)}
-    .eb-ai-prompt strong{display:block;color:#292b67;font-size:13px;margin-bottom:5px}
-    .eb-ai-prompt span{display:block;color:#737b98;font-size:11px;line-height:1.5}
-    .eb-ai-note{padding:13px 15px;border:1px solid #e3e7f5;border-radius:14px;background:#f8f9ff;color:#505875;font-size:12px;line-height:1.55}
-    .eb-ai-hero p{max-width:620px}
-    div[data-testid="stChatMessage"]{max-width:900px;margin-inline:auto}
-    div[data-testid="stChatInput"]{max-width:900px;margin-inline:auto}
-    div[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"]{line-height:1.68}
+    .eb-ai-hero{
+      position:relative;isolation:isolate;overflow:hidden;
+      min-height:330px;display:flex;align-items:center;
+      padding:clamp(25px,4.5vw,52px);border-radius:28px;
+      background:
+        linear-gradient(100deg,rgba(10,17,43,.97) 0%,rgba(28,34,91,.91) 48%,rgba(22,111,129,.60) 100%),
+        url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=2200&q=88") center 45%/cover;
+      color:#fff;margin:3px 0 20px;
+      border:1px solid rgba(255,255,255,.22);
+      box-shadow:0 28px 72px rgba(26,35,94,.24);
+    }
+    .eb-ai-hero:before{
+      content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+      background:
+        radial-gradient(circle at 83% 25%,rgba(117,238,224,.28),transparent 23%),
+        linear-gradient(115deg,transparent 35%,rgba(255,255,255,.07) 100%);
+      animation:ebAiAtmosphere 10s ease-in-out infinite alternate;
+    }
+    .eb-ai-hero:after{
+      content:"";position:absolute;z-index:-1;right:7%;top:12%;
+      width:210px;height:210px;border:1px solid rgba(255,255,255,.38);
+      border-radius:50%;box-shadow:0 0 0 25px rgba(255,255,255,.07),0 0 0 55px rgba(255,255,255,.035);
+      animation:ebAiOrbit 30s linear infinite;
+    }
+    .eb-ai-copy{position:relative;z-index:1;max-width:720px}
+    .eb-ai-kicker{
+      display:inline-flex;align-items:center;gap:8px;
+      font-size:10px;font-weight:850;letter-spacing:2px;color:#e2ff9b;
+      text-transform:uppercase;padding:9px 13px;border-radius:999px;
+      border:1px solid rgba(226,255,155,.3);background:rgba(226,255,155,.1);
+      backdrop-filter:blur(12px)
+    }
+    .eb-ai-hero h1{
+      color:#fff!important;font-size:clamp(34px,5vw,60px)!important;
+      line-height:1.02!important;letter-spacing:-.06em!important;
+      margin:20px 0 13px!important;max-width:690px;text-wrap:balance;
+      text-shadow:0 3px 26px rgba(0,0,0,.2)
+    }
+    .eb-ai-hero h1 em{font-style:normal;color:#8ce9df}
+    .eb-ai-hero p{color:#e9edff;max-width:590px;line-height:1.75;margin:0;font-size:clamp(14px,1.5vw,17px)}
+    .eb-ai-pill{
+      display:inline-flex;align-items:center;gap:6px;
+      padding:8px 12px;margin:20px 7px 0 0;
+      border:1px solid rgba(255,255,255,.24);border-radius:999px;
+      background:rgba(255,255,255,.13);color:#f7f8ff;font-size:11px;
+      font-weight:750;backdrop-filter:blur(12px)
+    }
+    .eb-ai-studio-label{
+      display:flex;align-items:center;gap:9px;margin:0 0 13px;
+      color:#5963cf;font-size:10px;font-weight:850;letter-spacing:1.6px;
+      text-transform:uppercase
+    }
+    .eb-ai-studio-label:before{content:"";width:24px;height:2px;border-radius:5px;background:linear-gradient(90deg,#6258e8,#1ab4ac)}
+    .eb-ai-prompt{
+      height:100%;min-height:108px;padding:17px 18px;
+      border:1px solid #e2e6f2;border-radius:19px;
+      background:linear-gradient(145deg,#fff 0%,#f7f7ff 68%,#effbf9 100%);
+      box-shadow:0 10px 28px rgba(36,39,85,.055);
+      transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease
+    }
+    .eb-ai-prompt:hover{transform:translateY(-4px);border-color:#c9ccff;box-shadow:0 18px 36px rgba(48,53,126,.11)}
+    .eb-ai-prompt strong{display:block;color:#292b67;font-size:13px;margin-bottom:6px}
+    .eb-ai-prompt span{display:block;color:#69738f;font-size:11px;line-height:1.6}
+    .eb-ai-note{padding:14px 16px;border:1px solid #dce5fa;border-radius:15px;background:linear-gradient(110deg,#f0f1ff,#eafaf7);color:#43516d;font-size:12px;line-height:1.65}
+    div[data-testid="stChatMessage"]{max-width:900px;margin-inline:auto;border:1px solid #e5e9f4;border-radius:19px;padding:14px 17px;background:linear-gradient(145deg,#fff,#fcfcff);box-shadow:0 8px 24px rgba(25,34,75,.045)}
+    div[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"]{line-height:1.72}
+    div[data-testid="stChatInput"]{max-width:900px;margin-inline:auto;border:1px solid #cbd4f0;border-radius:20px;box-shadow:0 12px 34px rgba(35,47,111,.09)}
+    @keyframes ebAiAtmosphere{from{opacity:.58;transform:translateX(-.6%)}to{opacity:1;transform:translateX(.6%)}}
+    @keyframes ebAiOrbit{to{transform:rotate(360deg)}}
+    @media(max-width:850px){.eb-ai-hero{min-height:300px}.eb-ai-hero:after{right:-70px;opacity:.65}}
     @media(max-width:700px){
-      .eb-ai-hero{padding:21px 18px}
-      .eb-ai-hero h1{font-size:clamp(25px,7vw,32px)}
-      .eb-ai-pill{font-size:10px;padding:6px 9px;margin:10px 4px 0 0}
+      .eb-ai-hero{min-height:0;padding:26px 21px;border-radius:21px;background-position:center,62% center}
+      .eb-ai-hero h1{font-size:clamp(34px,9vw,48px)!important}
+      .eb-ai-pill{font-size:10px;padding:7px 9px;margin:13px 4px 0 0}
+      .eb-ai-hero:after{width:130px;height:130px;right:-60px;top:5%}
+      .eb-ai-prompt{min-height:0;padding:15px}
       div[data-testid="stChatMessage"]{padding:11px 12px}
     }
-    div[data-testid="stChatMessage"]{border:1px solid #e9eaf5;border-radius:17px;padding:14px 16px;background:#fff;box-shadow:0 5px 18px rgba(38,40,88,.035)}
-    @media(max-width:700px){.eb-ai-hero{padding:23px 21px;border-radius:20px}.eb-ai-hero h1{font-size:29px}}
+    @media(prefers-reduced-motion:reduce){
+      .eb-ai-hero:before,.eb-ai-hero:after{animation:none!important}
+      .eb-ai-prompt{transition:none!important}
+      .eb-ai-prompt:hover{transform:none}
+    }
     </style>
-    <div class="eb-ai-hero">
-      <div class="eb-ai-kicker">YOUR STUDY SPACE</div>
-      <h1>Learn it. Practise it. Own it.</h1>
-      <p>Subject-aware explanations, one clear step at a time.</p>
-      <span class="eb-ai-pill">Subject-aware</span><span class="eb-ai-pill">Guided practice</span><span class="eb-ai-pill">Source-aware</span>
-    </div>
+    <section class="eb-ai-hero">
+      <div class="eb-ai-copy">
+        <div class="eb-ai-kicker">✦ YOUR PERSONAL LEARNING INTELLIGENCE STUDIO</div>
+        <h1>Understand more.<br><em>Learn with confidence.</em></h1>
+        <p>A focused space for clear explanations, thoughtful practice and source-aware study support — shaped around the subject you are learning today.</p>
+        <span class="eb-ai-pill">✦ Subject-aware guidance</span>
+        <span class="eb-ai-pill">◎ Guided practice</span>
+        <span class="eb-ai-pill">↗ Evidence-aware learning</span>
+      </div>
+    </section>
+    <div class="eb-ai-studio-label">A thoughtful space to ask, explore and practise</div>
     """, unsafe_allow_html=True)
 
     coverage = specification_coverage_summary()
