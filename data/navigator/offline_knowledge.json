@@ -1179,6 +1179,46 @@
     [
       "I do not understand this concept at all",
       "concept_learning"
+    ],
+    [
+      "What is a derivative in calculus?",
+      "mathematics"
+    ],
+    [
+      "Can you teach me integration step by step?",
+      "mathematics"
+    ],
+    [
+      "What is the law of conservation of momentum?",
+      "physics"
+    ],
+    [
+      "Explain temperature and internal energy",
+      "physics"
+    ],
+    [
+      "What happens at chemical equilibrium?",
+      "chemistry"
+    ],
+    [
+      "What is a functional group in chemistry?",
+      "chemistry"
+    ],
+    [
+      "How do genes and alleles affect inheritance?",
+      "biology"
+    ],
+    [
+      "What is an artificial neural network?",
+      "data_science"
+    ],
+    [
+      "How do I calculate precision and recall?",
+      "data_science"
+    ],
+    [
+      "Please explain English grammar with examples",
+      "english_language"
     ]
   ],
   "knowledge_cards": [
