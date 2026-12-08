@@ -779,6 +779,74 @@ def apply_visual_identity() -> None:
           section[data-testid="stSidebar"] [data-testid="stRadio"] label,section[data-testid="stSidebar"] [data-testid="stPageLink"] a { transition:none !important; }
           section[data-testid="stSidebar"] [data-testid="stRadio"] label:hover,section[data-testid="stSidebar"] [data-testid="stPageLink"] a:hover { transform:none !important; }
         }
+
+        /* Expanded learning-studio navigation and richer workspace photography. */
+        section[data-testid="stSidebar"] {
+          width: 20rem !important;
+          min-width: 20rem !important;
+          max-width: 20rem !important;
+        }
+        section[data-testid="stSidebar"] > div {
+          padding-left: 1rem !important;
+          padding-right: 1rem !important;
+        }
+        .eb-sidebar-cover { height: 112px !important; border-radius: 18px !important; }
+        .eb-sidebar-workspace {
+          min-height: 116px; display:flex; flex-direction:column; justify-content:flex-end;
+          gap:3px; margin:14px 0 8px; padding:14px 15px; border-radius:17px;
+          border:1px solid rgba(255,255,255,.18); background-position:center 48%; background-size:cover;
+          box-shadow:0 12px 27px rgba(0,0,0,.18); overflow:hidden;
+        }
+        .eb-sidebar-workspace span { font-size:23px; line-height:1.1; color:#fff; font-weight:800; }
+        .eb-sidebar-workspace strong { font-size:14px; color:#fff; letter-spacing:.01em; }
+        .eb-sidebar-workspace small { color:#e2e9f8; font-size:10px; line-height:1.4; }
+        .eb-sidebar-brand-copy strong { font-size:16px !important; }
+        .eb-sidebar-brand-copy small { letter-spacing:1.35px !important; }
+        .eb-ai-story {
+          display:grid; grid-template-columns:minmax(230px,.82fr) minmax(0,1.18fr);
+          gap:24px; align-items:stretch; margin:14px 0 27px; padding:16px;
+          border:1px solid #e1e7ef; border-radius:22px;
+          background:linear-gradient(135deg,#f2f7f7 0%,#f4f4ff 100%);
+          box-shadow:0 12px 30px rgba(20,33,61,.055);
+        }
+        .eb-ai-story-photo {
+          min-height:260px; border-radius:17px; background:
+            linear-gradient(0deg,rgba(13,24,48,.16),rgba(13,24,48,.02)),
+            url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=86") center/cover;
+          box-shadow:0 10px 25px rgba(20,33,61,.10);
+        }
+        .eb-ai-story-copy { padding:12px 10px 10px 0; }
+        .eb-ai-story-copy > span { color:#5d61b8; font-size:10px; font-weight:850; letter-spacing:1.4px; }
+        .eb-ai-story-copy h3 { color:#202b48 !important; font-size:clamp(21px,2.6vw,29px) !important; margin:10px 0 8px !important; }
+        .eb-ai-story-copy p,.eb-ai-story-copy li { color:#5e6b82; font-size:13px; line-height:1.75; }
+        .eb-ai-story-copy ul { padding-left:19px; margin:12px 0 0; }
+        .eb-dashboard-photo-strip {
+          display:grid; grid-template-columns:1.3fr .7fr; gap:13px; margin:15px 0 20px;
+        }
+        .eb-dashboard-photo-main,.eb-dashboard-photo-side {
+          min-height:166px; display:flex; flex-direction:column; justify-content:flex-end; gap:7px;
+          padding:20px; border-radius:19px; background-position:center; background-size:cover;
+          box-shadow:0 12px 30px rgba(20,33,61,.10); overflow:hidden;
+        }
+        .eb-dashboard-photo-main {
+          background-image:linear-gradient(90deg,rgba(13,24,48,.86),rgba(13,24,48,.12)),
+            url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1400&q=84");
+        }
+        .eb-dashboard-photo-side {
+          background-image:linear-gradient(0deg,rgba(13,24,48,.78),rgba(13,24,48,.06)),
+            url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=84");
+        }
+        .eb-dashboard-photo-strip span { color:#e4f3a0; font-size:10px; font-weight:850; letter-spacing:1.5px; }
+        .eb-dashboard-photo-strip strong { color:#fff; max-width:480px; font-size:clamp(17px,2.4vw,24px); line-height:1.2; }
+        @media(max-width:760px) {
+          section[data-testid="stSidebar"] { width:18rem !important; min-width:18rem !important; max-width:18rem !important; }
+          .eb-ai-story { grid-template-columns:1fr; gap:14px; }
+          .eb-ai-story-photo { min-height:190px; }
+          .eb-ai-story-copy { padding:3px 4px 7px; }
+          .eb-dashboard-photo-strip { grid-template-columns:1fr; }
+          .eb-dashboard-photo-main,.eb-dashboard-photo-side { min-height:135px; }
+        }
+
 </style>
         """,
         unsafe_allow_html=True,
