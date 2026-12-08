@@ -58,6 +58,14 @@ def _latest_indicator(country_code: str, indicator_code: str) -> dict:
 
 
 def _render_global_explorer() -> None:
+    st.markdown(
+        '<section class="eb-research-panel eb-global-panel">'
+        '<div class="eb-research-copy"><span class="eb-research-kicker">WORLD BANK · OPEN DATA</span>'
+        '<h2>See education through a global lens.</h2>'
+        '<p>Explore published indicators, compare reporting economies and follow every figure back to its source.</p>'
+        '<span class="eb-research-chip">🌐 Global evidence</span><span class="eb-research-chip">↗ Source-linked data</span>'
+        '</div></section>', unsafe_allow_html=True,
+    )
     st.markdown("## 🌍 Education around the world")
     st.caption("Compare published country-level indicators. These describe education systems, not individual students.")
     try:
@@ -121,6 +129,14 @@ def _render_global_explorer() -> None:
 
 
 def _render_my_learning_insights(profile: dict | None) -> None:
+    st.markdown(
+        '<section class="eb-research-panel eb-personal-panel">'
+        '<div class="eb-research-copy"><span class="eb-research-kicker">YOUR PRIVATE LEARNING SPACE</span>'
+        '<h2>Make your progress easier to understand.</h2>'
+        '<p>Turn the topics you record into thoughtful review ideas and a clearer picture of your learning journey.</p>'
+        '<span class="eb-research-chip">✦ Learner-owned insights</span><span class="eb-research-chip">◎ Private by design</span>'
+        '</div></section>', unsafe_allow_html=True,
+    )
     st.markdown("## ✨ My learning insights")
     profile = profile if isinstance(profile, dict) else {}
     entries = profile.get("topic_progress", [])
@@ -176,6 +192,59 @@ def _render_my_learning_insights(profile: dict | None) -> None:
 
 
 def render_research_lab(hero, profile: dict | None = None) -> None:
+    st.markdown(
+        """
+        <style>
+        .eb-research-panel{
+          position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;
+          min-height:265px;padding:clamp(24px,4vw,42px);margin:5px 0 22px;
+          border-radius:25px;border:1px solid rgba(255,255,255,.22);color:#fff;
+          box-shadow:0 24px 58px rgba(23,39,82,.17);
+          background-position:center,center;background-size:cover;
+        }
+        .eb-global-panel{
+          background-image:linear-gradient(105deg,rgba(12,22,52,.96),rgba(34,53,112,.84) 58%,rgba(12,117,132,.58)),
+          url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2000&q=88");
+        }
+        .eb-personal-panel{
+          background-image:linear-gradient(105deg,rgba(16,25,58,.95),rgba(57,55,132,.82) 58%,rgba(18,132,131,.55)),
+          url("https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=2000&q=88");
+        }
+        .eb-research-panel:before{
+          content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+          background:radial-gradient(circle at 84% 18%,rgba(124,239,221,.25),transparent 27%);
+          animation:ebResearchGlow 8s ease-in-out infinite alternate;
+        }
+        .eb-research-panel:after{
+          content:"";position:absolute;z-index:-1;right:7%;top:13%;width:170px;height:170px;
+          border:1px solid rgba(255,255,255,.3);border-radius:50%;
+          box-shadow:0 0 0 23px rgba(255,255,255,.055),0 0 0 48px rgba(255,255,255,.03);
+          animation:ebResearchOrbit 36s linear infinite;
+        }
+        .eb-research-copy{position:relative;z-index:1;max-width:700px}
+        .eb-research-kicker{display:inline-flex;padding:7px 11px;border-radius:999px;
+          border:1px solid rgba(219,255,180,.32);background:rgba(219,255,180,.10);
+          color:#e3ffad;font-size:10px;font-weight:850;letter-spacing:1.6px}
+        .eb-research-panel h2{color:#fff!important;font-size:clamp(29px,4vw,45px)!important;
+          line-height:1.08!important;letter-spacing:-.05em!important;margin:15px 0 10px!important}
+        .eb-research-panel p{color:#e7edff!important;font-size:14px;line-height:1.75;max-width:610px;margin:0}
+        .eb-research-chip{display:inline-block;margin:16px 7px 0 0;padding:7px 11px;
+          border-radius:999px;border:1px solid rgba(255,255,255,.23);
+          background:rgba(255,255,255,.12);color:#fff;font-size:10px;font-weight:750}
+        @keyframes ebResearchGlow{from{opacity:.5;transform:translateX(-.5%)}to{opacity:1;transform:translateX(.5%)}}
+        @keyframes ebResearchOrbit{to{transform:rotate(360deg)}}
+        @media(max-width:700px){
+          .eb-research-panel{min-height:230px;padding:23px 19px;border-radius:20px;background-position:center,62% center}
+          .eb-research-panel:after{right:-80px;opacity:.55}
+          .eb-research-panel h2{font-size:clamp(28px,8vw,37px)!important}
+        }
+        @media(prefers-reduced-motion:reduce){
+          .eb-research-panel:before,.eb-research-panel:after{animation:none!important}
+        }
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
     hero(
         "Explore the world. Understand your progress.",
         "Compare global education indicators and discover your own next learning steps.",
