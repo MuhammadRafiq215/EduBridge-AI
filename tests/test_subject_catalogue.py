@@ -3,6 +3,7 @@ import unittest
 from pathlib import Path
 
 from src.knowledge_base import load_registry
+from src.subject_catalogue import matches_subject_family
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -41,6 +42,15 @@ class SubjectCatalogueTests(unittest.TestCase):
             for source_id in record.get("source_ids", []):
                 with self.subTest(system=record.get("system"), source_id=source_id):
                     self.assertIn(source_id, self.source_ids)
+
+    def test_arts_filter_does_not_match_artificial_intelligence(self):
+        self.assertTrue(matches_subject_family("Art and Model Drawing", ["Art", "Design"]))
+        self.assertTrue(matches_subject_family("Fine Arts", ["Art", "Design"]))
+        self.assertFalse(matches_subject_family("Artificial Intelligence", ["Art", "Design"]))
+
+    def test_subject_family_matching_is_case_insensitive(self):
+        self.assertTrue(matches_subject_family("COMPUTER SCIENCE", ["Computer"]))
+        self.assertTrue(matches_subject_family("Mathematics", ["Math"]))
 
     def test_catalogue_policy_avoids_grade_and_completeness_assumptions(self):
         policy = self.catalogue.get("policy", {})
