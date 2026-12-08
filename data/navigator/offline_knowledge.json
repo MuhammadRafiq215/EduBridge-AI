@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "dataset_name": "EduBridge Offline Learning Library",
-  "dataset_version": "2.2.0",
-  "description": "Expanded original, curated learning library with additional mathematics, physics, chemistry, biology, computer science, data science and English lessons. Retrieval includes character n-gram matching to better handle common student spelling mistakes. General explanations are distinct from verified exam specifications.",
+  "dataset_version": "2.3.0",
+  "description": "Expanded original, curated learning library with 28 additional cross-subject lessons covering mathematics, physics, chemistry, biology, computer science, data science, research skills, English and digital literacy. Retrieval includes word and character n-grams for spelling tolerance. General explanations remain distinct from verified exam specifications.",
   "training_examples": [
     [
       "Help me make a realistic study timetable",
@@ -1219,6 +1219,390 @@
     [
       "Please explain English grammar with examples",
       "english_language"
+    ],
+    [
+      "What is probability",
+      "mathematics"
+    ],
+    [
+      "How do I calculate the chance of an event",
+      "mathematics"
+    ],
+    [
+      "Teach me understand probability and simple events",
+      "mathematics"
+    ],
+    [
+      "What is the difference between mean median and mode",
+      "mathematics"
+    ],
+    [
+      "How do I find the average of data",
+      "mathematics"
+    ],
+    [
+      "Teach me choose and calculate mean, median and mode",
+      "mathematics"
+    ],
+    [
+      "What does differentiation mean",
+      "mathematics"
+    ],
+    [
+      "How do I differentiate a power of x",
+      "mathematics"
+    ],
+    [
+      "Teach me understand differentiation as a rate of change",
+      "mathematics"
+    ],
+    [
+      "What is integration in maths",
+      "mathematics"
+    ],
+    [
+      "How do I integrate powers of x",
+      "mathematics"
+    ],
+    [
+      "Teach me understand integration and reverse differentiation",
+      "mathematics"
+    ],
+    [
+      "How do vector components work",
+      "mathematics"
+    ],
+    [
+      "How do I resolve a vector into horizontal and vertical parts",
+      "mathematics"
+    ],
+    [
+      "Teach me resolve vectors into perpendicular components",
+      "mathematics"
+    ],
+    [
+      "Explain Ohms law",
+      "physics"
+    ],
+    [
+      "How are voltage current and resistance related",
+      "physics"
+    ],
+    [
+      "Teach me use current, potential difference and resistance",
+      "physics"
+    ],
+    [
+      "What is the wave equation",
+      "physics"
+    ],
+    [
+      "How are frequency wavelength and speed related",
+      "physics"
+    ],
+    [
+      "Teach me connect wave speed, frequency and wavelength",
+      "physics"
+    ],
+    [
+      "What is conservation of energy",
+      "physics"
+    ],
+    [
+      "How does energy change form in a system",
+      "physics"
+    ],
+    [
+      "Teach me apply conservation of energy",
+      "physics"
+    ],
+    [
+      "What is momentum",
+      "physics"
+    ],
+    [
+      "When is momentum conserved in a collision",
+      "physics"
+    ],
+    [
+      "Teach me understand momentum and its conservation",
+      "physics"
+    ],
+    [
+      "What is a mole in chemistry",
+      "chemistry"
+    ],
+    [
+      "How do I calculate moles from mass",
+      "chemistry"
+    ],
+    [
+      "Teach me calculate amount of substance using moles",
+      "chemistry"
+    ],
+    [
+      "What are the types of chemical bonding",
+      "chemistry"
+    ],
+    [
+      "Explain ionic versus covalent bonding",
+      "chemistry"
+    ],
+    [
+      "Teach me compare ionic, covalent and metallic bonding",
+      "chemistry"
+    ],
+    [
+      "What is pH",
+      "chemistry"
+    ],
+    [
+      "What is the difference between acids and alkalis",
+      "chemistry"
+    ],
+    [
+      "Teach me understand acids, bases and the ph scale",
+      "chemistry"
+    ],
+    [
+      "What makes a chemical reaction faster",
+      "chemistry"
+    ],
+    [
+      "How do temperature and concentration affect rate",
+      "chemistry"
+    ],
+    [
+      "Teach me explain factors that affect reaction rate",
+      "chemistry"
+    ],
+    [
+      "What is the difference between mitosis and meiosis",
+      "biology"
+    ],
+    [
+      "Why do cells divide",
+      "biology"
+    ],
+    [
+      "Teach me compare mitosis and meiosis",
+      "biology"
+    ],
+    [
+      "What is the difference between DNA and a gene",
+      "biology"
+    ],
+    [
+      "How are characteristics inherited",
+      "biology"
+    ],
+    [
+      "Teach me understand dna, genes and inheritance",
+      "biology"
+    ],
+    [
+      "What is cellular respiration",
+      "biology"
+    ],
+    [
+      "How do cells release energy from glucose",
+      "biology"
+    ],
+    [
+      "Teach me explain cellular respiration",
+      "biology"
+    ],
+    [
+      "How does natural selection work",
+      "biology"
+    ],
+    [
+      "What is evolution by natural selection",
+      "biology"
+    ],
+    [
+      "Teach me understand evolution by natural selection",
+      "biology"
+    ],
+    [
+      "What is a relational database",
+      "computer_science"
+    ],
+    [
+      "What are primary and foreign keys",
+      "computer_science"
+    ],
+    [
+      "Teach me understand relational databases and keys",
+      "computer_science"
+    ],
+    [
+      "How does a computer network work",
+      "computer_science"
+    ],
+    [
+      "What is the difference between LAN and WAN",
+      "computer_science"
+    ],
+    [
+      "Teach me understand computer networks and the internet",
+      "computer_science"
+    ],
+    [
+      "What is cybersecurity",
+      "digital_literacy"
+    ],
+    [
+      "How can I keep my accounts and devices safer",
+      "digital_literacy"
+    ],
+    [
+      "Teach me learn the core principles of cybersecurity",
+      "digital_literacy"
+    ],
+    [
+      "What is object oriented programming",
+      "computer_science"
+    ],
+    [
+      "Explain classes and objects",
+      "computer_science"
+    ],
+    [
+      "Teach me understand object-oriented programming",
+      "computer_science"
+    ],
+    [
+      "Why do we split a dataset",
+      "data_science"
+    ],
+    [
+      "What is the difference between training and test data",
+      "data_science"
+    ],
+    [
+      "Teach me separate training, validation and test data",
+      "data_science"
+    ],
+    [
+      "What is a confusion matrix",
+      "data_science"
+    ],
+    [
+      "Explain precision recall and F1 score",
+      "data_science"
+    ],
+    [
+      "Teach me read a confusion matrix and classification metrics",
+      "data_science"
+    ],
+    [
+      "What is linear regression",
+      "data_science"
+    ],
+    [
+      "How does a regression model make predictions",
+      "data_science"
+    ],
+    [
+      "Teach me understand linear regression",
+      "data_science"
+    ],
+    [
+      "How do I clean a dataset",
+      "data_science"
+    ],
+    [
+      "What should I do with missing values and duplicates",
+      "data_science"
+    ],
+    [
+      "Teach me plan a careful data-cleaning workflow",
+      "data_science"
+    ],
+    [
+      "What is a pandas DataFrame",
+      "data_science"
+    ],
+    [
+      "How do I filter and summarise tabular data in Python",
+      "data_science"
+    ],
+    [
+      "Teach me work with rows and columns in a pandas dataframe",
+      "data_science"
+    ],
+    [
+      "How do I write a strong paragraph",
+      "english_language"
+    ],
+    [
+      "How should I structure an academic paragraph",
+      "english_language"
+    ],
+    [
+      "Teach me build a clear academic paragraph",
+      "english_language"
+    ],
+    [
+      "What is the difference between a phrase and a clause",
+      "english_language"
+    ],
+    [
+      "How do I identify independent and dependent clauses",
+      "english_language"
+    ],
+    [
+      "Teach me distinguish phrases, clauses and sentence structure",
+      "english_language"
+    ],
+    [
+      "What are the steps of the scientific method",
+      "research_skills"
+    ],
+    [
+      "How do I write a testable hypothesis",
+      "research_skills"
+    ],
+    [
+      "Teach me use the scientific method to investigate a question",
+      "research_skills"
+    ],
+    [
+      "Does correlation mean causation",
+      "research_skills"
+    ],
+    [
+      "What is the difference between correlation and causation",
+      "research_skills"
+    ],
+    [
+      "Teach me tell correlation apart from causation",
+      "research_skills"
+    ],
+    [
+      "What is the difference between AI and machine learning",
+      "data_science"
+    ],
+    [
+      "How does machine learning learn from data",
+      "data_science"
+    ],
+    [
+      "Teach me understand artificial intelligence and machine learning",
+      "data_science"
+    ],
+    [
+      "What is Big O notation",
+      "computer_science"
+    ],
+    [
+      "How do I compare the efficiency of algorithms",
+      "computer_science"
+    ],
+    [
+      "Teach me compare algorithm efficiency and big o notation",
+      "computer_science"
     ]
   ],
   "knowledge_cards": [
@@ -3347,6 +3731,583 @@
         "adverb"
       ],
       "answer": "Parts of speech describe the roles words play in a sentence. A noun names a person, place, thing or idea. A verb expresses an action or state. An adjective describes a noun, while an adverb often modifies a verb, adjective or another adverb. In 'The careful student writes clearly', 'student' is a noun, 'writes' is a verb, 'careful' is an adjective and 'clearly' is an adverb. A word's role can change depending on how it is used in a sentence."
+    },
+    {
+      "id": "probability-foundations",
+      "title": "Understand probability and simple events",
+      "category": "mathematics",
+      "questions": [
+        "What is probability",
+        "How do I calculate the chance of an event"
+      ],
+      "keywords": [
+        "probability",
+        "outcomes",
+        "sample space",
+        "event",
+        "chance"
+      ],
+      "answer": "Probability measures how likely an event is. For equally likely outcomes, P(event) = number of favourable outcomes ÷ total number of possible outcomes. A probability is between 0 and 1: 0 means impossible and 1 means certain. For a fair six-sided die, the probability of rolling an even number is 3/6 = 1/2 because 2, 4 and 6 are favourable. Always check whether outcomes are equally likely before using this formula."
+    },
+    {
+      "id": "statistics-mean-median-mode",
+      "title": "Choose and calculate mean, median and mode",
+      "category": "mathematics",
+      "questions": [
+        "What is the difference between mean median and mode",
+        "How do I find the average of data"
+      ],
+      "keywords": [
+        "mean",
+        "median",
+        "mode",
+        "average",
+        "statistics",
+        "outlier"
+      ],
+      "answer": "The mean is the sum of all values divided by the number of values. The median is the middle value after sorting the data; with an even number of values, average the two middle values. The mode is the most frequent value, and a dataset can have more than one mode or no mode. The mean uses every value but can be pulled by extreme outliers; the median is often more representative for skewed data. State which measure you use and why."
+    },
+    {
+      "id": "differentiation-first-principles",
+      "title": "Understand differentiation as a rate of change",
+      "category": "mathematics",
+      "questions": [
+        "What does differentiation mean",
+        "How do I differentiate a power of x"
+      ],
+      "keywords": [
+        "differentiation",
+        "derivative",
+        "gradient",
+        "rate of change",
+        "power rule"
+      ],
+      "answer": "Differentiation finds how quickly a quantity changes with respect to another quantity. On a graph, the derivative gives the gradient of the tangent at a point. For a power, the power rule is d(x^n)/dx = n x^(n−1). For example, if y = 3x², then dy/dx = 6x. Differentiate each term separately, remember that the derivative of a constant is zero, and interpret the result with the variables and units used in the question."
+    },
+    {
+      "id": "integration-as-accumulation",
+      "title": "Understand integration and reverse differentiation",
+      "category": "mathematics",
+      "questions": [
+        "What is integration in maths",
+        "How do I integrate powers of x"
+      ],
+      "keywords": [
+        "integration",
+        "antiderivative",
+        "area under curve",
+        "constant of integration"
+      ],
+      "answer": "Integration can reverse differentiation and can also represent accumulated quantity, such as signed area under a curve. For powers other than x⁻¹, the power rule is ∫x^n dx = x^(n+1)/(n+1) + C. For example, ∫4x³ dx = x⁴ + C. The constant C is included because differentiating any constant gives zero. For a definite integral, evaluate the antiderivative at the upper limit and subtract its value at the lower limit."
+    },
+    {
+      "id": "vectors-components",
+      "title": "Resolve vectors into perpendicular components",
+      "category": "mathematics",
+      "questions": [
+        "How do vector components work",
+        "How do I resolve a vector into horizontal and vertical parts"
+      ],
+      "keywords": [
+        "vectors",
+        "components",
+        "resolve",
+        "sine",
+        "cosine",
+        "magnitude"
+      ],
+      "answer": "A vector has magnitude and direction. If a vector of magnitude V makes an angle θ above the positive horizontal direction, its horizontal component is V cos θ and its vertical component is V sin θ. Draw axes and mark the angle before choosing sine or cosine; the component adjacent to the angle uses cosine and the opposite component uses sine. Assign positive or negative signs from the chosen directions. Check that the components combine to give the original vector."
+    },
+    {
+      "id": "electric-circuits-ohm-law",
+      "title": "Use current, potential difference and resistance",
+      "category": "physics",
+      "questions": [
+        "Explain Ohms law",
+        "How are voltage current and resistance related"
+      ],
+      "keywords": [
+        "electricity",
+        "current",
+        "voltage",
+        "potential difference",
+        "resistance",
+        "ohms law"
+      ],
+      "answer": "Current is the rate of flow of electric charge, potential difference is energy transferred per unit charge, and resistance describes opposition to current. For an ohmic conductor at constant physical conditions, Ohm's law is V = IR, where V is potential difference in volts, I is current in amperes and R is resistance in ohms. Rearrange the equation to find the unknown quantity and check units. Components such as filament lamps may not have constant resistance as their temperature changes."
+    },
+    {
+      "id": "waves-frequency-wavelength",
+      "title": "Connect wave speed, frequency and wavelength",
+      "category": "physics",
+      "questions": [
+        "What is the wave equation",
+        "How are frequency wavelength and speed related"
+      ],
+      "keywords": [
+        "waves",
+        "frequency",
+        "wavelength",
+        "wave speed",
+        "period",
+        "transverse",
+        "longitudinal"
+      ],
+      "answer": "A wave transfers energy without requiring a net transfer of matter. Wave speed is v = fλ, where v is measured in metres per second, frequency f in hertz and wavelength λ in metres. Frequency is the number of complete cycles passing a point each second; period T is the time for one cycle, so f = 1/T. Transverse waves oscillate perpendicular to the direction of travel, while longitudinal waves oscillate parallel to it."
+    },
+    {
+      "id": "conservation-of-energy",
+      "title": "Apply conservation of energy",
+      "category": "physics",
+      "questions": [
+        "What is conservation of energy",
+        "How does energy change form in a system"
+      ],
+      "keywords": [
+        "energy",
+        "conservation",
+        "kinetic",
+        "potential",
+        "transfer",
+        "efficiency"
+      ],
+      "answer": "The principle of conservation of energy states that energy cannot be created or destroyed; it is transferred between stores or transformed from one form to another. In a closed system, the total energy remains constant. For example, a falling object loses gravitational potential energy while gaining kinetic energy, with some energy often transferred to thermal or sound stores because of air resistance. Efficiency = useful energy output ÷ total energy input × 100%. Identify the system boundary and account for all transfers."
+    },
+    {
+      "id": "momentum-conservation",
+      "title": "Understand momentum and its conservation",
+      "category": "physics",
+      "questions": [
+        "What is momentum",
+        "When is momentum conserved in a collision"
+      ],
+      "keywords": [
+        "momentum",
+        "mass",
+        "velocity",
+        "collision",
+        "impulse",
+        "conservation"
+      ],
+      "answer": "Momentum is a vector quantity defined by p = mv, where m is mass in kilograms and v is velocity in metres per second. In an isolated system with no resultant external force, total momentum before an interaction equals total momentum after it. Momentum is conserved in both elastic and inelastic collisions, although kinetic energy is conserved only in an ideal elastic collision. Keep track of direction with signs when solving one-dimensional problems."
+    },
+    {
+      "id": "chemical-moles",
+      "title": "Calculate amount of substance using moles",
+      "category": "chemistry",
+      "questions": [
+        "What is a mole in chemistry",
+        "How do I calculate moles from mass"
+      ],
+      "keywords": [
+        "mole",
+        "amount of substance",
+        "molar mass",
+        "relative formula mass",
+        "Avogadro"
+      ],
+      "answer": "The mole is the unit for amount of substance. The relationship n = m/M connects amount n in moles, mass m in grams and molar mass M in grams per mole. First calculate the relative formula mass from the formula, then use the appropriate molar mass. For example, 18 g of water with molar mass 18 g mol⁻¹ is 1 mol. Always balance the chemical equation before using mole ratios in reaction calculations."
+    },
+    {
+      "id": "chemical-bonding",
+      "title": "Compare ionic, covalent and metallic bonding",
+      "category": "chemistry",
+      "questions": [
+        "What are the types of chemical bonding",
+        "Explain ionic versus covalent bonding"
+      ],
+      "keywords": [
+        "ionic",
+        "covalent",
+        "metallic",
+        "electrons",
+        "bonding",
+        "lattice"
+      ],
+      "answer": "Ionic bonding involves electrostatic attraction between oppositely charged ions, commonly formed after electron transfer. Covalent bonding involves shared pairs of electrons between atoms. Metallic bonding is the attraction between positive metal ions and delocalised electrons. These bonding models help explain properties: many ionic compounds have high melting points and conduct when molten or dissolved; simple molecular covalent substances often have lower melting points; metals usually conduct electricity because their electrons are mobile. Structure matters, so avoid assuming every covalent substance has the same properties."
+    },
+    {
+      "id": "acids-bases-ph",
+      "title": "Understand acids, bases and the pH scale",
+      "category": "chemistry",
+      "questions": [
+        "What is pH",
+        "What is the difference between acids and alkalis"
+      ],
+      "keywords": [
+        "acid",
+        "base",
+        "alkali",
+        "pH",
+        "hydrogen ions",
+        "neutralisation"
+      ],
+      "answer": "In aqueous solution, acids donate protons (H⁺) and bases accept protons. An alkali is a base that dissolves in water and produces OH⁻ ions. The pH scale indicates acidity: values below 7 are acidic, 7 is neutral at the usual school-level reference conditions, and values above 7 are alkaline. A lower pH means a higher hydrogen-ion concentration. Neutralisation commonly forms a salt and water when an acid reacts with an alkali."
+    },
+    {
+      "id": "reaction-rate-factors",
+      "title": "Explain factors that affect reaction rate",
+      "category": "chemistry",
+      "questions": [
+        "What makes a chemical reaction faster",
+        "How do temperature and concentration affect rate"
+      ],
+      "keywords": [
+        "rate of reaction",
+        "collision theory",
+        "temperature",
+        "concentration",
+        "surface area",
+        "catalyst"
+      ],
+      "answer": "Collision theory explains reaction rates: particles must collide with sufficient energy and suitable orientation for a reaction to occur. Increasing temperature usually increases particle kinetic energy and the fraction of collisions with energy at or above the activation energy. Higher concentration or gas pressure increases collision frequency; greater solid surface area exposes more particles; a suitable catalyst provides an alternative pathway with lower activation energy. A catalyst is not used up overall and does not change the equilibrium position."
+    },
+    {
+      "id": "cell-division-mitosis-meiosis",
+      "title": "Compare mitosis and meiosis",
+      "category": "biology",
+      "questions": [
+        "What is the difference between mitosis and meiosis",
+        "Why do cells divide"
+      ],
+      "keywords": [
+        "mitosis",
+        "meiosis",
+        "cell division",
+        "chromosomes",
+        "gametes",
+        "genetic variation"
+      ],
+      "answer": "Mitosis produces two genetically similar daughter cells with the same chromosome number as the parent cell. It supports growth, tissue repair and asexual reproduction in some organisms. Meiosis involves two divisions and usually produces four genetically different haploid cells, reducing chromosome number by half for sexual reproduction. Crossing over and independent assortment contribute to genetic variation. Keep the purpose, number of divisions and chromosome outcomes distinct."
+    },
+    {
+      "id": "inheritance-dna-genes",
+      "title": "Understand DNA, genes and inheritance",
+      "category": "biology",
+      "questions": [
+        "What is the difference between DNA and a gene",
+        "How are characteristics inherited"
+      ],
+      "keywords": [
+        "DNA",
+        "gene",
+        "allele",
+        "chromosome",
+        "inheritance",
+        "genotype",
+        "phenotype"
+      ],
+      "answer": "DNA is a molecule that stores hereditary information. A gene is a section of DNA associated with a functional product or trait, and genes are located at positions on chromosomes. Different versions of a gene are called alleles. An organism's genotype describes its genetic allele combination, while phenotype describes observable characteristics produced through interactions between genotype and environment. Inheritance questions require careful use of allele symbols and the stated dominance relationships."
+    },
+    {
+      "id": "cellular-respiration",
+      "title": "Explain cellular respiration",
+      "category": "biology",
+      "questions": [
+        "What is cellular respiration",
+        "How do cells release energy from glucose"
+      ],
+      "keywords": [
+        "respiration",
+        "glucose",
+        "ATP",
+        "mitochondria",
+        "aerobic",
+        "anaerobic"
+      ],
+      "answer": "Cellular respiration is a set of metabolic reactions that transfers energy from nutrient molecules into ATP, which cells use to power processes. Aerobic respiration uses oxygen and, in simplified school-level form, can be summarised as glucose + oxygen → carbon dioxide + water. It occurs through linked stages, with much ATP production associated with mitochondria in eukaryotic cells. Anaerobic pathways release less energy per glucose molecule and differ among organisms. Respiration is not the same as breathing."
+    },
+    {
+      "id": "natural-selection-evolution",
+      "title": "Understand evolution by natural selection",
+      "category": "biology",
+      "questions": [
+        "How does natural selection work",
+        "What is evolution by natural selection"
+      ],
+      "keywords": [
+        "evolution",
+        "natural selection",
+        "variation",
+        "adaptation",
+        "inheritance",
+        "selection pressure"
+      ],
+      "answer": "Natural selection occurs when individuals in a population vary, some variations are heritable, and individuals with traits better suited to a particular environment tend to leave more offspring. Over generations, alleles associated with those traits can become more common, so the population evolves. Individuals do not evolve because they decide to adapt; populations change across generations. Environmental conditions can change, so a trait that is advantageous in one setting may not be advantageous in another."
+    },
+    {
+      "id": "database-relational-basics",
+      "title": "Understand relational databases and keys",
+      "category": "computer_science",
+      "questions": [
+        "What is a relational database",
+        "What are primary and foreign keys"
+      ],
+      "keywords": [
+        "database",
+        "table",
+        "record",
+        "field",
+        "primary key",
+        "foreign key",
+        "SQL"
+      ],
+      "answer": "A relational database stores related information in tables made of rows and columns. A row represents a record and a column represents an attribute. A primary key uniquely identifies each row in a table; a foreign key refers to a key in another table and helps represent relationships. Good database design reduces unnecessary duplication and supports data integrity. SQL is commonly used to define, query and update relational data. Never assume a field is unique unless the schema enforces it."
+    },
+    {
+      "id": "computer-networking-basics",
+      "title": "Understand computer networks and the internet",
+      "category": "computer_science",
+      "questions": [
+        "How does a computer network work",
+        "What is the difference between LAN and WAN"
+      ],
+      "keywords": [
+        "network",
+        "LAN",
+        "WAN",
+        "router",
+        "packet",
+        "IP address",
+        "internet"
+      ],
+      "answer": "A computer network connects devices so they can exchange data and share resources. A LAN covers a limited local area such as a home or school, while a WAN spans larger geographic areas and connects multiple networks. Data is commonly divided into packets that travel through network equipment using agreed protocols. IP addresses identify network interfaces for communication, while routers forward packets between networks. The internet is a global network of interconnected networks, not a single computer."
+    },
+    {
+      "id": "cybersecurity-core-principles",
+      "title": "Learn the core principles of cybersecurity",
+      "category": "digital_literacy",
+      "questions": [
+        "What is cybersecurity",
+        "How can I keep my accounts and devices safer"
+      ],
+      "keywords": [
+        "cybersecurity",
+        "authentication",
+        "phishing",
+        "updates",
+        "privacy",
+        "encryption"
+      ],
+      "answer": "Cybersecurity aims to protect systems, accounts and information from unauthorised access, disruption or misuse. Useful defensive habits include using unique passwords with a password manager, enabling multi-factor authentication, installing security updates, checking links and sender details, backing up important files and limiting app permissions. Phishing messages often create urgency or imitate trusted organisations. Never share one-time codes or passwords. If an account may be compromised, use the service's official recovery process and tell a trusted adult when appropriate."
+    },
+    {
+      "id": "object-oriented-programming",
+      "title": "Understand object-oriented programming",
+      "category": "computer_science",
+      "questions": [
+        "What is object oriented programming",
+        "Explain classes and objects"
+      ],
+      "keywords": [
+        "OOP",
+        "object",
+        "class",
+        "attribute",
+        "method",
+        "encapsulation",
+        "inheritance"
+      ],
+      "answer": "Object-oriented programming organises software around objects that combine data and behaviour. A class defines a structure or blueprint; an object is an instance created from that class. Attributes store an object's state and methods define behaviour. Encapsulation groups implementation details behind a clear interface. Inheritance can reuse or specialise behaviour, but composition is often simpler when one object merely uses another. Use OOP when it makes a program easier to understand and maintain, not just because it is available."
+    },
+    {
+      "id": "train-validation-test-split",
+      "title": "Separate training, validation and test data",
+      "category": "data_science",
+      "questions": [
+        "Why do we split a dataset",
+        "What is the difference between training and test data"
+      ],
+      "keywords": [
+        "training set",
+        "validation set",
+        "test set",
+        "data leakage",
+        "generalisation",
+        "machine learning"
+      ],
+      "answer": "A training set is used to fit a model's parameters. A validation set helps compare models or tune hyperparameters. A test set is held back until final evaluation to estimate performance on unseen data. If information from the test set influences training or model selection, data leakage can make results look overly optimistic. Split data before fitting preprocessing steps, and use pipelines so transformations are learned only from training folds. For time-dependent data, use a time-aware split rather than random shuffling."
+    },
+    {
+      "id": "confusion-matrix-metrics",
+      "title": "Read a confusion matrix and classification metrics",
+      "category": "data_science",
+      "questions": [
+        "What is a confusion matrix",
+        "Explain precision recall and F1 score"
+      ],
+      "keywords": [
+        "confusion matrix",
+        "true positive",
+        "false positive",
+        "precision",
+        "recall",
+        "F1",
+        "classification"
+      ],
+      "answer": "A confusion matrix compares predicted classes with actual classes. For a chosen positive class, true positives are correctly identified positives, false positives are incorrect positive predictions, and false negatives are missed positives. Precision = TP/(TP+FP) measures how many predicted positives were correct. Recall = TP/(TP+FN) measures how many actual positives were found. F1 is the harmonic mean of precision and recall. Choose metrics based on the costs of different errors and report the class balance too."
+    },
+    {
+      "id": "linear-regression-intuition",
+      "title": "Understand linear regression",
+      "category": "data_science",
+      "questions": [
+        "What is linear regression",
+        "How does a regression model make predictions"
+      ],
+      "keywords": [
+        "linear regression",
+        "slope",
+        "intercept",
+        "residual",
+        "regression",
+        "prediction"
+      ],
+      "answer": "Linear regression models a relationship between an outcome and one or more input variables using a linear equation. In simple regression, ŷ = b₀ + b₁x, where b₀ is the intercept and b₁ is the slope. The model estimates coefficients from training data, often by minimising the sum of squared residuals. A residual is observed value minus predicted value. Check residual patterns, assumptions, outliers and performance on held-out data; a fitted line does not prove causation."
+    },
+    {
+      "id": "data-cleaning-missing-values",
+      "title": "Plan a careful data-cleaning workflow",
+      "category": "data_science",
+      "questions": [
+        "How do I clean a dataset",
+        "What should I do with missing values and duplicates"
+      ],
+      "keywords": [
+        "data cleaning",
+        "missing values",
+        "duplicates",
+        "outliers",
+        "data quality",
+        "preprocessing"
+      ],
+      "answer": "Begin by understanding the dataset's meaning, units, types and collection process. Inspect row and column counts, duplicates, missingness, invalid ranges, inconsistent labels and unusual values. Do not automatically delete every outlier or fill every missing value with zero: investigate why values are missing and whether that choice changes the question. Fit imputation, scaling and encoding steps on training data only, ideally inside a machine-learning pipeline. Record each transformation so the workflow is reproducible."
+    },
+    {
+      "id": "pandas-dataframe-basics",
+      "title": "Work with rows and columns in a pandas DataFrame",
+      "category": "data_science",
+      "questions": [
+        "What is a pandas DataFrame",
+        "How do I filter and summarise tabular data in Python"
+      ],
+      "keywords": [
+        "pandas",
+        "DataFrame",
+        "Series",
+        "filter",
+        "groupby",
+        "describe",
+        "Python"
+      ],
+      "answer": "A pandas DataFrame is a labelled two-dimensional table, while a Series is a one-dimensional labelled array. Common operations include reading data with read_csv, inspecting it with head and info, selecting columns, filtering rows with Boolean conditions, handling missing values and summarising groups with groupby. Use descriptive variable names and check the resulting shape after transformations. Avoid changing the original data unintentionally; keep a clear record of cleaning and feature-engineering steps."
+    },
+    {
+      "id": "english-paragraph-structure",
+      "title": "Build a clear academic paragraph",
+      "category": "english_language",
+      "questions": [
+        "How do I write a strong paragraph",
+        "How should I structure an academic paragraph"
+      ],
+      "keywords": [
+        "paragraph",
+        "topic sentence",
+        "evidence",
+        "explanation",
+        "cohesion",
+        "writing"
+      ],
+      "answer": "A clear academic paragraph usually develops one main point. Start with a topic sentence that states the point, add relevant evidence or an example, explain how that evidence supports the point, and link the discussion to the question or next idea. Keep sentences logically connected and avoid adding unrelated claims. In analytical writing, explanation is essential: do not assume that a quotation, statistic or example speaks for itself. Check that the paragraph has a clear purpose."
+    },
+    {
+      "id": "grammar-clauses-sentences",
+      "title": "Distinguish phrases, clauses and sentence structure",
+      "category": "english_language",
+      "questions": [
+        "What is the difference between a phrase and a clause",
+        "How do I identify independent and dependent clauses"
+      ],
+      "keywords": [
+        "grammar",
+        "phrase",
+        "clause",
+        "independent clause",
+        "dependent clause",
+        "sentence"
+      ],
+      "answer": "A phrase is a group of words that functions as a unit but does not contain a subject–finite-verb combination. A clause contains a subject and a verb. An independent clause can stand as a complete sentence, while a dependent clause relies on another clause to complete its meaning. A simple sentence has one independent clause; a compound sentence joins independent clauses; a complex sentence contains an independent clause and at least one dependent clause. Punctuation should reflect the clause relationship."
+    },
+    {
+      "id": "scientific-method-hypothesis",
+      "title": "Use the scientific method to investigate a question",
+      "category": "research_skills",
+      "questions": [
+        "What are the steps of the scientific method",
+        "How do I write a testable hypothesis"
+      ],
+      "keywords": [
+        "scientific method",
+        "hypothesis",
+        "variables",
+        "experiment",
+        "evidence",
+        "reproducibility"
+      ],
+      "answer": "A scientific investigation starts with a clear question informed by existing evidence. A testable hypothesis makes a prediction that could be supported or contradicted by observations. Identify the independent variable, dependent variable and controlled variables; plan a fair method; collect measurements consistently; analyse uncertainty and patterns; then state a conclusion limited to the evidence. Results should be reproducible where possible. A hypothesis is not proven permanently by one experiment."
+    },
+    {
+      "id": "research-correlation-causation",
+      "title": "Tell correlation apart from causation",
+      "category": "research_skills",
+      "questions": [
+        "Does correlation mean causation",
+        "What is the difference between correlation and causation"
+      ],
+      "keywords": [
+        "correlation",
+        "causation",
+        "confounding variable",
+        "association",
+        "research methods"
+      ],
+      "answer": "Correlation describes an association between variables: as one changes, another tends to change in a pattern. It does not by itself show that one variable causes the other. A third variable may influence both, the direction of influence may be reversed, or the association may be coincidental. Strong causal claims need an appropriate research design, careful control of confounders and evidence that supports the proposed mechanism. Describe observational findings as associations unless the design justifies a causal interpretation."
+    },
+    {
+      "id": "ai-machine-learning-basics",
+      "title": "Understand artificial intelligence and machine learning",
+      "category": "data_science",
+      "questions": [
+        "What is the difference between AI and machine learning",
+        "How does machine learning learn from data"
+      ],
+      "keywords": [
+        "artificial intelligence",
+        "AI",
+        "machine learning",
+        "model",
+        "training",
+        "inference"
+      ],
+      "answer": "Artificial intelligence is a broad field concerned with systems that perform tasks associated with intelligent behaviour. Machine learning is one approach within AI in which a model learns patterns from data to make predictions or decisions. Training adjusts model parameters using examples and an objective function; inference uses the trained model on new inputs. Performance depends on data quality, task definition and evaluation. A model can reproduce bias or fail outside its training distribution, so human oversight and monitoring matter."
+    },
+    {
+      "id": "algorithms-complexity",
+      "title": "Compare algorithm efficiency and Big O notation",
+      "category": "computer_science",
+      "questions": [
+        "What is Big O notation",
+        "How do I compare the efficiency of algorithms"
+      ],
+      "keywords": [
+        "algorithm",
+        "Big O",
+        "time complexity",
+        "space complexity",
+        "efficiency",
+        "scaling"
+      ],
+      "answer": "Algorithm analysis studies how resource use grows as input size n increases. Big O notation describes an upper-bound growth class, ignoring constant factors and lower-order terms. For example, a single pass through n items is O(n), while comparing every pair may be O(n²). Space complexity describes additional memory requirements. Big O is useful for comparing scaling, but actual performance also depends on constants, hardware, input structure and implementation."
     }
   ]
 }
