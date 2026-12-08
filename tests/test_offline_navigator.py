@@ -11,7 +11,7 @@ class TestOfflineNavigator(unittest.TestCase):
     def test_trains_a_broader_local_knowledge_library(self):
         metadata = self.engine.metadata
         self.assertEqual(metadata["runtime"], "local_only")
-        self.assertGreaterEqual(metadata["knowledge_cards"], 75)
+        self.assertGreaterEqual(metadata["knowledge_cards"], 82)
         self.assertGreaterEqual(metadata["training_examples"], 250)
         self.assertGreaterEqual(metadata["intent_categories"], 10)
         self.assertGreaterEqual(len(metadata["knowledge_categories"]), 12)
