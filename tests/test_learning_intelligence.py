@@ -41,6 +41,27 @@ class LearningIntelligenceTests(unittest.TestCase):
         self.assertIn("Ohm", prompt)
         self.assertIn("Apply a method", prompt)
 
+    def test_self_reported_confidence_recommends_a_transparent_level(self):
+        self.assertEqual(
+            self.engine.retrieve("Explain recursion", subject="Computer Science", confidence=2)["recommended_difficulty"],
+            "Foundations",
+        )
+        self.assertEqual(
+            self.engine.retrieve("Explain recursion", subject="Computer Science", confidence=3)["recommended_difficulty"],
+            "Developing",
+        )
+        self.assertEqual(
+            self.engine.retrieve("Explain recursion", subject="Computer Science", confidence=5)["recommended_difficulty"],
+            "Challenge",
+        )
+
+    def test_practice_prompt_supports_mcq_and_coding_formats(self):
+        result = self.engine.retrieve("Explain recursion", subject="Computer Science")
+        mcq = self.engine.build_practice_prompt(result, practice_format="Multiple choice")
+        coding = self.engine.build_practice_prompt(result, practice_format="Coding exercise")
+        self.assertIn("four plausible options", mcq)
+        self.assertIn("input/output expectations", coding)
+
     def test_practice_prompt_requires_relevant_retrieval(self):
         empty = {"status": "no_match", "lessons": []}
         with self.assertRaises(ValueError):
