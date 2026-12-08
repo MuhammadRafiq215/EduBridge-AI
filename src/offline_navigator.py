@@ -48,7 +48,7 @@ class OfflineNavigator:
         self.dataset_version = str(payload.get("dataset_version", "unknown"))
         self.training_examples = examples
         self.intent_model = Pipeline([
-            ("tfidf", TfidfVectorizer(lowercase=True, strip_accents="unicode", ngram_range=(1, 2), sublinear_tf=True)),
+            ("tfidf", TfidfVectorizer(lowercase=True, strip_accents="unicode", ngram_range=(1, 2), sublinear_tf=True, stop_words="english")),
             ("classifier", LogisticRegression(max_iter=600, class_weight="balanced", random_state=42)),
         ])
         training_text = [_clean(row[0]) for row in examples]
@@ -59,7 +59,7 @@ class OfflineNavigator:
         self.intent_labels = tuple(self.intent_model.classes_)
 
         self.retrieval_vectorizer = TfidfVectorizer(
-            lowercase=True, strip_accents="unicode", ngram_range=(1, 2),
+            lowercase=True, strip_accents="unicode", ngram_range=(1, 2), stop_words="english",
             sublinear_tf=True, token_pattern=r"(?u)\b\w+\b",
         )
         self.card_texts = [
