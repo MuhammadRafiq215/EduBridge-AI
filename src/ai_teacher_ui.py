@@ -30,6 +30,12 @@ def _offline_navigator_engine() -> OfflineNavigator:
     return OfflineNavigator()
 
 
+@lru_cache(maxsize=1)
+def _learning_intelligence_engine() -> LearningIntelligenceEngine:
+    """Load the grounded multi-lesson retrieval engine once per app process."""
+    return LearningIntelligenceEngine(_offline_navigator_engine())
+
+
 def _build_subject_options(profile_subjects=None) -> list[str]:
     """Combine the international subject catalogue with a learner's own subjects."""
     personal = profile_subjects if isinstance(profile_subjects, list) else []
@@ -283,6 +289,14 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
                     qualification=spec_query.qualification,
                 ) if spec_query.subject else []
                 evidence = build_specification_context(records, spec_query, catalogue)
+                learning_engine = _learning_intelligence_engine()
+                learning_retrieval = learning_engine.retrieve(
+                    question,
+                    subject=focus_subject or spec_query.subject,
+                    level=snapshot.get("level"),
+                    top_k=4,
+                )
+                learning_context = learning_engine.format_context(learning_retrieval)
                 # The configured provider is accepted only if EduBridge has its
                 # tested input/output moderation path enabled.
                 if navigator_generation_ready:
@@ -293,6 +307,8 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
                         subject=focus_subject or spec_query.subject,
                     )
                     grounded_evidence = evidence
+                    if learning_retrieval.get("status") == "grounded":
+                        grounded_evidence = (grounded_evidence + "\\n\\n" + learning_context).strip()
                     if learning_reference.get("status") == "answered":
                         grounded_evidence += (
                             "\n\nCURATED EDUBridge LEARNING NOTE (NOT AN OFFICIAL EXAM-BOARD SOURCE):\n"
@@ -301,6 +317,13 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
                             f"Title: {learning_reference.get('title', 'Learning note')}\n"
                             f"Reviewed explanation: {learning_reference.get('answer', '')}"
                         )
+                    if learning_retrieval.get("lessons"):
+                        with st.expander("Explore connected lessons", expanded=False):
+                            st.caption("These are related library matches. A prerequisite is shown only when it is explicitly recorded.")
+                            for lesson in learning_retrieval["lessons"]:
+                                st.markdown(f"**{html.escape(lesson['title'])}** · {html.escape(lesson['category'].replace('_', ' ').title())}")
+                            if learning_retrieval.get("explicit_prerequisites"):
+                                st.caption("Recorded prerequisites: " + ", ".join(learning_retrieval["explicit_prerequisites"]))
                     with st.spinner("Preparing a step-by-step explanation…"):
                         response = navigator_provider.answer(
                             nav_messages[-13:],
