@@ -11,8 +11,8 @@ class TestOfflineNavigator(unittest.TestCase):
     def test_trains_a_broader_local_knowledge_library(self):
         metadata = self.engine.metadata
         self.assertEqual(metadata["runtime"], "local_only")
-        self.assertGreaterEqual(metadata["knowledge_cards"], 125)
-        self.assertGreaterEqual(metadata["training_examples"], 390)
+        self.assertGreaterEqual(metadata["knowledge_cards"], 175)
+        self.assertGreaterEqual(metadata["training_examples"], 590)
         self.assertGreaterEqual(metadata["intent_categories"], 10)
         self.assertGreaterEqual(len(metadata["knowledge_categories"]), 12)
 
@@ -45,6 +45,28 @@ class TestOfflineNavigator(unittest.TestCase):
             ("Explain precision and recall from a confusion matrix", "data_science", "precision"),
             ("Does correlation prove causation?", "research_skills", "causation"),
             ("What is the difference between an independent and dependent clause?", "english_language", "clause"),
+        ]
+        for question, category, expected in cases:
+            with self.subTest(question=question):
+                result = self.engine.answer(question)
+                self.assertEqual(result["status"], "answered", result)
+                self.assertEqual(result["category"], category, result)
+                self.assertIn(expected, result["answer"].lower())
+
+    def test_version_2_4_library_retrieves_practical_and_university_foundations(self):
+        cases = [
+            ("What is SOH CAH TOA used for?", "mathematics", "hypotenuse"),
+            ("What does a velocity time graph gradient show?", "physics", "acceleration"),
+            ("Explain Le Chatelier principle", "chemistry", "equilibrium"),
+            ("What is negative feedback in homeostasis?", "biology", "receptors"),
+            ("How does a left join work in SQL?", "computer_science", "left join"),
+            ("Why do I need cross validation?", "data_science", "cross-validation"),
+            ("How do I avoid plagiarism when paraphrasing?", "research_skills", "attribution"),
+            ("How do I make an argument with a thesis statement?", "english_language", "thesis"),
+            ("How can I check a viral claim online?", "digital_literacy", "source"),
+            ("How do I build a good GitHub portfolio?", "career_exploration", "readme"),
+            ("What is active recall?", "active_learning", "retrieve"),
+            ("What does evaluate mean in an exam question?", "exam_revision", "reasoned judgement"),
         ]
         for question, category, expected in cases:
             with self.subTest(question=question):
