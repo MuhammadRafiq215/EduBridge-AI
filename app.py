@@ -650,8 +650,8 @@ elif page == "Dashboard":
             st.markdown("### What could help next?")
             recommendations = build_personalised_recommendations(profile)
             with st.container(border=True):
-                st.markdown(f"**Your current direction**  
-{snapshot['pathway']}")
+                st.markdown("**Your current direction**")
+                st.write(snapshot["pathway"])
                 st.caption(f"{profile.get('level', 'Learning stage not set')} · {profile.get('programme') or 'Programme not specified'}")
                 for item in recommendations["recommendations"]:
                     st.markdown(f"**{item['subject']} · {item['priority']}**")
