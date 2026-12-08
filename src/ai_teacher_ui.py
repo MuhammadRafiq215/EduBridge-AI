@@ -924,7 +924,13 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                             jurisdiction=offline_query.jurisdiction,
                             qualification=offline_query.qualification,
                         ) if offline_query.subject else []
-                        if offline_records:
+                        exam_terms = (
+                            "syllabus", "specification", "exam board", "awarding body",
+                            "grade threshold", "paper 1", "paper 2", "paper 3", "paper 4",
+                            "examination session", "qualification code", "exam year",
+                        )
+                        exam_specific_question = any(term in offline_question.casefold() for term in exam_terms)
+                        if offline_records and exam_specific_question:
                             reply_lines = [
                                 "**Offline source search results**",
                                 "",
