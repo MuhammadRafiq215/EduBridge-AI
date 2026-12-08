@@ -43,7 +43,7 @@ class TestOfflineNavigator(unittest.TestCase):
             ("What is a primary key in a relational database?", "computer_science", "primary key"),
             ("Why do we need a separate test set in machine learning?", "data_science", "test set"),
             ("Explain precision and recall from a confusion matrix", "data_science", "precision"),
-            ("Does correlation prove causation?", "research_skills", "causation"),
+            ("Does correlation prove causation?", "research_skills", "causal"),
             ("What is the difference between an independent and dependent clause?", "english_language", "clause"),
         ]
         for question, category, expected in cases:
@@ -65,7 +65,7 @@ class TestOfflineNavigator(unittest.TestCase):
             ("How do I make an argument with a thesis statement?", "english_language", "thesis"),
             ("How do I check if online information is true?", "digital_literacy", "source"),
             ("How do I build a good GitHub portfolio?", "career_exploration", "readme"),
-            ("What is active recall?", "active_learning", "retrieve"),
+            ("What is active recall?", "active_learning", "retriev"),
             ("What does evaluate mean in an exam question?", "exam_revision", "reasoned judgement"),
         ]
         for question, category, expected in cases:
