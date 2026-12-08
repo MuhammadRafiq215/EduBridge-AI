@@ -177,6 +177,25 @@ class OfflineNavigator:
         ranked.sort(key=lambda row: row[0], reverse=True)
         best_score, raw_similarity, best_card = ranked[0]
 
+        # Character n-grams can make an unrelated named entity look similar to a
+        # lesson title. Require at least one meaningful exact lexical anchor before
+        # returning a curated answer; otherwise prefer the honest no-match response.
+        stop_words = {
+            "what", "when", "where", "which", "who", "whom", "whose", "why", "how",
+            "does", "doing", "done", "have", "has", "had", "will", "would", "could",
+            "should", "can", "may", "might", "the", "and", "for", "from", "with",
+            "that", "this", "these", "those", "into", "about", "called", "name",
+            "tell", "explain", "describe", "define", "please", "give", "show",
+        }
+        query_terms = {
+            token.casefold() for token in re.findall(r"[a-zA-Z]{4,}", retrieval_query)
+            if token.casefold() not in stop_words
+        }
+        best_card_terms = {
+            token.casefold() for token in re.findall(r"[a-zA-Z]{4,}", self.focused_texts[self.cards.index(best_card)])
+        }
+        has_lexical_anchor = bool(query_terms & best_card_terms)
+
         exam_specific = any(term in query.casefold() for term in EXAM_TERMS) or bool(
             re.search(r"\b(IGCSE|GCSE|A level|AS level|IBDP|9618|9702|9709|9701)\b", query, re.I)
         )
@@ -203,7 +222,7 @@ class OfflineNavigator:
 
         runner_up_score = ranked[1][0] if len(ranked) > 1 else 0.0
         ambiguous_match = (best_score - runner_up_score) < 0.008 and raw_similarity < 0.16
-        if best_score >= 0.105 and raw_similarity >= 0.085 and not ambiguous_match:
+        if best_score >= 0.105 and raw_similarity >= 0.085 and not ambiguous_match and has_lexical_anchor:
             return {
                 "status": "answered",
                 "title": str(best_card.get("title", "Learning guidance")),
