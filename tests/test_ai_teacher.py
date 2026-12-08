@@ -184,6 +184,29 @@ class AITeacherTests(unittest.TestCase):
             answer = provider.answer([{"role": "user", "content": "flagged input"}])
         self.assertIn("trusted adult", answer)
 
+    def test_responses_provider_hides_flagged_output(self):
+        class FakeResponse:
+            def __enter__(self): return self
+            def __exit__(self, *args): return False
+            def read(self):
+                return b'{"moderation":{"input":{"type":"moderation_result","flagged":false},"output":{"type":"moderation_result","flagged":true}},"output":[{"type":"message","role":"assistant","content":[{"type":"output_text","text":"Do not show this."}]}]}'
+        with patch("src.ai_teacher.urllib.request.urlopen", return_value=FakeResponse()):
+            provider = OpenAIResponsesProvider("test-key", "gpt-6.2-sol")
+            answer = provider.answer([{"role": "user", "content": "Explain a school topic"}])
+        self.assertIn("can't show that response", answer.lower())
+        self.assertNotIn("Do not show this", answer)
+
+    def test_responses_provider_fails_closed_on_moderation_error(self):
+        class FakeResponse:
+            def __enter__(self): return self
+            def __exit__(self, *args): return False
+            def read(self):
+                return b'{"moderation":{"input":{"type":"error","message":"Unavailable"},"output":{"type":"moderation_result","flagged":false}},"output":[]}'
+        with patch("src.ai_teacher.urllib.request.urlopen", return_value=FakeResponse()):
+            provider = OpenAIResponsesProvider("test-key", "gpt-6.2-sol")
+            with self.assertRaisesRegex(RuntimeError, "Input safety screening failed"):
+                provider.answer([{"role": "user", "content": "Explain a school topic"}])
+
     def test_responses_provider_fails_closed_if_moderation_is_missing(self):
         class FakeResponse:
             def __enter__(self): return self
