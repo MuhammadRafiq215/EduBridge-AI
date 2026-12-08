@@ -24080,7 +24080,10 @@
         "Can you give me a simultaneous equations example?",
         "How do I find values that satisfy two linear equations at the same time?",
         "How can I solve a pair of equations together?",
-        "Find the unknowns in two equations simultaneously."
+        "Find the unknowns in two equations simultaneously.",
+        "How do I solve two linear equations at the same time?",
+        "Find the values that satisfy both equations simultaneously",
+        "What is the intersection solution of a pair of straight line equations?"
       ],
       "keywords": [
         "simultaneous equations",
@@ -24090,7 +24093,10 @@
         "mathematics",
         "pair of equations",
         "solve two equations together",
-        "unknown values"
+        "unknown values",
+        "linear equations",
+        "intersection",
+        "solve together"
       ],
       "concepts": [
         "simultaneous equations",
@@ -24109,14 +24115,21 @@
       "questions": [
         "Explain simultaneous equations in simple words.",
         "How does simultaneous equations work?",
-        "Can you give me a simultaneous equations example?"
+        "Can you give me a simultaneous equations example?",
+        "How do I find values that satisfy two linear equations at the same time?",
+        "Show an example of solving simultaneous equations by elimination",
+        "Find x and y when two linear equations must both be true"
       ],
       "keywords": [
         "simultaneous equations",
         "simultaneous",
         "equations",
         "worked example",
-        "mathematics"
+        "mathematics",
+        "elimination",
+        "substitution",
+        "x=4",
+        "y=3"
       ],
       "concepts": [
         "simultaneous equations",
@@ -24861,7 +24874,9 @@
         "Can you give me a standard deviation example?",
         "Which statistic measures dispersion of values around the mean?",
         "What tells us how spread out observations are around their average?",
-        "Explain standard deviation as a measure of data spread."
+        "Explain standard deviation as a measure of data spread.",
+        "What does the spread of values around the average tell us?",
+        "How do we measure how spread out data values are?"
       ],
       "keywords": [
         "standard deviation",
@@ -24872,7 +24887,10 @@
         "dispersion",
         "spread around the mean",
         "data variability",
-        "average"
+        "average",
+        "spread",
+        "variation",
+        "mean"
       ],
       "concepts": [
         "standard deviation",
@@ -25133,7 +25151,9 @@
         "Can you give me a projectile motion example?",
         "An object is projected horizontally from a ledge; what happens to its horizontal velocity?",
         "Does a ball launched sideways keep the same horizontal speed?",
-        "Explain horizontal and vertical motion of a projectile."
+        "Explain horizontal and vertical motion of a projectile.",
+        "Does the sideways speed of a horizontally launched object change during flight?",
+        "Why does horizontal velocity stay constant in ideal projectile motion?"
       ],
       "keywords": [
         "projectile motion",
@@ -25144,7 +25164,8 @@
         "horizontal velocity",
         "horizontal speed",
         "launched horizontally",
-        "projected from a ledge"
+        "projected from a ledge",
+        "sideways speed"
       ],
       "concepts": [
         "projectile motion",
@@ -25163,14 +25184,18 @@
       "questions": [
         "Explain projectile motion in simple words.",
         "How does projectile motion work?",
-        "Can you give me a projectile motion example?"
+        "Can you give me a projectile motion example?",
+        "How does the horizontal component of velocity change for a projectile?",
+        "What happens to sideways velocity when a ball leaves a table?"
       ],
       "keywords": [
         "projectile motion",
         "projectile",
         "motion",
         "worked example",
-        "physics"
+        "physics",
+        "horizontal component",
+        "constant horizontal speed"
       ],
       "concepts": [
         "projectile motion",
@@ -25527,7 +25552,9 @@
       "questions": [
         "Explain specific heat capacity in simple words.",
         "How does specific heat capacity work?",
-        "Can you give me a specific heat capacity example?"
+        "Can you give me a specific heat capacity example?",
+        "How much heat is needed to warm a mass when its heat capacity is known?",
+        "How do I calculate thermal energy needed for a temperature rise?"
       ],
       "keywords": [
         "specific heat capacity",
@@ -25535,7 +25562,9 @@
         "heat",
         "capacity",
         "core concept",
-        "physics"
+        "physics",
+        "thermal energy",
+        "temperature change"
       ],
       "concepts": [
         "specific heat capacity",
@@ -26317,14 +26346,20 @@
       "questions": [
         "Explain chemical equilibrium in simple words.",
         "How does chemical equilibrium work?",
-        "Can you give me a chemical equilibrium example?"
+        "Can you give me a chemical equilibrium example?",
+        "Explain Le Chatelier principle",
+        "What happens to a chemical equilibrium when pressure or concentration changes?",
+        "Why does equilibrium shift to oppose a change?"
       ],
       "keywords": [
         "chemical equilibrium",
         "chemical",
         "equilibrium",
         "core concept",
-        "chemistry"
+        "chemistry",
+        "le chatelier",
+        "equilibrium shift",
+        "dynamic equilibrium"
       ],
       "concepts": [
         "chemical equilibrium",
@@ -26447,7 +26482,9 @@
       "questions": [
         "Explain Le Chatelier principle in simple words.",
         "How does Le Chatelier principle work?",
-        "Can you give me a Le Chatelier principle example?"
+        "Can you give me a Le Chatelier principle example?",
+        "Explain Le Chatelier principle",
+        "What happens to a chemical equilibrium when pressure or concentration changes?"
       ],
       "keywords": [
         "Le Chatelier principle",
@@ -26455,7 +26492,9 @@
         "Chatelier",
         "principle",
         "core concept",
-        "chemistry"
+        "chemistry",
+        "le chatelier",
+        "equilibrium"
       ],
       "concepts": [
         "Le Chatelier principle",
@@ -26845,7 +26884,8 @@
         "Can you give me a isomerism example?",
         "Why can structural isomers have different properties despite having the same molecular formula?",
         "How can molecules with the same formula have different structures?",
-        "Explain why atom connectivity matters in isomers."
+        "Explain why atom connectivity matters in isomers.",
+        "Why can two molecules with the same formula behave differently?"
       ],
       "keywords": [
         "isomerism",
@@ -26854,7 +26894,9 @@
         "structural isomers",
         "same molecular formula",
         "different properties",
-        "atom connectivity"
+        "atom connectivity",
+        "different structures",
+        "isomers"
       ],
       "concepts": [
         "isomerism",
@@ -27508,13 +27550,17 @@
       "questions": [
         "Explain photosynthesis in simple words.",
         "How does photosynthesis work?",
-        "Can you give me a photosynthesis example?"
+        "Can you give me a photosynthesis example?",
+        "How do plants get the carbon atoms needed to make sugar?",
+        "Where does the carbon in plant glucose come from?"
       ],
       "keywords": [
         "photosynthesis",
-        "photosynthesis",
         "core concept",
-        "biology"
+        "biology",
+        "carbon dioxide",
+        "carbon fixation",
+        "glucose"
       ],
       "concepts": [
         "photosynthesis",
@@ -28801,7 +28847,9 @@
         "Can you give me a stack and queue example?",
         "How does the LIFO rule determine which item is removed next?",
         "Which item comes off a last-in-first-out structure first?",
-        "Explain the removal order in a stack."
+        "Explain the removal order in a stack.",
+        "If I remove items from a last in first out structure, which goes first?",
+        "Which item leaves a stack first?"
       ],
       "keywords": [
         "stack and queue",
@@ -28813,7 +28861,8 @@
         "LIFO",
         "last in first out",
         "removal order",
-        "top item"
+        "top item",
+        "lifo"
       ],
       "concepts": [
         "stack and queue",
@@ -28940,13 +28989,17 @@
       "questions": [
         "Explain recursion in simple words.",
         "How does recursion work?",
-        "Can you give me a recursion example?"
+        "Can you give me a recursion example?",
+        "What is the role of the base case when a function calls itself?",
+        "Why does a recursive function need a stopping condition?"
       ],
       "keywords": [
         "recursion",
-        "recursion",
         "core concept",
-        "computer_science"
+        "computer_science",
+        "base case",
+        "stopping condition",
+        "recursive function"
       ],
       "concepts": [
         "recursion",
