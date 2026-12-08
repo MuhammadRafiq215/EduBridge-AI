@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import html
+from functools import lru_cache
 
 import streamlit as st
 
@@ -17,9 +18,16 @@ from src.specification_engine import (
     specification_coverage_summary,
 )
 from src.student_navigator import build_navigation_plan, build_student_snapshot
+from src.offline_navigator import OfflineNavigator
 from src.global_education import get_subject_options
 from src.guided_practice import (build_offline_practice_scaffold, build_practice_generation_prompt, normalise_practice_attempt, normalise_practice_request)
 
+
+
+@lru_cache(maxsize=1)
+def _offline_navigator_engine() -> OfflineNavigator:
+    """Load and train the small offline Navigator once per app process."""
+    return OfflineNavigator()
 
 
 def _build_subject_options(profile_subjects=None) -> list[str]:
@@ -168,6 +176,102 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
         index=2,
         key=f"navigator_time_{topic_owner}",
     )
+
+    # A self-contained Q&A layer: local classifier + retrieval over bundled learning data.
+    st.markdown("""
+    <style>
+    .eb-offline-engine{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:174px;
+      padding:22px 24px;margin:22px 0 14px;border-radius:21px;border:1px solid #dfe6f2;color:#fff;
+      background:linear-gradient(100deg,rgba(15,26,57,.97) 0%,rgba(39,57,117,.88) 55%,rgba(16,132,139,.50) 100%),
+      url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85") center 46%/cover;
+      box-shadow:0 17px 40px rgba(23,39,82,.13)}
+    .eb-offline-engine-copy{max-width:680px;position:relative;z-index:1}
+    .eb-offline-engine-kicker{display:inline-flex;padding:6px 10px;border-radius:999px;color:#e2f79a;background:rgba(215,243,106,.12);
+      border:1px solid rgba(215,243,106,.24);font-size:9px;font-weight:900;letter-spacing:1.45px}
+    .eb-offline-engine h3{color:#fff!important;font-size:clamp(21px,2.6vw,28px)!important;margin:10px 0 6px!important}
+    .eb-offline-engine p{color:#e5edff!important;font-size:12px;line-height:1.65;margin:0;max-width:580px}
+    .eb-offline-engine-glow{position:absolute;right:6%;top:-55px;width:180px;height:180px;border:1px solid rgba(255,255,255,.22);
+      border-radius:50%;box-shadow:0 0 0 22px rgba(255,255,255,.04),0 0 0 44px rgba(255,255,255,.025);animation:ebOfflineOrbit 38s linear infinite}
+    .eb-offline-answer{padding:19px 21px;margin:12px 0 18px;border:1px solid #dce5f1;border-radius:17px;
+      background:linear-gradient(145deg,#fff,#f7f9ff 72%,#effaf8);box-shadow:0 9px 25px rgba(23,39,82,.05)}
+    .eb-offline-answer h4{margin:0 0 9px!important;color:#24315c!important}
+    .eb-offline-answer p{margin:0;color:#4f5e78;line-height:1.75;font-size:13px}
+    @keyframes ebOfflineOrbit{to{transform:rotate(360deg)}}
+    @media(max-width:650px){.eb-offline-engine{min-height:0;padding:20px 18px;border-radius:18px}.eb-offline-engine-glow{right:-95px;opacity:.6}}
+    @media(prefers-reduced-motion:reduce){.eb-offline-engine-glow{animation:none!important}}
+    </style>
+    <section class="eb-offline-engine">
+      <div class="eb-offline-engine-copy">
+        <span class="eb-offline-engine-kicker">✦ BUILT-IN · OFFLINE · NO EXTERNAL AI API</span>
+        <h3>Ask EduBridge. Get an answer from its own library.</h3>
+        <p>A locally trained intent classifier finds the topic, then a retrieval engine selects a matching explanation from knowledge cards bundled with this project. Unsupported questions are not guessed.</p>
+      </div>
+      <div class="eb-offline-engine-glow" aria-hidden="true"></div>
+    </section>
+    """, unsafe_allow_html=True)
+
+    try:
+        offline_engine = _offline_navigator_engine()
+        engine_meta = offline_engine.metadata
+        st.caption(
+            f"Offline library: {engine_meta['knowledge_cards']} learning cards · "
+            f"{engine_meta['training_examples']} training phrases · "
+            f"{engine_meta['intent_categories']} intent categories · runs locally in the app"
+        )
+    except (OSError, ValueError, TypeError) as exc:
+        offline_engine = None
+        st.warning(f"The built-in Navigator library could not be loaded: {exc}")
+
+    with st.form(f"offline_navigator_form_{topic_owner}", clear_on_submit=False):
+        offline_question = st.text_input(
+            "Ask a learning question",
+            max_chars=800,
+            placeholder="e.g. Explain recursion, help me plan revision, or how do I use active recall?",
+            key=f"offline_navigator_input_{topic_owner}",
+        )
+        offline_submit = st.form_submit_button("Find an answer  →", type="primary", use_container_width=True)
+    result_key = f"offline_navigator_result_{topic_owner}"
+    if offline_submit:
+        if not offline_question.strip():
+            st.warning("Enter a question first.")
+        elif offline_engine is None:
+            st.error("The offline answer engine is not available in this session.")
+        else:
+            with st.spinner("Searching the built-in learning library..."):
+                st.session_state[result_key] = offline_engine.answer(
+                    offline_question,
+                    jurisdiction=snapshot.get("country"),
+                    qualification=snapshot.get("qualification"),
+                    subject=focus_subject,
+                )
+    offline_result = st.session_state.get(result_key)
+    if isinstance(offline_result, dict):
+        status = offline_result.get("status")
+        if status == "answered":
+            st.markdown(
+                f'<section class="eb-offline-answer"><div class="eb-nav-label">BUILT-IN ANSWER · {html.escape(str(offline_result.get("category", "learning")).replace("_", " ").upper())}</div>'
+                f'<h4>{html.escape(str(offline_result.get("title", "Learning guidance")))}</h4>'
+                f'<p>{html.escape(str(offline_result.get("answer", "")))}</p></section>',
+                unsafe_allow_html=True,
+            )
+            st.caption(f"Local retrieval match score: {offline_result.get('score', 0):.3f} · Similarity score, not an accuracy rating.")
+        elif status == "official_records":
+            st.info(offline_result.get("answer", "Local source records found."))
+            for record in offline_result.get("sources", []):
+                with st.expander(str(record.get("title", "Source record"))):
+                    st.caption(f"{record.get('publisher', 'Publisher not recorded')} · {record.get('jurisdiction', 'Jurisdiction not recorded')} · {record.get('qualification', 'Qualification not recorded')}")
+                    for note in record.get("matched_notes", record.get("verified_notes", [])):
+                        st.markdown(f"- {note}")
+                    source_url = str(record.get("source_url", ""))
+                    if source_url.startswith("https://"):
+                        st.markdown(f"[Open the official source]({source_url})")
+            st.caption("These are locally stored source excerpts, not a generated lesson. Verify the exact qualification and exam session.")
+        else:
+            st.warning(offline_result.get("answer", "No reliable match was found."))
+        if st.button("Clear offline answer", key=f"clear_offline_navigator_{topic_owner}"):
+            st.session_state.pop(result_key, None)
+            st.rerun()
+
     planning_snapshot = dict(snapshot)
     if focus_subject and focus_subject not in planning_snapshot["subjects"]:
         planning_snapshot["subjects"] = [focus_subject] + planning_snapshot["subjects"]

@@ -1,0 +1,560 @@
+{
+  "schema_version": "1.0",
+  "dataset_name": "EduBridge Offline Learning Library",
+  "dataset_version": "1.0.0",
+  "description": "A small, curated starter library for learning strategies, study planning, computer-science foundations and career exploration. It is not a complete curriculum or a substitute for official specifications.",
+  "training_examples": [
+    [
+      "Help me make a realistic study timetable",
+      "study_planning"
+    ],
+    [
+      "How should I organise my week for school",
+      "study_planning"
+    ],
+    [
+      "I only have twenty minutes to study today",
+      "study_planning"
+    ],
+    [
+      "I keep missing my revision sessions",
+      "study_planning"
+    ],
+    [
+      "Can you break my goal into smaller tasks",
+      "study_planning"
+    ],
+    [
+      "How do I remember what I read",
+      "active_learning"
+    ],
+    [
+      "What is active recall and how do I use it",
+      "active_learning"
+    ],
+    [
+      "How can I take better notes",
+      "active_learning"
+    ],
+    [
+      "How should I practise after learning a topic",
+      "active_learning"
+    ],
+    [
+      "I read the chapter but cannot explain it",
+      "active_learning"
+    ],
+    [
+      "How should I revise before an examination",
+      "exam_revision"
+    ],
+    [
+      "How do I use a syllabus to prepare",
+      "exam_revision"
+    ],
+    [
+      "How can I review my mistakes in past questions",
+      "exam_revision"
+    ],
+    [
+      "What should I do in the final week before exams",
+      "exam_revision"
+    ],
+    [
+      "How do I make a revision checklist",
+      "exam_revision"
+    ],
+    [
+      "Explain recursion in simple words",
+      "computer_science"
+    ],
+    [
+      "What is an algorithm and why do we need one",
+      "computer_science"
+    ],
+    [
+      "Can you explain variables and loops",
+      "computer_science"
+    ],
+    [
+      "What is the difference between a list and a dictionary",
+      "computer_science"
+    ],
+    [
+      "How do I debug a Python program",
+      "computer_science"
+    ],
+    [
+      "How can I understand a difficult concept",
+      "concept_learning"
+    ],
+    [
+      "I feel stuck on a topic where should I start",
+      "concept_learning"
+    ],
+    [
+      "How do I ask a better question when learning",
+      "concept_learning"
+    ],
+    [
+      "How can I build confidence in mathematics",
+      "concept_learning"
+    ],
+    [
+      "What should I do when I do not understand a lesson",
+      "concept_learning"
+    ],
+    [
+      "How do I explore careers in technology",
+      "career_exploration"
+    ],
+    [
+      "What projects can help me explore computer science",
+      "career_exploration"
+    ],
+    [
+      "How do I compare university degree pathways",
+      "career_exploration"
+    ],
+    [
+      "I like science and computing what can I explore",
+      "career_exploration"
+    ],
+    [
+      "How do I choose a small portfolio project",
+      "career_exploration"
+    ]
+  ],
+  "knowledge_cards": [
+    {
+      "id": "weekly-plan",
+      "title": "Build a realistic weekly study plan",
+      "category": "study_planning",
+      "questions": [
+        "How do I make a study timetable",
+        "How should I organise my study week"
+      ],
+      "keywords": [
+        "weekly plan",
+        "timetable",
+        "schedule",
+        "available time",
+        "study routine"
+      ],
+      "answer": "Start with your fixed commitments, then choose a small number of priority topics. Give each session one clear outcome, such as solving five questions or explaining one idea from memory. Put difficult or important work into a time when you are usually alert. Leave space between sessions and keep at least one flexible catch-up slot. At the end of the week, review what actually happened and adjust the next plan. A useful plan is realistic and adaptable—not a promise to study every free minute."
+    },
+    {
+      "id": "short-session",
+      "title": "Make a short study session useful",
+      "category": "study_planning",
+      "questions": [
+        "What can I do in twenty minutes",
+        "How do I study when I have little time"
+      ],
+      "keywords": [
+        "10 minutes",
+        "20 minutes",
+        "short session",
+        "busy",
+        "limited time"
+      ],
+      "answer": "Choose one small target. Spend a minute recalling what you already know, use the main part of the session to solve a few questions or explain one concept, then use the final minutes to check mistakes and write the next action. Avoid spending the whole session decorating notes or switching between subjects. If the topic is large, split it into several short sessions."
+    },
+    {
+      "id": "break-tasks",
+      "title": "Break a large goal into manageable steps",
+      "category": "study_planning",
+      "questions": [
+        "How can I stop feeling overwhelmed by a big task",
+        "How do I break a study goal down"
+      ],
+      "keywords": [
+        "overwhelmed",
+        "large task",
+        "small steps",
+        "goal",
+        "prioritise"
+      ],
+      "answer": "Rewrite the goal as a visible outcome, then divide it into actions that can be completed in one sitting. For example, replace “finish physics” with “review one subtopic, answer four related questions, and note one point to revisit.” Choose the first action rather than planning every detail. After completing it, decide the next step. This makes progress easier to see and gives you evidence about how long tasks really take."
+    },
+    {
+      "id": "active-recall",
+      "title": "Use active recall to strengthen memory",
+      "category": "active_learning",
+      "questions": [
+        "What is active recall",
+        "How can I remember what I study"
+      ],
+      "keywords": [
+        "memory",
+        "remember",
+        "retrieval practice",
+        "recall",
+        "flashcards"
+      ],
+      "answer": "Active recall means trying to bring information to mind before looking at the notes. Read a small section, close the material, and explain the main idea in your own words. Then check what you missed and correct it. You can also answer a question, draw a labelled diagram from memory, or write the steps of a method. The effort of retrieving information helps you notice what you know and what still needs practice."
+    },
+    {
+      "id": "spaced-practice",
+      "title": "Space your revision over time",
+      "category": "active_learning",
+      "questions": [
+        "What is spaced practice",
+        "How often should I revisit a topic"
+      ],
+      "keywords": [
+        "spaced repetition",
+        "revision intervals",
+        "forgetting",
+        "revisit",
+        "schedule"
+      ],
+      "answer": "Instead of repeating a topic many times in one sitting, revisit it across separate sessions. A simple starting pattern is to review it the next day, again several days later, and once more the following week. Adjust the gap: revisit sooner when recall is difficult and leave a longer gap when you can explain the idea confidently. These are flexible study intervals, not a guaranteed formula for every learner."
+    },
+    {
+      "id": "better-notes",
+      "title": "Make notes that help you think",
+      "category": "active_learning",
+      "questions": [
+        "How do I take better notes",
+        "Should I copy the whole textbook"
+      ],
+      "keywords": [
+        "note taking",
+        "summarise",
+        "notes",
+        "mind map",
+        " Cornell"
+      ],
+      "answer": "Avoid copying every sentence. Record the key idea, the reason it matters, one example, and any question you still have. Use headings and diagrams when they clarify relationships. After the lesson, close the notes and write a short summary from memory. Then compare it with the original and add only what was missing. Notes should make it easier to practise and explain—not become a separate project that replaces learning."
+    },
+    {
+      "id": "exam-revision",
+      "title": "Create a balanced examination revision cycle",
+      "category": "exam_revision",
+      "questions": [
+        "How should I revise for exams",
+        "How do I prepare for an examination"
+      ],
+      "keywords": [
+        "exam preparation",
+        "revision cycle",
+        "past papers",
+        "practice questions",
+        "exam"
+      ],
+      "answer": "First identify the exact qualification, subject, examination session and current official specification. Turn its topics into a checklist and mark what you have studied, practised and still need to review. Rotate between understanding content, answering exam-style questions, checking mark schemes where appropriate, and correcting errors. Mix older topics with recent ones so that you practise choosing a method. Track recurring mistakes and revisit them. Do not assume a past paper or an old specification fully represents the current examination."
+    },
+    {
+      "id": "syllabus-check",
+      "title": "Use the official syllabus carefully",
+      "category": "exam_revision",
+      "questions": [
+        "How do I use a syllabus",
+        "Where should I check what is in my exam"
+      ],
+      "keywords": [
+        "specification",
+        "syllabus",
+        "exam board",
+        "qualification",
+        "session",
+        "official source"
+      ],
+      "answer": "Match the document to your awarding body, qualification code, subject, examination year and series. Read the assessment overview as well as the topic list, because papers and practical requirements can differ. Keep the official document link and its version date with your notes. If EduBridge does not have a verified record for the exact version, treat its search results as discovery help only and open the awarding body's current official document before making study decisions."
+    },
+    {
+      "id": "mistake-review",
+      "title": "Learn from practice-question mistakes",
+      "category": "exam_revision",
+      "questions": [
+        "How should I review my wrong answers",
+        "What do I do after a past paper"
+      ],
+      "keywords": [
+        "mistakes",
+        "errors",
+        "mark scheme",
+        "feedback",
+        "practice analysis"
+      ],
+      "answer": "For each mistake, identify its type: missing knowledge, misunderstanding the question, choosing an unsuitable method, or making an avoidable execution error. Write the correct reasoning in a sentence, then try a similar question without looking at the solution. Revisit the same skill later. Keep the focus on the method and the next practice action rather than treating one score as a judgement of your ability."
+    },
+    {
+      "id": "exam-week",
+      "title": "Plan the final week before an exam",
+      "category": "exam_revision",
+      "questions": [
+        "What should I do in the last week before exams",
+        "How should I use the final days"
+      ],
+      "keywords": [
+        "final week",
+        "exam week",
+        "last minute",
+        "sleep",
+        "review"
+      ],
+      "answer": "Use the final week to consolidate rather than trying to learn every topic from the beginning. Review your topic checklist, practise selected questions under suitable conditions, and revisit the mistakes you have already identified. Check the examination timetable and required materials from official instructions. Keep a sensible routine with breaks and enough sleep. If a topic remains unclear, choose one specific question to ask a teacher or study partner."
+    },
+    {
+      "id": "concept-learning",
+      "title": "Understand a difficult concept step by step",
+      "category": "concept_learning",
+      "questions": [
+        "How can I understand a difficult topic",
+        "I do not understand my lesson"
+      ],
+      "keywords": [
+        "confused",
+        "difficult concept",
+        "explanation",
+        "example",
+        "prerequisite"
+      ],
+      "answer": "Start by naming the exact part that is unclear. Check whether the topic depends on an earlier idea, then explain the concept in one simple sentence. Work through one example slowly and say why each step is needed. Try a similar example yourself, then compare your reasoning. If you are still stuck, write down the exact step where your understanding breaks down. A precise question is easier to investigate than “I do not understand anything.”"
+    },
+    {
+      "id": "ask-better-question",
+      "title": "Ask a question that leads to a useful explanation",
+      "category": "concept_learning",
+      "questions": [
+        "How do I ask better questions",
+        "What should I include when I am stuck"
+      ],
+      "keywords": [
+        "question",
+        "help",
+        "stuck",
+        "show work",
+        "specific"
+      ],
+      "answer": "Include the subject and topic, what you are trying to do, the step you have reached, and what you do not understand. If you have attempted a question, share your working without including personal details. Ask for one explanation or one hint at a time. For example: “I can calculate the gradient, but I do not understand why the negative sign changes the direction.” This gives a teacher or learning tool a clear place to begin."
+    },
+    {
+      "id": "maths-practice",
+      "title": "Build confidence through mathematics practice",
+      "category": "concept_learning",
+      "questions": [
+        "How can I improve at mathematics",
+        "I keep getting maths questions wrong"
+      ],
+      "keywords": [
+        "mathematics",
+        "maths",
+        "algebra",
+        "problem solving",
+        "confidence"
+      ],
+      "answer": "Choose one skill at a time and practise questions that gradually increase in difficulty. Before checking a solution, write down the method you intended to use. When an answer is wrong, find the first step where your reasoning changed—not just the final arithmetic error. Rework the question later without looking at the answer. Keep a short list of methods you can explain confidently and methods that need another example. Self-confidence ratings are useful reflections, not formal measures of ability."
+    },
+    {
+      "id": "algorithm",
+      "title": "What is an algorithm?",
+      "category": "computer_science",
+      "questions": [
+        "Explain algorithms simply",
+        "What does algorithm mean in computer science"
+      ],
+      "keywords": [
+        "algorithm",
+        "steps",
+        "problem solving",
+        "input",
+        "output"
+      ],
+      "answer": "An algorithm is a finite, ordered set of instructions for solving a problem or completing a task. It takes some input (which may be empty), follows defined steps, and produces an output or result. A good algorithm should be clear and terminate. For example, a recipe is an everyday analogy: it describes steps that transform ingredients into a finished dish. In computer science, algorithms are designed and analysed for correctness, efficiency and suitability for the problem."
+    },
+    {
+      "id": "recursion",
+      "title": "What is recursion?",
+      "category": "computer_science",
+      "questions": [
+        "Explain recursion in simple words",
+        "How does a recursive function work"
+      ],
+      "keywords": [
+        "recursion",
+        "recursive function",
+        "base case",
+        "self call",
+        "stack"
+      ],
+      "answer": "Recursion is a problem-solving technique in which a function solves a problem by calling itself on a smaller version of that problem. A correct recursive solution needs a base case that stops the repeated calls, and a recursive step that moves the problem closer to that base case. For example, a countdown function can display a number and then call itself with a smaller number until it reaches zero. When tracing recursion, write down each call and identify exactly when the base case is reached."
+    },
+    {
+      "id": "variables-loops",
+      "title": "Understand variables, conditions and loops",
+      "category": "computer_science",
+      "questions": [
+        "Explain variables and loops",
+        "What are loops used for in programming"
+      ],
+      "keywords": [
+        "variable",
+        "loop",
+        "for",
+        "while",
+        "condition",
+        "iteration"
+      ],
+      "answer": "A variable is a named place in a program where a value can be stored and used. A condition is an expression that evaluates to true or false and can control which instructions run. A loop repeats a block of instructions while its rules allow it to continue. A `for` loop is commonly used to iterate over a sequence or range; a `while` loop repeats while a condition remains true. Check loop boundaries carefully to avoid repeating too many or too few times."
+    },
+    {
+      "id": "data-structures",
+      "title": "Choose a suitable data structure",
+      "category": "computer_science",
+      "questions": [
+        "What is the difference between a list and dictionary",
+        "How do I choose a data structure"
+      ],
+      "keywords": [
+        "list",
+        "dictionary",
+        "array",
+        "key value",
+        "data structure",
+        "python"
+      ],
+      "answer": "A data structure organises data so a program can store and work with it. A list keeps an ordered sequence of items and is useful when you need to access items by position or iterate through them. A dictionary stores key-value pairs and is useful when you need to look up a value using a meaningful key. Choose based on the operations your program needs, such as ordered traversal, lookup, insertion or uniqueness. The best structure depends on the problem."
+    },
+    {
+      "id": "debugging",
+      "title": "Debug a program systematically",
+      "category": "computer_science",
+      "questions": [
+        "How do I debug Python code",
+        "My program is not working how do I find the bug"
+      ],
+      "keywords": [
+        "debug",
+        "error",
+        "traceback",
+        "testing",
+        "python",
+        "bug"
+      ],
+      "answer": "First read the full error message and identify the line or operation involved. Reproduce the problem with the smallest input that still causes it. Check the values entering that line, and use a debugger or temporary print statements to follow the program's state. Change one thing at a time and rerun the same test. After fixing the issue, add a small test so the same problem is easier to catch later. Do not guess at several changes at once."
+    },
+    {
+      "id": "computational-thinking",
+      "title": "Use computational thinking to solve problems",
+      "category": "computer_science",
+      "questions": [
+        "What is computational thinking",
+        "How do I break a coding problem down"
+      ],
+      "keywords": [
+        "decomposition",
+        "pattern recognition",
+        "abstraction",
+        "algorithm design",
+        "computational thinking"
+      ],
+      "answer": "Computational thinking is a way to structure problems so that a solution can be described clearly. Four useful ideas are decomposition (split a large problem into smaller parts), pattern recognition (notice similarities), abstraction (focus on relevant details), and algorithm design (write ordered steps). You can use these ideas before writing code. Test the plan with a small example and consider unusual inputs before implementing it."
+    },
+    {
+      "id": "career-exploration",
+      "title": "Explore a career area through small experiments",
+      "category": "career_exploration",
+      "questions": [
+        "How do I explore careers in technology",
+        "How can I find a career direction"
+      ],
+      "keywords": [
+        "career",
+        "technology",
+        "interest",
+        "degree",
+        "pathway",
+        "explore"
+      ],
+      "answer": "Treat career exploration as a series of small experiments rather than a one-time decision. Pick an area that interests you, read about the kinds of problems people work on, and try a beginner project or short learning activity. Notice which tasks you enjoy and which skills you want to develop. Compare degree programmes using official university pages, entry requirements and course content. A pathway is a possibility to investigate—not a guarantee of admission or employment."
+    },
+    {
+      "id": "portfolio-project",
+      "title": "Choose a manageable portfolio project",
+      "category": "career_exploration",
+      "questions": [
+        "What project should I build for my portfolio",
+        "How do I choose a coding project"
+      ],
+      "keywords": [
+        "portfolio",
+        "project",
+        "github",
+        "showcase",
+        "prototype"
+      ],
+      "answer": "Choose a problem you can explain clearly and solve with the skills you already have, while adding one new challenge. Define a small first version, identify the data or inputs it needs, and decide how you will test it. Document the problem, design choices, limitations and what you learned. A finished, understandable project with honest evidence is more useful than a large unfinished idea. Never publish private data, credentials or another person's work as your own."
+    },
+    {
+      "id": "breaks-balance",
+      "title": "Keep study plans sustainable",
+      "category": "study_planning",
+      "questions": [
+        "How many hours should I study",
+        "How do I avoid overloading my timetable"
+      ],
+      "keywords": [
+        "breaks",
+        "balance",
+        "rest",
+        "routine",
+        "burnout"
+      ],
+      "answer": "A useful study plan includes breaks, meals, sleep, responsibilities and time away from study. There is no single number of study hours that suits everyone. Begin with a manageable amount, notice your concentration and adjust. If a plan repeatedly leaves no room for rest or other responsibilities, reduce the workload and prioritise the most important tasks. Consistency is built through a routine you can maintain, not by filling every available hour."
+    },
+    {
+      "id": "learning-goal",
+      "title": "Write a clear learning goal",
+      "category": "active_learning",
+      "questions": [
+        "How do I set a learning goal",
+        "What makes a good study target"
+      ],
+      "keywords": [
+        "goal",
+        "target",
+        "outcome",
+        "measurable",
+        "learning objective"
+      ],
+      "answer": "Describe what you will be able to do at the end of the session. “Study programming” is broad; “write a function that checks whether a number is even and test it with three inputs” is clearer. Make the goal small enough for the time you have. After the session, check the outcome by explaining it, solving a question or demonstrating the skill. If the goal was too large, split it into a smaller next action."
+    },
+    {
+      "id": "career-computing",
+      "title": "Explore computing and AI study pathways",
+      "category": "career_exploration",
+      "questions": [
+        "What can I study if I like AI and computing",
+        "What degree options connect to computer science"
+      ],
+      "keywords": [
+        "artificial intelligence",
+        "data science",
+        "computer science",
+        "software engineering",
+        "degree"
+      ],
+      "answer": "Computing-related pathways can include computer science, software engineering, data science, artificial intelligence, information systems and computer engineering. Their course content differs: some emphasise programming and algorithms, others statistics, hardware, systems or applied projects. Compare the actual modules, mathematics requirements, teaching language, accreditation and admissions criteria on each university's official website. Try a small project in more than one area before deciding which subject interests you most."
+    },
+    {
+      "id": "project-learning",
+      "title": "Learn a topic by building a small project",
+      "category": "active_learning",
+      "questions": [
+        "How can I learn programming by building projects",
+        "Should I build projects while studying"
+      ],
+      "keywords": [
+        "project based learning",
+        "build",
+        "practice",
+        "prototype",
+        "learn by doing"
+      ],
+      "answer": "After learning a core idea, use it in a small project that has a clear purpose. Start with a simple version, write down what it should do, and test it with normal and unusual inputs. When you meet a gap in your knowledge, study that specific concept and return to the project. Keep the scope small enough to finish. Explain what works, what does not yet work, and what you would improve next."
+    }
+  ]
+}

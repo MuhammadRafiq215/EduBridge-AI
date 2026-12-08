@@ -40,7 +40,9 @@ The main Streamlit app is designed around the learner rather than development mi
 
 | Workspace | What a learner can do |
 |---|---|
+| Welcome | Explore the learning workspaces through a photo-led launchpad and direct actions |
 | Dashboard | Review your saved learning snapshot, subject confidence and next priorities |
+| Student Navigator | Ask questions against a bundled offline learning library, explore source-backed exam notes and choose a next study action |
 | My learning profile | Select an education level from middle school through BS, record subjects, choose a field and self-rate confidence |
 | Career pathways | Explore preparation areas, degree families and small project ideas across engineering, computing/AI, medicine/health, economics/business, sciences, social sciences and design |
 | Study planner | Turn self-reported priorities and available weekly time into a simple study allocation |
@@ -56,6 +58,12 @@ The confidence snapshot is based only on the learner's own ratings. It is not an
 ### AI Teacher, Student Navigator and adaptive progress
 
 EduBridge includes a specification-aware AI Teacher, a Student Navigator, opt-in topic-progress tracking, guided practice and a transparent revision queue. The Guided Practice Studio can generate subject-aware practice and formative feedback when an authorised provider is configured; without a model, it clearly switches to a general recall/explain/apply scaffold and never pretends to generate or mark subject answers. Topic reflections are self-reported and are not formal grades. Revision dates use transparent rule-based intervals. The AI Teacher supports a local model runtime for same-computer use and an explicitly configured hosted OpenAI-compatible provider. A live response requires a running/configured model; the interface never fabricates connectivity. See [AI Teacher runtime setup](docs/AI_TEACHER_RUNTIME.md), [Phase 18 runtime QA](docs/PHASE18_AI_TEACHER_RUNTIME_QA.md), [Phase 14](docs/PHASE14_GENERATIVE_AI_TEACHER.md) and [Phase 15](docs/PHASE15_ADAPTIVE_LEARNING_EXPERIENCE.md).
+
+### Offline Student Navigator knowledge engine
+
+The Student Navigator includes a local scikit-learn intent classifier trained at app startup from bundled example phrases, plus TF-IDF retrieval over a versioned JSON knowledge library. It can return curated explanations for supported learning strategies, study planning, computer-science foundations and career exploration without calling a hosted model or external API. Exam-specific questions can retrieve locally stored reviewed source notes and official links. When the library has no sufficiently close match, the Navigator says so instead of inventing an answer.
+
+This is a small retrieval-based educational assistant, not a generative large language model. It does not compose unrestricted answers, and its starter library is not a complete syllabus or a substitute for teachers and official awarding-body documents. Dataset updates should be reviewed, versioned and covered by retrieval tests. See [Offline Student Navigator design and data policy](docs/OFFLINE_STUDENT_NAVIGATOR.md).
 
 ## Product design
 
