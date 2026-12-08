@@ -2,7 +2,7 @@
 
 ## Purpose
 
-The Learning Intelligence Engine connects the reviewed offline lesson library to the Student Navigator, AI Teacher and Guided Practice Studio. It is a retrieval and teaching-orchestration layer, not a newly trained foundation model.
+The Learning Intelligence Engine connects the reviewed offline lesson library (220 cards and 676 intent examples, dataset v2.5.0) to the Student Navigator, AI Teacher and Guided Practice Studio. It is a retrieval and teaching-orchestration layer, not a newly trained foundation model.
 
 ## Retrieval pipeline
 
@@ -23,7 +23,7 @@ The retrieval layer does not claim that every returned result is correct. Low-re
 
 ## Adaptive teaching
 
-The tutor receives the learner's selected education level and concise guidance for adjusting terminology, examples and depth.
+The tutor receives the learner's selected education level and concise guidance for adjusting terminology, examples and depth. The AI Teacher's system prompt instructs the model to synthesise multiple retrieved lessons, prioritise the selected subject, distinguish related concepts from explicit prerequisites and avoid claiming complete curriculum coverage.
 
 For Guided Practice, the engine can read the latest self-reported confidence for the same subject and topic:
 - Confidence 1–2: suggest Foundations.
