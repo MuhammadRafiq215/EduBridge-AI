@@ -12,7 +12,10 @@ MAX_SUBJECT_LENGTH = 80
 MAX_TOPIC_LENGTH = 120
 MAX_ANSWER_LENGTH = 5000
 DIFFICULTIES = ("Foundations", "Developing", "Challenge")
-PRACTICE_FORMATS = ("Mixed practice", "Recall and explain", "Apply a method", "Find and fix an error")
+PRACTICE_FORMATS = (
+    "Mixed practice", "Recall and explain", "Apply a method", "Find and fix an error",
+    "Multiple choice", "Coding exercise", "Step-by-step worked practice",
+)
 
 
 def normalise_practice_request(
