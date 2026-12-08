@@ -291,7 +291,7 @@ if report:
         )
     with insight_cols[1]:
         st.markdown(
-            f'<div class="ap-insight"><div class="ap-insight-label">Lowest entered percentage</div><strong>{report["improvement_subject"]} · {report["improvement_percentage"]:.2f}%</strong><p>You may choose to review this subject's topics or assessment feedback. One result alone does not define your ability.</p></div>',
+            f'<div class="ap-insight"><div class="ap-insight-label">Lowest entered percentage</div><strong>{report["improvement_subject"]} · {report["improvement_percentage"]:.2f}%</strong><p>You may choose to review this subject&#39;s topics or assessment feedback. One result alone does not define your ability.</p></div>',
             unsafe_allow_html=True,
         )
 
