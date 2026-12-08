@@ -3,6 +3,7 @@ from datetime import date
 from src.guided_practice import (
     build_offline_practice_scaffold,
     build_practice_generation_prompt,
+    build_practice_feedback_prompt,
     normalise_practice_attempt,
     normalise_practice_request,
 )
@@ -33,6 +34,24 @@ class GuidedPracticeTests(unittest.TestCase):
         self.assertIn("Computer Science", prompt)
         self.assertIn("Recursion", prompt)
         self.assertIn("exactly three numbered questions", prompt)
+
+    def test_feedback_prompt_is_topic_aware_and_formative_not_formal_grading(self):
+        prompt = build_practice_feedback_prompt(
+            self.request, "1. Explain recursion.", "A function calls itself."
+        )
+        self.assertIn("Computer Science", prompt)
+        self.assertIn("Recursion", prompt)
+        self.assertIn("specific gaps or errors", prompt)
+        self.assertIn("Do not assign a formal", prompt)
+        self.assertIn("A function calls itself.", prompt)
+
+    def test_feedback_prompt_rejects_missing_or_oversized_material(self):
+        with self.assertRaises(ValueError):
+            build_practice_feedback_prompt(self.request, "", "My attempt")
+        with self.assertRaises(ValueError):
+            build_practice_feedback_prompt(self.request, "Question", "")
+        with self.assertRaises(ValueError):
+            build_practice_feedback_prompt(self.request, "Question", "x" * 5001)
 
     def test_offline_scaffold_is_explicitly_generic_and_actionable(self):
         steps = build_offline_practice_scaffold(self.request)
