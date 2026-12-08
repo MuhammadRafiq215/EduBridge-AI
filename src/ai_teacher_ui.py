@@ -343,7 +343,7 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
             except (RuntimeError, ValueError, OSError, KeyError, TypeError) as exc:
                 st.error(f"EduBridge could not complete that request: {exc}")
                 nav_messages.append({"role": "assistant", "content": "I couldn't complete that request. Please try again later or check the trusted study sources above."})
-        st.rerun()
+        # Keep the just-rendered question and its answer together without a viewport jump.
 
     if nav_messages and st.button("Clear this conversation", key=f"clear_navigator_chat_{topic_owner}"):
         st.session_state[nav_messages_key] = []
@@ -992,7 +992,8 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                                 st.warning("The source results were shown, but chat history could not be saved.")
                     except (RuntimeError, ValueError, OSError, KeyError) as exc:
                         st.error(f"Offline source search could not be completed: {exc}")
-            st.rerun()
+            # Keep the newly rendered user/assistant turn in place; a second rerun can
+            # jump the viewport and make the answer feel detached from its question.
         st.caption("Keep passwords, identity numbers and private records out of learning questions. Check important examination requirements against the relevant official source.")
         return
 
@@ -1086,7 +1087,8 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                             st.warning("Your answer was generated, but it could not be saved. Check the Phase 7 database migration.")
                 except (RuntimeError, ValueError, OSError) as exc:
                     st.error(str(exc))
-        st.rerun()
+        # The user and assistant messages have already been rendered in sequence.
+        # Avoid a second rerun so the viewport stays beside the newest answer.
 
     if st.session_state.ai_teacher_messages:
         if st.button("Clear this browser session", key="clear_ai_teacher_session"):
