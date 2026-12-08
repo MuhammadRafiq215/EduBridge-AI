@@ -1097,6 +1097,11 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                         question,
                         subject=context.get("subject"),
                         level=context.get("level") or context.get("qualification"),
+                        confidence=(
+                            context.get("confidence")
+                            if str(context.get("confidence", "")).isdigit()
+                            else None
+                        ),
                         top_k=4,
                     )
                     learning_context = learning_engine.format_context(learning_retrieval)
