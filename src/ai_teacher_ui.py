@@ -321,7 +321,7 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
                         "grade threshold", "paper 1", "paper 2", "paper 3", "paper 4",
                         "examination session", "qualification code", "exam year",
                     )):
-                        response = "**I found relevant trusted study records, but not a ready-made lesson.**\\n\\n"
+                        response = "**I found relevant trusted study records, but not a ready-made lesson.**\n\n"
                         for record in records:
                             response += (
                                 f"- **{record.get('title', 'Official source')}** — "
