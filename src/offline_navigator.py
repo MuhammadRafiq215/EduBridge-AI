@@ -122,7 +122,8 @@ class OfflineNavigator:
             "knowledge_categories": sorted({str(card.get("category", "general")) for card in self.cards}),
             "intent_labels": list(self.intent_labels),
             "runtime": "local_only",
-            "spelling_tolerant_retrieval": True,\n            "retrieval_strategy": "focused_plus_full_text_and_character_ngrams",
+            "spelling_tolerant_retrieval": True,
+            "retrieval_strategy": "focused_plus_full_text_and_character_ngrams",
         }
 
     def answer(
