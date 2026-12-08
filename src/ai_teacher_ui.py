@@ -949,7 +949,7 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
             if uploaded is not None:
                 st.image(uploaded, caption="Attached question", use_container_width=True)
         with st.chat_message("assistant"):
-            with st.spinner("Checking the official-source registry and preparing your explanation..."):
+            with st.spinner("Preparing your learning response…"):
                 try:
                     spec_query = SpecificationQuery(
                         question=question,
@@ -967,34 +967,111 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                         qualification=spec_query.qualification,
                     ) if spec_query.subject else []
                     evidence = build_specification_context(records, spec_query, catalogue)
-                    if not records:
-                        st.info("No matching reviewed source was found for this exact context. The answer will distinguish general teaching from verified board-specific rules.")
-                    answer = provider.answer(
-                        st.session_state.ai_teacher_messages[:-1] + [user_message],
-                        profile_context=context if use_profile else None,
-                        image=image,
-                        knowledge_context=evidence,
-                    )
-                    st.markdown(answer)
-                    if records:
-                        with st.expander("📚 Official sources used"):
+
+                    if provider is None:
+                        exam_terms = (
+                            "syllabus", "specification", "exam board", "awarding body",
+                            "grade threshold", "paper 1", "paper 2", "paper 3", "paper 4",
+                            "examination session", "qualification code", "exam year",
+                        )
+                        exam_specific = any(term in question.casefold() for term in exam_terms)
+                        if records and exam_specific:
+                            reply_lines = [
+                                "**Reviewed examination sources**",
+                                "",
+                                "These are source records, not generated teaching. Check that the qualification, subject and examination session match your question.",
+                            ]
                             for record in records:
-                                st.markdown(
-                                    f"**[{record['source_id']}] {record.get('title', 'Official source')}**  \n"
-                                    f"{record.get('system', '')} · {record.get('status', '')} · "
-                                    f"Reviewed {record.get('reviewed_on', 'date not recorded')}  \n"
-                                    f"[Open official source]({record['source_url']})"
+                                reply_lines.extend([
+                                    "",
+                                    f"**{record.get('title', 'Official source')}**",
+                                    f"{record.get('publisher', record.get('system', 'Publisher not recorded'))} · {record.get('jurisdiction', 'Jurisdiction not recorded')} · {record.get('qualification', 'Qualification not recorded')}",
+                                    f"Status: `{record.get('status', 'not recorded')}` · Reviewed: {record.get('reviewed_on', 'date not recorded')}",
+                                ])
+                                notes = record.get("matched_notes", record.get("verified_notes", []))
+                                if notes:
+                                    reply_lines.extend(["", "Reviewed notes:"] + [f"- {note}" for note in notes])
+                                source_url = str(record.get("source_url", ""))
+                                if source_url.startswith("https://"):
+                                    reply_lines.extend(["", f"[Open official source]({source_url})"])
+                            answer = "\n".join(reply_lines)
+                        else:
+                            local_lesson = _offline_navigator_engine().answer(
+                                question,
+                                jurisdiction=context.get("country"),
+                                qualification=context.get("qualification"),
+                                subject=context.get("subject"),
+                            )
+                            if local_lesson.get("status") == "answered":
+                                answer = (
+                                    f"### {local_lesson.get('title', 'Learning explanation')}\n\n"
+                                    f"{local_lesson.get('answer', '')}\n\n"
+                                    "_This is a curated local explanation, not a live generated response._"
                                 )
+                            elif catalogue:
+                                answer = (
+                                    "**A subject catalogue reference was found, but no reviewed lesson matched.**\n\n"
+                                    + "\n".join(
+                                        f"- {item.get('system')} · {item.get('qualification')} · {item.get('status')} — {item.get('note')}"
+                                        for item in catalogue
+                                    )
+                                    + "\n\nA catalogue entry is not a full syllabus or proof of current assessment rules."
+                                )
+                            else:
+                                answer = (
+                                    "I couldn't find a sufficiently close explanation in the local learning library, "
+                                    "so I won't guess. Try adding the subject or a key term. Live generative tutoring "
+                                    "is not connected in this deployment yet."
+                                )
+                        st.markdown(answer)
+                    else:
+                        if not records:
+                            st.caption("No matching reviewed examination source was found for this exact context. The explanation will distinguish general teaching from verified board-specific rules.")
+                        learning_reference = _offline_navigator_engine().answer(
+                            question,
+                            jurisdiction=context.get("country"),
+                            qualification=context.get("qualification"),
+                            subject=context.get("subject"),
+                        )
+                        grounded_evidence = evidence
+                        if learning_reference.get("status") == "answered":
+                            grounded_evidence += (
+                                "\n\nCURATED EDUBridge LEARNING NOTE (NOT AN OFFICIAL EXAM-BOARD SOURCE):\n"
+                                f"Card ID: {learning_reference.get('card_id', 'not recorded')}\n"
+                                f"Subject area: {learning_reference.get('category', 'general')}\n"
+                                f"Title: {learning_reference.get('title', 'Learning note')}\n"
+                                f"Reviewed explanation: {learning_reference.get('answer', '')}"
+                            )
+                        answer = provider.answer(
+                            st.session_state.ai_teacher_messages[:-1] + [user_message],
+                            profile_context=context if use_profile else None,
+                            image=image,
+                            knowledge_context=grounded_evidence,
+                        )
+                        st.markdown(answer)
+                        if records:
+                            with st.expander("📚 Official sources used"):
+                                for record in records:
+                                    source_url = str(record.get("source_url", ""))
+                                    if source_url.startswith("https://"):
+                                        st.markdown(
+                                            f"**[{record.get('source_id', 'Source')}] {record.get('title', 'Official source')}**  \\n"
+                                            f"{record.get('system', '')} · {record.get('status', '')} · "
+                                            f"Reviewed {record.get('reviewed_on', 'date not recorded')}  \\n"
+                                            f"[Open official source]({source_url})"
+                                        )
                     st.session_state.ai_teacher_messages.append({"role": "assistant", "content": answer})
                     if persist_history and supabase and user_id:
                         try:
                             save_chat_history(supabase, user_id, st.session_state.ai_teacher_messages)
                         except Exception:
-                            st.warning("Your answer was generated, but it could not be saved. Check the Phase 7 database migration.")
-                except (RuntimeError, ValueError, OSError) as exc:
+                            st.warning("Your answer was shown, but it could not be saved. Check the account history setup.")
+                except (RuntimeError, ValueError, OSError, KeyError, TypeError) as exc:
                     st.error(str(exc))
-        # The user and assistant messages have already been rendered in sequence.
-        # Avoid a second rerun so the viewport stays beside the newest answer.
+                    st.session_state.ai_teacher_messages.append({
+                        "role": "assistant",
+                        "content": "I couldn't complete that response. Please try again later or check the trusted study sources above.",
+                    })
 
     if st.session_state.ai_teacher_messages:
         if st.button("Clear this browser session", key="clear_ai_teacher_session"):
