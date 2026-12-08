@@ -13,12 +13,13 @@ No API key, hosted model, internet request or external inference service is requ
 
 ## Current starter dataset
 
-- 25 curated knowledge cards.
-- 30 labelled example phrases used to fit the intent classifier.
-- Six intent categories: study planning, active learning, exam revision, concept learning, computer science and career exploration.
+- 81 curated knowledge cards.
+- 264 labelled example phrases used to fit the intent classifier.
+- 14 learning categories: study planning, active learning, exam revision, concept learning, computer science, career exploration, mathematics, physics, chemistry, biology, data science, research skills, English language and digital literacy.
+- Original explanations covering core concepts, study methods, source evaluation, responsible AI use and portfolio planning.
 - Source-registry retrieval for exam-specific questions when a sufficiently relevant reviewed record exists.
 
-The starter content is deliberately limited. It is not a complete school curriculum, a full set of exam-board specifications, or a generative tutor. Similarity scores measure text overlap, not answer accuracy. The classifier's predicted intent is a routing signal, not a validated psychological or academic assessment.
+The expanded library is a broader general-education reference, not a complete school curriculum, a full set of exam-board specifications, or a generative tutor. More cards improve topic coverage, but they do not automatically guarantee correctness; answers still require editorial review and subject-specific verification. Similarity scores measure text overlap, not answer accuracy. The classifier's predicted intent is a routing signal, not a validated psychological or academic assessment.
 
 ## Answer policy
 
@@ -39,6 +40,12 @@ The starter content is deliberately limited. It is not a complete school curricu
 6. Run the repository compile and unit-test workflow before merging.
 
 Do not scrape or copy complete copyrighted textbooks, exam papers, paid course materials or private student records into the dataset. Use original explanations and concise factual notes grounded in appropriately licensed or official sources.
+
+## Interface and answer experience
+
+The Student Navigator now uses a consistent learning-studio palette, a clearer question panel, subject imagery, and answer cards that distinguish curated explanations from locally retrieved official records. The sidebar includes a wider workspace selector and a contextual image for the selected workspace. The Welcome page introduces AI Teacher as a learning space without foregrounding provider implementation details; the Dashboard includes additional learning imagery.
+
+The AI Teacher page no longer displays a copy-paste local provider configuration snippet or a visible 120-second timeout setting. Provider configuration remains a deployment concern rather than a student-facing task.
 
 ## Limitations and future work
 
