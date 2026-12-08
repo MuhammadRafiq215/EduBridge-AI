@@ -316,8 +316,12 @@ def render_student_navigator(profile: dict | None, supabase=None, user_id: str |
                             "_This explanation comes from EduBridge's reviewed local learning library. "
                             "Live generative tutoring is not connected in this deployment yet._"
                         )
-                    elif records:
-                        response = "**I found relevant trusted study records, but not a ready-made lesson.**\n\n"
+                    elif records and any(term in question.casefold() for term in (
+                        "syllabus", "specification", "exam board", "awarding body",
+                        "grade threshold", "paper 1", "paper 2", "paper 3", "paper 4",
+                        "examination session", "qualification code", "exam year",
+                    )):
+                        response = "**I found relevant trusted study records, but not a ready-made lesson.**\\n\\n"
                         for record in records:
                             response += (
                                 f"- **{record.get('title', 'Official source')}** — "
