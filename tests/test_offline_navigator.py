@@ -76,6 +76,12 @@ class TestOfflineNavigator(unittest.TestCase):
                 self.assertEqual(result["category"], category, result)
                 self.assertIn(expected, result["answer"].lower())
 
+    def test_answers_basic_chemistry_definition_without_subject_selection(self):
+        result = self.engine.answer("What is chemistry?")
+        self.assertEqual(result["status"], "answered", result)
+        self.assertEqual(result["category"], "chemistry", result)
+        self.assertIn("matter", result["answer"].lower())
+
     def test_recovers_common_spelling_mistakes_in_student_questions(self):
         result = self.engine.answer("Can you explain a qudratic function?")
         self.assertEqual(result["status"], "answered", result)
