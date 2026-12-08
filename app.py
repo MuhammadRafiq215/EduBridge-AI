@@ -1508,7 +1508,7 @@ elif page == "About EduBridge":
     privacy_left, privacy_right = st.columns([1, 1.1], gap="large")
     with privacy_left:
         st.image(
-            "https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=1000&q=85",
+            "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85",
             use_container_width=True,
         )
     with privacy_right:
