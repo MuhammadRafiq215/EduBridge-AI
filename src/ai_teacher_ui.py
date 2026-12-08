@@ -737,11 +737,26 @@ def render_guided_practice(profile: dict, supabase=None, user_id: str | None = N
                     else:
                         if not records:
                             st.caption("No matching reviewed examination source was found for this exact context. The explanation will distinguish general teaching from verified board-specific rules.")
+                        learning_reference = _offline_navigator_engine().answer(
+                            question,
+                            jurisdiction=context.get("country"),
+                            qualification=context.get("qualification"),
+                            subject=context.get("subject"),
+                        )
+                        grounded_evidence = evidence
+                        if learning_reference.get("status") == "answered":
+                            grounded_evidence += (
+                                "\\n\\nCURATED EDUBridge LEARNING NOTE (NOT AN OFFICIAL EXAM-BOARD SOURCE):\\n"
+                                f"Card ID: {learning_reference.get('card_id', 'not recorded')}\\n"
+                                f"Subject area: {learning_reference.get('category', 'general')}\\n"
+                                f"Title: {learning_reference.get('title', 'Learning note')}\\n"
+                                f"Reviewed explanation: {learning_reference.get('answer', '')}"
+                            )
                         answer = provider.answer(
                             st.session_state.ai_teacher_messages[:-1] + [user_message],
                             profile_context=context if use_profile else None,
                             image=image,
-                            knowledge_context=evidence,
+                            knowledge_context=grounded_evidence,
                         )
                         st.markdown(answer)
                         if records:
