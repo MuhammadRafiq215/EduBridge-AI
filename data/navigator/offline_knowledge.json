@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "dataset_name": "EduBridge Offline Learning Library",
-  "dataset_version": "2.0.0",
-  "description": "Expanded original, curated learning library spanning study skills, mathematics, physics, chemistry, biology, computer science, data science, research, English, digital literacy and career exploration. General explanations are not a substitute for current official specifications or expert advice.",
+  "dataset_version": "2.1.0",
+  "description": "Expanded original, curated learning library spanning study skills, mathematics, physics, chemistry, biology, computer science, data science, research, English, digital literacy and career exploration. General explanations are not a substitute for current official specifications or expert advice. Includes an explicit quadratic-functions lesson with graph interpretation, vertex, symmetry, roots, domain and range.",
   "training_examples": [
     [
       "Help me make a realistic study timetable",
@@ -2693,6 +2693,48 @@
       "review_status": "editorial_reviewed",
       "content_scope": "general_education",
       "updated_at": "2026-12-08"
+    },
+    {
+      "id": "math-quadratic-functions",
+      "category": "mathematics",
+      "title": "Understand quadratic functions",
+      "summary": "A quadratic function has a squared input and its graph is a parabola.",
+      "questions": [
+        "What is a quadratic function?",
+        "Explain quadratic functions in simple words",
+        "How do I understand a parabola?",
+        "What does y equals ax squared plus bx plus c mean?",
+        "What is the vertex of a quadratic graph?"
+      ],
+      "keywords": [
+        "quadratic function",
+        "parabola",
+        "vertex",
+        "turning point",
+        "axis of symmetry",
+        "roots",
+        "x intercepts",
+        "y intercept",
+        "coefficient",
+        "domain",
+        "range",
+        "maximum",
+        "minimum"
+      ],
+      "examples": [
+        "f(x)=x^2",
+        "f(x)=x^2-4x+3",
+        "y=ax^2+bx+c"
+      ],
+      "concepts": [
+        "function notation",
+        "parabola",
+        "vertex",
+        "roots",
+        "axis of symmetry",
+        "domain and range"
+      ],
+      "answer": "A quadratic function is a rule where the highest power of the input x is 2. Its general form is f(x) = ax² + bx + c, where a, b and c are constants and a is not zero. For example, f(x) = x² gives outputs 0, 1, 4 and 9 when x is 0, 1, 2 and 3. When you draw its graph, you get a U-shaped or upside-down U-shaped curve called a parabola. If a is positive, the curve opens upwards and has a minimum turning point; if a is negative, it opens downwards and has a maximum turning point. The turning point is called the vertex. The axis of symmetry is the vertical line through the vertex. The roots or x-intercepts are the input values for which f(x) = 0. To sketch a quadratic, identify its opening direction, find the vertex and axis of symmetry, calculate the roots if they exist, and choose a few extra points. The domain is usually all real numbers; the range depends on the vertex and opening direction."
     }
   ]
 }
