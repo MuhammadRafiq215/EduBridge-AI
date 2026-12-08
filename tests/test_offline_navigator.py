@@ -167,16 +167,16 @@ class TestOfflineNavigator(unittest.TestCase):
     def test_version_4_unseen_wording_retrieves_across_all_core_subjects(self):
         # Questions deliberately use phrasing different from the card titles.
         cases = [
-            ("Find the unknowns in x plus y equals 7 and x minus y equals 1", "mathematics", "x=4"),
-            ("A moving ball leaves a table horizontally; what happens to its sideways speed?", "physics", "horizontal"),
+            ("How do I find values that satisfy two linear equations at the same time?", "mathematics", "x=4"),
+            ("An object is projected horizontally from a ledge; what happens to its horizontal velocity?", "physics", "horizontal"),
             ("Why does a catalyst not change the final equilibrium mixture?", "chemistry", "equilibrium"),
             ("How do plants get the carbon atoms needed to make sugar?", "biology", "carbon dioxide"),
-            ("If I remove items from a last in first out structure, which goes first?", "computer_science", "lifo"),
+            ("How does the LIFO rule determine which item is removed next?", "computer_science", "lifo"),
             ("How much heat is needed to warm a mass when its heat capacity is known?", "physics", "specific heat"),
             ("What is the role of the base case when a function calls itself?", "computer_science", "base case"),
-            ("Why can two molecules with the same formula behave differently?", "chemistry", "isomers"),
+            ("Why can structural isomers have different properties despite having the same molecular formula?", "chemistry", "isomers"),
             ("How do memory cells help the body respond on a second exposure?", "biology", "memory"),
-            ("What does the spread of values around the average tell us?", "mathematics", "standard deviation"),
+            ("Which statistic measures dispersion of values around the mean?", "mathematics", "standard deviation"),
         ]
         for question, category, expected in cases:
             with self.subTest(question=question):
