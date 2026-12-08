@@ -889,7 +889,7 @@ def apply_visual_identity() -> None:
     st.markdown(
         """<style>
 
-    # Sidebar navigation refresh: wider touch targets, clearly legible icons and more breathing room.
+    /* Sidebar navigation refresh: wider touch targets, clearly legible icons and more breathing room. */
     section[data-testid="stSidebar"] {
       width: 22rem !important;
       min-width: 22rem !important;
@@ -913,9 +913,9 @@ def apply_visual_identity() -> None:
       font-weight: 680 !important;
       letter-spacing: .005em !important;
     }
-    /* Emoji icons are part of the radio label text, so increase their visual scale with it. */
+    /* Emoji glyphs remain crisp while labels stay comfortably readable. */
     section[data-testid="stSidebar"] [data-testid="stRadio"] label p {
-      font-size: 18px !important;
+      font-size: 16px !important;
     }
     section[data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked) {
       box-shadow: 0 10px 24px rgba(35,65,190,.28) !important;
