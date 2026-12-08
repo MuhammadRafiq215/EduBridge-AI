@@ -8,6 +8,19 @@ class LearningIntelligenceTests(unittest.TestCase):
     def setUpClass(cls):
         cls.engine = LearningIntelligenceEngine()
 
+    def test_expanded_library_has_unique_ids_and_subject_coverage(self):
+        ids = [card.get("id") for card in self.engine.cards]
+        self.assertGreaterEqual(len(ids), 210)
+        self.assertEqual(len(ids), len(set(ids)))
+        for query, subject in (
+            ("Explain osmosis and water potential", "Biology"),
+            ("How does Ohms law relate voltage and current", "Physics"),
+            ("What is a primary key in SQL", "Computer Science"),
+        ):
+            result = self.engine.retrieve(query, subject=subject)
+            self.assertEqual(result["status"], "grounded")
+            self.assertTrue(result["lessons"])
+
     def test_retrieves_multiple_relevant_lessons_and_subject_context(self):
         result = self.engine.retrieve(
             "Explain quadratic equations and how factorising helps",
