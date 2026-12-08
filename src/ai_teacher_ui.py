@@ -19,6 +19,7 @@ from src.specification_engine import (
 )
 from src.student_navigator import build_navigation_plan, build_student_snapshot
 from src.offline_navigator import OfflineNavigator
+from src.learning_intelligence import LearningIntelligenceEngine
 from src.global_education import get_subject_options
 from src.guided_practice import (build_offline_practice_scaffold, build_practice_generation_prompt, build_practice_feedback_prompt, normalise_practice_attempt, normalise_practice_request)
 
@@ -798,7 +799,7 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
     <style>
     .eb-ai-hero{
       position:relative;isolation:isolate;overflow:hidden;
-      min-height:330px;display:flex;align-items:center;
+      min-height:270px;display:flex;align-items:center;
       padding:clamp(25px,4.5vw,52px);border-radius:28px;
       background:
         linear-gradient(100deg,rgba(10,17,43,.97) 0%,rgba(28,34,91,.91) 48%,rgba(22,111,129,.60) 100%),
@@ -860,9 +861,9 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
     .eb-ai-prompt strong{display:block;color:#292b67;font-size:13px;margin-bottom:6px}
     .eb-ai-prompt span{display:block;color:#69738f;font-size:11px;line-height:1.6}
     .eb-ai-note{padding:14px 16px;border:1px solid #dce5fa;border-radius:15px;background:linear-gradient(110deg,#f0f1ff,#eafaf7);color:#43516d;font-size:12px;line-height:1.65}
-    div[data-testid="stChatMessage"]{max-width:900px;margin-inline:auto;border:1px solid #e5e9f4;border-radius:19px;padding:14px 17px;background:linear-gradient(145deg,#fff,#fcfcff);box-shadow:0 8px 24px rgba(25,34,75,.045)}
+    div[data-testid="stChatMessage"]{max-width:1120px;margin-inline:auto;border:1px solid #e5e9f4;border-radius:19px;padding:14px 17px;background:linear-gradient(145deg,#fff,#fcfcff);box-shadow:0 8px 24px rgba(25,34,75,.045)}
     div[data-testid="stChatMessage"] [data-testid="stMarkdownContainer"]{line-height:1.72}
-    div[data-testid="stChatInput"]{max-width:900px;margin-inline:auto;border:1px solid #cbd4f0;border-radius:20px;box-shadow:0 12px 34px rgba(35,47,111,.09)}
+    div[data-testid="stChatInput"]{max-width:1120px;margin-inline:auto;border:1px solid #cbd4f0;border-radius:20px;box-shadow:0 12px 34px rgba(35,47,111,.09)}
     @keyframes ebAiAtmosphere{from{opacity:.58;transform:translateX(-.6%)}to{opacity:1;transform:translateX(.6%)}}
     @keyframes ebAiOrbit{to{transform:rotate(360deg)}}
     @media(max-width:850px){.eb-ai-hero{min-height:300px}.eb-ai-hero:after{right:-70px;opacity:.65}}
@@ -995,7 +996,7 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
         key="ai_teacher_chat_width",
         help="Choose a comfortable reading width. Your choice stays selected during this browser session.",
     )
-    chat_width = {"Compact": "620px", "Balanced": "820px", "Wide": "1080px"}[width_choice]
+    chat_width = {"Compact": "760px", "Balanced": "1040px", "Wide": "1280px"}[width_choice]
     st.markdown(
         f"""<style>
         div[data-testid="stChatMessage"], div[data-testid="stChatInput"] {{
@@ -1142,10 +1143,19 @@ def render_ai_teacher(profile: dict | None, supabase=None, user_id: str | None =
                                 subject=context.get("subject"),
                             )
                             if local_lesson.get("status") == "answered":
+                                related_lessons = learning_retrieval.get("lessons", [])[1:4]
+                                related_text = ""
+                                if related_lessons:
+                                    related_text = "\\n\\n**Related lessons to explore**\\n" + "\\n".join(
+                                        f"- {item.get('title', 'Related learning note')}"
+                                        for item in related_lessons
+                                    )
                                 answer = (
-                                    f"### {local_lesson.get('title', 'Learning explanation')}\n\n"
-                                    f"{local_lesson.get('answer', '')}\n\n"
-                                    "_This is a curated local explanation, not a live generated response._"
+                                    f"### {local_lesson.get('title', 'Learning explanation')}\\n\\n"
+                                    f"{local_lesson.get('answer', '')}"
+                                    f"{related_text}\\n\\n"
+                                    "_This is a curated local explanation, not a live generated response. "
+                                    "Related lessons are retrieval matches, not a guarantee of full topic coverage._"
                                 )
                             elif catalogue:
                                 answer = (
