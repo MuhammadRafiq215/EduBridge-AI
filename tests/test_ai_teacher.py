@@ -82,6 +82,12 @@ class AITeacherTests(unittest.TestCase):
         local = LocalModelProvider("test-model")
         self.assertFalse(getattr(local, "moderation_enabled", False))
 
+    def test_generic_compatible_endpoint_has_no_moderation(self):
+        provider = OpenAICompatibleProvider(
+            "test-key", "test-model", base_url="https://provider.example/v1"
+        )
+        self.assertFalse(provider.moderation_enabled)
+
     def test_hosted_provider_clamps_timeout(self):
         provider = OpenAICompatibleProvider("test-key", "test-model", timeout=999)
         self.assertEqual(provider.timeout, 120)
