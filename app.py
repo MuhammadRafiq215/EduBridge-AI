@@ -790,6 +790,57 @@ elif page == "Dashboard":
                     st.session_state["navigate_to_workspace"] = destination
                     st.rerun()
 
+        st.markdown("### Explore by subject")
+        st.caption("Choose a subject to open the catalogue with that subject already searched.")
+        subject_launchpad = [
+            ("📐", "Mathematics", "Algebra, calculus, statistics and problem-solving."),
+            ("⚛️", "Physics", "Explore forces, fields, waves and energy."),
+            ("🧪", "Chemistry", "Discover matter, reactions and chemical principles."),
+            ("🧬", "Biology", "Explore cells, organisms and living systems."),
+            ("💻", "Computer Science", "Browse programming, algorithms and computing."),
+            ("🌐", "English", "Find language, literature and communication subjects."),
+        ]
+        for start_index in range(0, len(subject_launchpad), 3):
+            subject_cols = st.columns(3, gap="medium")
+            for subject_col, (subject_icon, subject_name, subject_description) in zip(
+                subject_cols, subject_launchpad[start_index:start_index + 3]
+            ):
+                with subject_col:
+                    st.markdown(
+                        f'<div class="eb-dash-tool"><span>{subject_icon}</span>'
+                        f'<strong>{subject_name}</strong><p>{subject_description}</p></div>',
+                        unsafe_allow_html=True,
+                    )
+                    if st.button(
+                        f"Browse {subject_name}",
+                        key=f"dash_subject_{subject_name.casefold().replace(' ', '_')}",
+                        use_container_width=True,
+                    ):
+                        st.session_state.pop("subject_catalogue_search", None)
+                        st.session_state["subject_catalogue_query"] = subject_name
+                        st.switch_page("pages/3_Subject_Catalogue.py")
+
+        st.markdown("### Jump to a workspace")
+        workspace_destinations = [
+            "AI Teacher", "Student Navigator", "Study planner",
+            "Career pathways", "Research insights", "My learning profile",
+        ]
+        jump_col, jump_button_col = st.columns([3, 1], gap="small")
+        selected_workspace = jump_col.selectbox(
+            "Choose a workspace",
+            workspace_destinations,
+            key="dashboard_workspace_picker",
+            label_visibility="collapsed",
+        )
+        if jump_button_col.button(
+            "Open workspace",
+            key="dashboard_workspace_open",
+            type="primary",
+            use_container_width=True,
+        ):
+            st.session_state["navigate_to_workspace"] = selected_workspace
+            st.rerun()
+
         st.markdown("### Your learning snapshot")
         st.caption("These indicators come from information you entered or reflections you recorded. They are not formal grades.")
         intelligence = build_student_intelligence(profile.get("topic_progress", []))
