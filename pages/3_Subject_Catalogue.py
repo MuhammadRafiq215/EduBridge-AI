@@ -143,9 +143,12 @@ available_systems = sorted(
 )
 system_options = ["All education systems"] + available_systems
 system = filter_cols[1].selectbox("Awarding body / system", system_options)
+query_prefill = st.session_state.pop("subject_catalogue_query", "")
 query = filter_cols[2].text_input(
     "Search subjects or qualifications",
+    value=query_prefill,
     placeholder="Try Biology, Computer Science, A Level…",
+    key="subject_catalogue_search",
 )
 group = st.selectbox("Subject family", ["All subject families"] + subject_groups)
 
