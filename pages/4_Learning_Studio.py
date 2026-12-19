@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import html
 import streamlit as st
 
 from src.learning_studio import (
@@ -77,7 +78,7 @@ progress = st.session_state["learning_studio_progress"]
 st.divider()
 left, right = st.columns([1.6, 1])
 with left:
-    st.markdown(f'<div class="ls-card"><div class="ls-kicker">{card["category"].replace("_"," ").title()} · CARD {index + 1} OF {len(deck)}</div><div class="ls-prompt">{card["prompt"] if mode == "Self-check quiz" else card["title"]}</div><div style="color:#68708d;font-size:13px">Try to recall the idea before revealing the explanation.</div></div>', unsafe_allow_html=True)
+    st.markdown(f'<div class="ls-card"><div class="ls-kicker">{html.escape(card["category"].replace("_"," ").title())} · CARD {index + 1} OF {len(deck)}</div><div class="ls-prompt">{html.escape(card["prompt"] if mode == "Self-check quiz" else card["title"])}</div><div style="color:#68708d;font-size:13px">Try to recall the idea before revealing the explanation.</div></div>', unsafe_allow_html=True)
     if st.button("Reveal explanation" if not st.session_state["learning_studio_revealed"] else "Hide explanation", type="primary", use_container_width=True):
         st.session_state["learning_studio_revealed"] = not st.session_state["learning_studio_revealed"]
         st.rerun()
