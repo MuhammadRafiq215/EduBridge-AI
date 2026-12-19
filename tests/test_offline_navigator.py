@@ -12,8 +12,8 @@ class TestOfflineNavigator(unittest.TestCase):
         metadata = self.engine.metadata
         self.assertEqual(metadata["runtime"], "local_only")
         self.assertEqual(metadata["retrieval_strategy"], "focused_plus_full_text_and_character_ngrams")
-        self.assertGreaterEqual(metadata["knowledge_cards"], 720)
-        self.assertGreaterEqual(metadata["training_examples"], 1510)
+        self.assertGreaterEqual(metadata["knowledge_cards"], 930)
+        self.assertGreaterEqual(metadata["training_examples"], 1600)
         self.assertGreaterEqual(metadata["intent_categories"], 10)
         self.assertGreaterEqual(len(metadata["knowledge_categories"]), 12)
 
@@ -160,6 +160,41 @@ class TestOfflineNavigator(unittest.TestCase):
                 self.assertEqual(result["status"], "answered", result)
                 self.assertEqual(result["category"], category, result)
                 self.assertIn(expected, result["answer"].lower())
+
+
+
+
+    def test_version_4_unseen_wording_retrieves_across_all_core_subjects(self):
+        # Questions deliberately use phrasing different from the card titles.
+        cases = [
+            ("How do I find values that satisfy two linear equations at the same time?", "mathematics", "intersection"),
+            ("An object is projected horizontally from a ledge; what happens to its horizontal velocity?", "physics", "horizontal"),
+            ("Why does a catalyst not change the final equilibrium mixture?", "chemistry", "equilibrium"),
+            ("How do plants get the carbon atoms needed to make sugar?", "biology", "carbon dioxide"),
+            ("How does the LIFO rule determine which item is removed next?", "computer_science", "lifo"),
+            ("How much heat is needed to warm a mass when its heat capacity is known?", "physics", "specific heat"),
+            ("What is the role of the base case when a function calls itself?", "computer_science", "base case"),
+            ("Why can structural isomers have different properties despite having the same molecular formula?", "chemistry", "isomers"),
+            ("How do memory cells help the body respond on a second exposure?", "biology", "memory"),
+            ("Which statistic measures dispersion of values around the mean?", "mathematics", "standard deviation"),
+        ]
+        for question, category, expected in cases:
+            with self.subTest(question=question):
+                result = self.engine.answer(question)
+                self.assertEqual(result["status"], "answered", result)
+                self.assertEqual(result["category"], category, result)
+                self.assertIn(expected, result["answer"].lower())
+
+    def test_simultaneous_equations_worked_example_is_retrievable(self):
+        result = self.engine.answer("Show an example of solving simultaneous equations by elimination")
+        self.assertEqual(result["status"], "answered", result)
+        self.assertEqual(result["category"], "mathematics", result)
+        self.assertIn("x=4", result["answer"].lower())
+        self.assertIn("y=3", result["answer"].lower())
+
+    def test_unknown_named_entity_question_still_returns_no_match(self):
+        result = self.engine.answer("Explain the imaginary Zorblaxian quantum flower engine.")
+        self.assertEqual(result["status"], "no_match")
 
 
 if __name__ == "__main__":

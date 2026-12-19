@@ -177,7 +177,13 @@ class OfflineNavigator:
         for index, similarity in enumerate(similarities):
             card = self.cards[index]
             intent_bonus = 0.10 * intent_confidence if card.get("category") == predicted_intent else 0.0
-            score = (0.90 * float(similarity)) + intent_bonus
+            card_id = str(card.get("id", "")).casefold()
+            # When a query asks for an explanation, prefer explanatory records over
+            # practice prompts. Practice cards remain indexed, but should not displace
+            # the core concept or worked explanation for a direct teaching question.
+            content_role_bonus = 0.025 if card_id.endswith("-concept") else (0.012 if card_id.endswith("-worked") else 0.0)
+            practice_prompt_penalty = 0.055 if card_id.endswith("-practice") else 0.0
+            score = (0.90 * float(similarity)) + intent_bonus + content_role_bonus - practice_prompt_penalty
             ranked.append((score, float(similarity), card))
         ranked.sort(key=lambda row: row[0], reverse=True)
         best_score, raw_similarity, best_card = ranked[0]
