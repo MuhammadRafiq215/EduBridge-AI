@@ -63,6 +63,7 @@ def render_page_sidebar(active_page: str) -> None:
         st.page_link("pages/1_Global_Knowledge_Hub.py", label="Global Knowledge Hub", icon="🌍")
         st.page_link("pages/2_Academic_Profile_Analyzer.py", label="Academic Profile Analyzer", icon="📊")
         st.page_link("pages/3_Subject_Catalogue.py", label="Subject Catalogue", icon="📚")
+        st.page_link("pages/4_Learning_Studio.py", label="Learning Studio", icon="🧠")
         st.divider()
 
         st.markdown('<div class="eb-sidebar-section">ACCOUNT & SUPPORT</div>', unsafe_allow_html=True)
